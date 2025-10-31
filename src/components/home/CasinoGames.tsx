@@ -4,7 +4,16 @@ import { Card, CardContent } from '@/components/ui/card';
 
 const CasinoGames = () => {
   const gameImages = PlaceHolderImages.filter(img => 
-    img.id.startsWith('casino-') && !['casino-1', 'casino-2', 'casino-3', 'casino-4'].includes(img.id)
+    [
+      'casino-poker-20-20',
+      'casino-poker-1-day',
+      'casino-lucky-7',
+      'casino-andar-bahar',
+      'casino-teenpatti-one-day',
+      'casino-test-teenpatti',
+      'casino-2-card-teenpatti',
+      'casino-muflis-teenpatti',
+    ].includes(img.id)
   );
 
   const gameOrder = [
