@@ -104,3 +104,9 @@ body {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+.popular-events-text {
+    font-family: 'Arial Black', sans-serif;
+    -webkit-text-stroke: 1.5px #000;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}

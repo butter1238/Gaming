@@ -2,8 +2,8 @@ import { Mic } from 'lucide-react';
 
 const NewsTicker = () => {
   return (
-    <div className="bg-[#2c3e50] text-white flex items-center text-sm">
-      <div className="bg-gray-700 p-2 flex items-center gap-2 border-r border-gray-500">
+    <div className="bg-[#2c3e50] text-white flex items-center text-sm h-8">
+      <div className="bg-gray-700 p-2 h-full flex items-center gap-2 border-r border-gray-500">
         <Mic size={16} />
         <span>News</span>
       </div>
