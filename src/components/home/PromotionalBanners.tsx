@@ -23,7 +23,7 @@ const SportsList = () => {
 
   return (
     <div className="absolute top-0 right-0 h-full w-48 bg-black/50 backdrop-blur-sm p-1 hidden md:block">
-        <div className="bg-red-600 text-white text-center text-xs font-bold py-0.5 mb-1">
+        <div className="bg-red-600 text-white text-center text-xs font-bold py-0.5 mb-1 flex items-center justify-center">
             <span className="animate-pulse mr-1">(•)</span> LIVE
         </div>
         <ScrollArea className="h-[calc(100%-20px)] w-full">
@@ -57,7 +57,7 @@ const PromotionalBanners = () => {
             data-ai-hint={sportsImage.imageHint}
           />
            <div className="absolute inset-0 flex items-start justify-start p-4 bg-gradient-to-b from-black/50 to-transparent">
-            <h3 className="text-4xl font-extrabold text-white" style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.9)', fontFamily: 'Arial Black, sans-serif', color: '#ffb700' }}>SPORTS</h3>
+            <h3 className="text-4xl font-extrabold" style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.9)', fontFamily: 'Arial Black, sans-serif', color: '#ffb700' }}>SPORTS</h3>
           </div>
           <SportsList />
           <div className="absolute bottom-0 left-0 right-0 bg-black/70 p-2">
@@ -76,7 +76,7 @@ const PromotionalBanners = () => {
           />
           <div className="absolute inset-0 flex items-center justify-center">
              <h3 className="text-4xl font-extrabold text-white text-center" style={{ textShadow: '2px 2px 6px rgba(0,0,0,0.8)', fontFamily: 'Arial Black, sans-serif' }}>
-              <span style={{color: '#ffb700'}}>SPORTS</span> <span style={{color: '#ffb700'}}>BOOK</span>
+              <span style={{color: '#ffb700'}}>SPORTS</span> BOOK
               <br />
               <span className="text-lg font-bold tracking-widest">LEVEL UP YOUR WINNING</span>
             </h3>
