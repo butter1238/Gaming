@@ -5,12 +5,12 @@ import GameTabs from '@/components/home/GameTabs';
 
 export default function Home() {
   return (
-    <div className="container mx-auto px-2 sm:px-4 py-4">
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+    <div className="container mx-auto px-2 sm:px-4 py-1">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-1">
         <aside className="hidden lg:block lg:col-span-2">
           <LeftSidebar />
         </aside>
-        <section className="lg:col-span-7 space-y-4">
+        <section className="lg:col-span-7 space-y-1">
           <ImageCarousel />
           <GameTabs />
         </section>

@@ -11,22 +11,22 @@ const GameTabs = () => {
 
   return (
     <Tabs defaultValue="live">
-      <TabsList className="grid w-full grid-cols-3">
-        <TabsTrigger value="live">Live</TabsTrigger>
-        <TabsTrigger value="upcoming">Upcoming</TabsTrigger>
-        <TabsTrigger value="highlights">Highlights</TabsTrigger>
+      <TabsList className="grid w-full grid-cols-3 bg-gray-200">
+        <TabsTrigger value="live" className="data-[state=active]:bg-gray-400 data-[state=active]:text-white">Live</TabsTrigger>
+        <TabsTrigger value="upcoming" className="data-[state=active]:bg-gray-400 data-[state=active]:text-white">Upcoming</TabsTrigger>
+        <TabsTrigger value="highlights" className="data-[state=active]:bg-gray-400 data-[state=active]:text-white">Highlights</TabsTrigger>
       </TabsList>
       <TabsContent value="live">
-        <div className="space-y-4">
-          <h3 className="text-xl font-semibold mt-4">Live Events</h3>
+        <div className="space-y-1">
+          <h3 className="text-sm font-semibold mt-1 p-2 bg-gray-200 text-black">Live Events</h3>
           {matches.slice(0,2).map(match => (
             <MatchCard key={match.id} {...match} />
           ))}
         </div>
       </TabsContent>
       <TabsContent value="upcoming">
-        <div className="space-y-4">
-          <h3 className="text-xl font-semibold mt-4">Upcoming Events</h3>
+        <div className="space-y-1">
+          <h3 className="text-sm font-semibold mt-1 p-2 bg-gray-200 text-black">Upcoming Events</h3>
           {matches.slice(2,4).map(match => (
             <MatchCard key={match.id} {...match} />
           ))}

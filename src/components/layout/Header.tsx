@@ -1,17 +1,22 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Search, LogIn, UserPlus, Menu, Home, Zap, BarChart, Trophy, CircleDot, Shield, Spade } from "lucide-react";
+import { LogIn, User, ArrowRight } from "lucide-react";
 import Link from "next/link";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import {
+  Sheet,
+  SheetContent,
+  SheetTrigger,
+} from "@/components/ui/sheet";
 import LeftSidebar from "./LeftSidebar";
+import { Menu } from "lucide-react";
 
 const Header = () => {
   return (
-    <header className="bg-card text-card-foreground shadow-md sticky top-0 z-40">
+    <header className="bg-primary text-primary-foreground shadow-md sticky top-0 z-40">
       <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between py-2 gap-2">
+        <div className="flex items-center justify-between py-2 gap-4">
           <div className="flex items-center gap-2">
-             <div className="lg:hidden">
+            <div className="lg:hidden">
               <Sheet>
                 <SheetTrigger asChild>
                   <Button variant="ghost" size="icon">
@@ -23,55 +28,79 @@ const Header = () => {
                 </SheetContent>
               </Sheet>
             </div>
-            <Link href="/" className="text-2xl font-bold text-primary">
-              Laser247
+            <Link href="/" className="flex items-center gap-1 text-white">
+              <div className="bg-red-600 p-2 py-1 flex items-center skew-x-[-15deg]">
+                <span className="font-bold text-xl skew-x-[15deg] italic">MY</span>
+              </div>
+              <span className="laser-text">LASER</span>
+              <div className="bg-red-600 p-2 py-1 flex items-center skew-x-[-15deg]">
+                <span className="font-bold text-xl skew-x-[15deg] italic">247</span>
+              </div>
             </Link>
           </div>
-          <div className="hidden md:flex items-center gap-2 flex-1 max-w-xs lg:max-w-sm">
-            <Input type="search" placeholder="Search..." className="bg-background" />
-            <Button size="icon" variant="ghost">
-              <Search className="h-5 w-5" />
+          <div className="hidden md:flex items-center gap-2">
+            <div className="relative">
+              <User className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
+              <Input
+                type="text"
+                placeholder="Username"
+                className="bg-white text-black pl-10 h-8 text-sm"
+              />
+            </div>
+            <Input
+              type="password"
+              placeholder="Password"
+              className="bg-white text-black h-8 text-sm"
+            />
+            <Button variant="destructive" size="sm" className="h-8">
+              Login <ArrowRight className="ml-1 h-4 w-4" />
             </Button>
-          </div>
-          <div className="flex items-center gap-2">
-            <Button variant="outline" className="hidden sm:inline-flex">
-              <LogIn className="mr-2 h-4 w-4" /> Login
-            </Button>
-            <Button className="bg-accent text-accent-foreground hover:bg-accent/90">
-              <UserPlus className="mr-2 h-4 w-4" /> Sign Up
+            <Button variant="destructive" size="sm" className="h-8">
+              Login With Demo ID <ArrowRight className="ml-1 h-4 w-4" />
             </Button>
           </div>
         </div>
       </div>
-      <div className="bg-primary text-primary-foreground text-sm py-1 overflow-hidden relative h-7 flex items-center">
-          <div className="animate-marquee whitespace-nowrap">
-            <p>
-              Welcome to Laser247! Your one-stop destination for sports betting and live casino games. Please play responsibly.
-              <span className="mx-8">|</span>
-              New user? Sign up now and get a welcome bonus!
-              <span className="mx-8">|</span>
-              Check out the latest cricket odds for the upcoming series.
-            </p>
-          </div>
-      </div>
-      <nav className="hidden lg:flex items-center justify-center space-x-4 lg:space-x-8 py-2 border-t bg-card">
-        <NavLink href="/" icon={<Home />}>Home</NavLink>
-        <NavLink href="/in-play" icon={<Zap />}>In-play</NavLink>
-        <NavLink href="/multi-market" icon={<BarChart />}>Multi Market</NavLink>
-        <NavLink href="/cricket" icon={<Trophy />}>Cricket</NavLink>
-        <NavLink href="/soccer" icon={<CircleDot />}>Soccer</NavLink>
-        <NavLink href="/tennis" icon={<Shield />}>Tennis</NavLink>
-        <NavLink href="/casino" icon={<Spade />}>Live Casino</NavLink>
+      <nav className="bg-gradient-to-r from-cyan-600 to-sky-400 text-sm py-1 border-t border-b border-gray-600">
+        <div className="container mx-auto px-4">
+            <div className="flex items-center justify-start space-x-4 overflow-x-auto whitespace-nowrap">
+                <NavLink href="/">Home</NavLink>
+                <NavLink href="/in-play">In-Play</NavLink>
+                <NavLink href="/cricket">Cricket</NavLink>
+                <NavLink href="/football">Football</NavLink>
+                <NavLink href="/tennis">Tennis</NavLink>
+                <NavLink href="/casino" className="bg-orange-500 text-white">Casino</NavLink>
+                <NavLink href="/sports-book" className="bg-red-600 text-white relative">
+                Sports Book
+                <span className="absolute -top-2 -right-3 text-white text-[8px] bg-red-500 rounded-sm px-1">NEW</span>
+                </NavLink>
+                <NavLink href="/horse-racing">Horse Racing</NavLink>
+                <NavLink href="/greyhound-racing">Greyhound Racing</NavLink>
+                <NavLink href="/binary" className="relative">
+                Binary
+                <span className="absolute -top-2 -right-3 text-white text-[8px] bg-red-500 rounded-sm px-1">NEW</span>
+                </NavLink>
+                <NavLink href="/kabaddi">Kabaddi</NavLink>
+                <NavLink href="/politics">Politics</NavLink>
+                <NavLink href="/basketball">Basketball</NavLink>
+                <NavLink href="/baseball">Baseball</NavLink>
+                <NavLink href="/table-tennis">Table Tennis</NavLink>
+                <NavLink href="/volleyball">Volleyball</NavLink>
+                <NavLink href="/ice-hockey">Ice Hockey</NavLink>
+            </div>
+        </div>
       </nav>
     </header>
   );
 };
 
-const NavLink = ({ href, icon, children }: { href: string; icon: React.ReactNode; children: React.ReactNode }) => (
-  <Link href={href} className="flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-primary transition-colors">
-    {icon}
+const NavLink = ({ href, children, className }: { href: string; children: React.ReactNode; className?: string }) => (
+  <Link
+    href={href}
+    className={`flex items-center gap-2 text-xs font-bold text-primary-foreground hover:bg-black/10 transition-colors px-2 py-1 rounded-sm ${className}`}
+  >
     <span>{children}</span>
   </Link>
-)
+);
 
 export default Header;
