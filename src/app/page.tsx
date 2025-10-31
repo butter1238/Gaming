@@ -6,6 +6,7 @@ import PopularEvents from '@/components/home/PopularEvents';
 import PromotionalBanners from '@/components/home/PromotionalBanners';
 import GamesGrid from '@/components/home/GamesGrid';
 import MoreGamesGrid from '@/components/home/MoreGamesGrid';
+import NewLaunchGames from '@/components/home/NewLaunchGames';
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <PromotionalBanners />
       <GamesGrid />
       <MoreGamesGrid />
+      <NewLaunchGames />
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-1 mt-2">
         <aside className="hidden lg:block lg:col-span-2">
           <LeftSidebar />

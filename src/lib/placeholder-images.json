@@ -51,8 +51,8 @@
     {
       "id": "promo-sports",
       "description": "Promotional banner for sports",
-      "imageUrl": "https://images.unsplash.com/photo-1760456014926-7da3809ed9ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjB0cm9waHklMjBwb2RpdW18ZW58MHx8fHwxNzYxOTA0NzI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "sports trophy podium"
+      "imageUrl": "https://images.unsplash.com/photo-1561580726-1bd7aed04eb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcG9ydHMlMjB0cm9waHl8ZW58MHx8fHwxNzYxOTA1Mzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports trophy"
     },
     {
       "id": "promo-sports-book",
@@ -87,6 +87,62 @@
       "description": "Promotional image for the Color Prediction game.",
       "imageUrl": "https://images.unsplash.com/photo-1598295180434-bab591416209?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29sb3IlMjBnYW1lfGVufDB8fHx8MTc2MTkwNDMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "color game"
+    },
+    {
+      "id": "new-launch-naughty-button",
+      "title": "Naughty Button",
+      "description": "Promotional image for the Naughty Button game.",
+      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXNpbm8lMjBnYW1lfGVufDB8fHx8MTc2MTgyODU1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "casino game"
+    },
+    {
+      "id": "new-launch-race-track",
+      "title": "Race Track",
+      "description": "Promotional image for the Race Track game.",
+      "imageUrl": "https://images.unsplash.com/photo-1609510038916-9328a3c86966?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxob3JzZSUyMHJhY2luZ3xlbnwwfHx8fDE3NjE4NzcxOTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "horse racing"
+    },
+    {
+      "id": "new-launch-jhandi-munda",
+      "title": "Jhandi Munda",
+      "description": "Promotional image for the Jhandi Munda game.",
+      "imageUrl": "https://images.unsplash.com/photo-1708863827475-57e0f0728bfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWNlJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dice game"
+    },
+    {
+      "id": "new-launch-poison-teenpatti",
+      "title": "Poison Teenpatti",
+      "description": "Promotional image for the Poison Teenpatti game.",
+      "imageUrl": "https://images.unsplash.com/photo-1501003878151-d3cb87799705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "card game"
+    },
+    {
+      "id": "new-launch-pick-3",
+      "title": "Pick 3",
+      "description": "Promotional image for the Pick 3 game.",
+      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lottery game"
+    },
+    {
+      "id": "new-launch-rock-paper-scissors",
+      "title": "Rock Paper Scissors",
+      "description": "Promotional image for the Rock Paper Scissors game.",
+      "imageUrl": "https://images.unsplash.com/photo-1517127766989-c19048cd61e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYW5kJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hand game"
+    },
+    {
+      "id": "new-launch-marble-race",
+      "title": "Marble Race",
+      "description": "Promotional image for the Marble Race game.",
+      "imageUrl": "https://images.unsplash.com/photo-1732359874973-311aafb65562?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFyYmxlJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marble game"
+    },
+    {
+      "id": "new-launch-unique-teenpatti",
+      "title": "Unique Teenpatti",
+      "description": "Promotional image for the Unique Teenpatti game.",
+      "imageUrl": "https://images.unsplash.com/photo-1646809014367-2c267bcba69f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "card game"
     }
   ]
 }
