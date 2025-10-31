@@ -51,8 +51,8 @@
     {
       "id": "promo-sports",
       "description": "Promotional banner for sports",
-      "imageUrl": "https://images.unsplash.com/photo-1552667466-07770ae110d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcG9ydHMlMjBjb2xsYWdlfGVufDB8fHx8MTc2NjM5MTU2NHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "sports collage trophy"
+      "imageUrl": "https://images.unsplash.com/photo-1560089023-a8e0354923b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjB0cm9waHl8ZW58MHx8fHwxNzY2NTU0OTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports trophy podium"
     },
     {
       "id": "promo-sports-book",
