@@ -20,9 +20,6 @@ export default function Home() {
       <MoreGamesGrid />
       <NewLaunchGames />
       <FeaturedGames />
-      <div className="bg-red-600 text-white font-bold p-2 text-left uppercase tracking-wider mt-4">
-        RECENT Games
-      </div>
       <CasinoGames />
       <Mac88Games />
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-1 mt-2">
