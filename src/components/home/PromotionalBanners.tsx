@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge';
 
 const SportsList = () => {
   const sports = [
-    { name: "Cricket", count: 17, live: true },
+    { name: "Cricket", count: 17 },
     { name: "Football", count: 26 },
     { name: "Tennis", count: 23 },
     { name: "Casino", count: 0 },
@@ -35,7 +35,6 @@ const SportsList = () => {
                     </li>
                 ))}
             </ul>
-          <ScrollBar />
         </ScrollArea>
     </div>
   );
