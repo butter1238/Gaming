@@ -239,7 +239,7 @@
       "id": "casino-32-cards",
       "title": "32 Cards",
       "description": "Promotional image for 32 Cards game",
-      "imageUrl": "https://images.unsplash.com/photo-1608231387042-89d0e13b0699?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNXx8cGxheWluZyUyMGNhcmRzfGVufDB8fHx8MTc2NzU2NTAxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1574281358983-3456b3775334?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHwzMiUyMGNhcmRzJTIwZ2FtZXxlbnwwfHx8fDE3NjgzMzUwODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "playing cards"
     },
     {
@@ -253,7 +253,7 @@
       "id": "casino-baccarat",
       "title": "Baccarat",
       "description": "Promotional image for Baccarat game",
-      "imageUrl": "https://images.unsplash.com/photo-1541882270038-06103e6d8753?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiYWNjYXJhdCUyMGdhbWV8ZW58MHx8fHwxNzY3NTY1MDIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1612543956891-39d2c2d1b5a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWNjYXJhdCUyMGdhbWV8ZW58MHx8fHwxNzY4MzM1MDQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "baccarat game"
     },
     {
@@ -274,14 +274,14 @@
       "id": "casino-roulette",
       "title": "Roulette",
       "description": "Promotional image for Roulette game",
-      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1521483746739-e93a6c11b8b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyb3VsZXR0ZSUyMGdhbWV8ZW58MHx8fHwxNzY4MjUwNTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "roulette game"
     },
     {
       "id": "casino-worli-matka",
       "title": "Worli Matka",
       "description": "Promotional image for Worli Matka game",
-      "imageUrl": "https://images.unsplash.com/photo-1501003878151-d3cb87799705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1542820229-085734893739?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b3JsaSUyMG1hdGthfGVufDB8fHx8MTc2ODMzNTExNnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "card game"
     },
     {
@@ -315,7 +315,7 @@
     {
       "id": "mac88-32-cards",
       "description": "Promotional image for 32 Cards game",
-      "imageUrl": "https://images.unsplash.com/photo-1587598883529-2827170768f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzY3MzgxOTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1599762953232-044715b57e75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHwzMiUyMGNhcmRzJTIwZ2FtZXxlbnwwfHx8fDE3NjgzMzQ3NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "playing cards"
     },
     {
@@ -351,7 +351,7 @@
     {
       "id": "mac88-high-low",
       "description": "Promotional image for High Low game",
-      "imageUrl": "https://images.unsplash.com/photo-1520106212299-d99c443e4568?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1520106212299-d99c443e4568?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "card game"
     },
     {
