@@ -155,7 +155,7 @@
       "id": "featured-bikini-games",
       "title": "Bikini Games",
       "description": "Promotional image for the Bikini Games.",
-      "imageUrl": "https://images.unsplash.com/photo-1656466610826-112b67d85de5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiaWtpbmklMjBnYW1lc3xlbnwwfHx8fDE3NjE5MDY0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1656466610826-112b67d85de5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiaWtpbmklMjBnYW1lc3xlbnwwfHx8fDE3NjE5MDY0MzR8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "bikini games"
     },
     {
@@ -239,7 +239,7 @@
       "id": "casino-32-cards",
       "title": "32 Cards",
       "description": "Promotional image for 32 Cards game",
-      "imageUrl": "https://images.unsplash.com/photo-1597652579822-7d84b9e8432a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzYxOTExMDExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1587598883529-2827170768f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzY3MzgxOTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "playing cards"
     },
     {
@@ -315,7 +315,7 @@
     {
       "id": "mac88-32-cards",
       "description": "Promotional image for 32 Cards game",
-      "imageUrl": "https://images.unsplash.com/photo-1597652579822-7d84b9e8432a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNXx8cGxheWluZyUyMGNhcmRzfGVufDB8fHx8MTc2NzM3MDQ4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1544911845-1f34a3eb46b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzY3MzgxOTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "playing cards"
     },
     {
