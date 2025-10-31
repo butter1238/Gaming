@@ -9,6 +9,7 @@ import {
 } from "@/components/ui/sheet";
 import LeftSidebar from "./LeftSidebar";
 import { Menu } from "lucide-react";
+import NewsTicker from "./NewsTicker";
 
 const Header = () => {
   return (
@@ -90,6 +91,7 @@ const Header = () => {
             </div>
         </div>
       </nav>
+      <NewsTicker />
     </header>
   );
 };
