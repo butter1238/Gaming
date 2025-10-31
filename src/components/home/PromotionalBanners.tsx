@@ -57,7 +57,7 @@ const PromotionalBanners = () => {
             data-ai-hint={sportsImage.imageHint}
           />
            <div className="absolute inset-0 flex items-start justify-start p-4 bg-gradient-to-b from-black/50 to-transparent">
-            <h3 className="text-4xl font-extrabold text-white" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.7)' }}>SPORTS</h3>
+            <h3 className="text-4xl font-extrabold text-white" style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.9)', fontFamily: 'Arial Black, sans-serif', color: '#ffb700' }}>SPORTS</h3>
           </div>
           <SportsList />
           <div className="absolute bottom-0 left-0 right-0 bg-black/70 p-2">
@@ -75,8 +75,8 @@ const PromotionalBanners = () => {
             data-ai-hint={sportsBookImage.imageHint}
           />
           <div className="absolute inset-0 flex items-center justify-center">
-             <h3 className="text-4xl font-extrabold text-white text-center" style={{ textShadow: '2px 2px 6px rgba(0,0,0,0.8)' }}>
-              SPORTS <span className="text-orange-400">BOOK</span>
+             <h3 className="text-4xl font-extrabold text-white text-center" style={{ textShadow: '2px 2px 6px rgba(0,0,0,0.8)', fontFamily: 'Arial Black, sans-serif' }}>
+              <span style={{color: '#ffb700'}}>SPORTS</span> <span style={{color: '#ffb700'}}>BOOK</span>
               <br />
               <span className="text-lg font-bold tracking-widest">LEVEL UP YOUR WINNING</span>
             </h3>
