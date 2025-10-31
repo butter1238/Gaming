@@ -190,14 +190,14 @@
       "id": "casino-lucky-7",
       "title": "Lucky 7",
       "description": "Promotional image for Lucky 7 game",
-      "imageUrl": "https://images.unsplash.com/photo-1709540236722-f481bfeb91a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsdWNreSUyMHNldmVufGVufDB8fHx8MTc2MTkwNzYwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1709540236722-f481bfeb91a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsdWNreSUyMHNldmVufGVufDB8fHx8MTc2MTkwNzYwMnww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "lucky seven"
     },
     {
       "id": "casino-andar-bahar",
       "title": "Andar Bahar",
       "description": "Promotional image for Andar Bahar game",
-      "imageUrl": "https://images.unsplash.com/photo-1601162937667-08f083516d57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1601162937667-08f083516d57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "card game"
     },
     {
@@ -239,21 +239,21 @@
       "id": "casino-32-cards",
       "title": "32 Cards",
       "description": "Promotional image for 32 Cards game",
-      "imageUrl": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzY4NzUzNDM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1587598883529-2827170768f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzY3MzgxOTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "playing cards"
     },
     {
       "id": "casino-hi-low",
       "title": "Hi Low",
       "description": "Promotional image for Hi Low game",
-      "imageUrl": "https://images.unsplash.com/photo-1520106212299-d99c443e4568?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1520106212299-d99c443e4568?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "card game"
     },
     {
       "id": "casino-baccarat",
       "title": "Baccarat",
       "description": "Promotional image for Baccarat game",
-      "imageUrl": "https://images.unsplash.com/photo-1602159515931-1598f8a1d7c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYWNjYXJhdCUyMGdhbWV8ZW58MHx8fHwxNzY4NzU1OTM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1605206232962-d9a243a7585f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWNjYXJhdCUyMGdhbWV8ZW58MHx8fHwxNzY5MDk2MzM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "baccarat game"
     },
     {
@@ -274,14 +274,14 @@
       "id": "casino-roulette",
       "title": "Roulette",
       "description": "Promotional image for Roulette game",
-      "imageUrl": "https://images.unsplash.com/photo-1570303345338-e8f0eddf4946?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb3VsZXR0ZSUyMHdoZWVsfGVufDB8fHx8MTc2ODc1MjU2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "roulette wheel"
+      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "casino roulette"
     },
     {
       "id": "casino-worli-matka",
       "title": "Worli Matka",
       "description": "Promotional image for Worli Matka game",
-      "imageUrl": "https://images.unsplash.com/photo-1566023244837-7f61de25d57c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYXRrYSUyMGdhbWV8ZW58MHx8fHwxNzY5MDA2MzY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1509422476901-41d62e1a3a29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXRrYSUyMGdhbWV8ZW58MHx8fHwxNzY5MDk2MzM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "matka game"
     },
     {
@@ -295,7 +295,7 @@
       "id": "recent-amar-akbar",
       "title": "Amar Akbar Anthony",
       "description": "Promotional image for Amar Akbar Anthony game",
-      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "slot machine"
     },
     {
@@ -309,7 +309,7 @@
       "id": "recent-lottery",
       "title": "Lottery",
       "description": "Promotional image for Lottery game",
-      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "lottery game"
     },
     {
@@ -339,7 +339,7 @@
     {
       "id": "mac88-lottery",
       "description": "Promotional image for Lottery game",
-      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "lottery game"
     },
     {
