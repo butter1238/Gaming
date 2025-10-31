@@ -5,35 +5,32 @@ import { Card, CardContent } from '@/components/ui/card';
 const CasinoGames = () => {
   const gameImages = PlaceHolderImages.filter(img => 
     [
-      'casino-poker-20-20',
-      'casino-poker-1-day',
-      'casino-lucky-7',
-      'casino-andar-bahar',
-      'casino-teenpatti-one-day',
-      'casino-test-teenpatti',
-      'casino-2-card-teenpatti',
-      'casino-muflis-teenpatti',
+      'casino-live-teenpatti',
+      'casino-32-cards',
+      'casino-hi-low',
+      'casino-baccarat',
+      'casino-7-up-down',
+      'casino-dragon-tiger',
+      'casino-roulette',
+      'casino-worli-matka',
     ].includes(img.id)
   );
 
   const gameOrder = [
-    'casino-poker-20-20',
-    'casino-poker-1-day',
-    'casino-lucky-7',
-    'casino-andar-bahar',
-    'casino-teenpatti-one-day',
-    'casino-test-teenpatti',
-    'casino-2-card-teenpatti',
-    'casino-muflis-teenpatti',
+    'casino-live-teenpatti',
+    'casino-32-cards',
+    'casino-hi-low',
+    'casino-baccarat',
+    'casino-7-up-down',
+    'casino-dragon-tiger',
+    'casino-roulette',
+    'casino-worli-matka',
   ];
 
   const sortedGameImages = gameImages.sort((a, b) => gameOrder.indexOf(a.id) - gameOrder.indexOf(b.id));
 
   return (
     <div className="mt-4">
-      <div className="bg-red-600 text-white font-bold p-2 text-left uppercase tracking-wider">
-        RECENT Games
-      </div>
       <div className="grid grid-cols-2 md:grid-cols-4 gap-2 mt-2">
         {sortedGameImages.map(image => (
           <Card key={image.id} className="overflow-hidden border-none rounded-md group bg-card">
