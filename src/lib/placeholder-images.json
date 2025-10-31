@@ -51,27 +51,27 @@
     {
       "id": "promo-sports",
       "description": "Promotional banner for sports",
-      "imageUrl": "https://images.unsplash.com/photo-1639886695998-2898967086f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcG9ydHMlMjB0cm9waHklMjBwb2RpdW18ZW58MHx8fHwxNzYxOTA0NzI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1679920157224-7902537a7ab3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3BvcnRzJTIwdHJvcGh5JTIwcG9kaXVtfGVufDB8fHx8MTc2MTkwNDcyNnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sports trophy podium"
     },
     {
       "id": "promo-sports-book",
       "description": "Promotional banner for sports book",
-      "imageUrl": "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcG9ydHMlMjBwbGF5ZXJzfGVufDB8fHx8MTc2NjQ3OTY4N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcG9ydHMlMjBwbGF5ZXJzfGVufDB8fHx8MTc2NjQ3OTY4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sports players collage"
     },
     {
       "id": "game-aviator",
       "title": "Aviator",
       "description": "Promotional image for the Aviator game.",
-      "imageUrl": "https://images.unsplash.com/photo-1723873042386-30ada37ad45d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhdmlhdG9yJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDQzMDV8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1723873042386-30ada37ad45d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhdmlhdG9yJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDQzMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "aviator game"
     },
     {
       "id": "game-mines",
       "title": "Mines",
       "description": "Promotional image for the Mines game.",
-      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "mines game"
     },
     {
@@ -141,7 +141,7 @@
       "id": "new-launch-unique-teenpatti",
       "title": "Unique Teenpatti",
       "description": "Promotional image for the Unique Teenpatti game.",
-      "imageUrl": "https://images.unsplash.com/photo-1646809014367-2c267bcba69f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1646809014367-2c267bcba69f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "card game"
     },
     {
@@ -225,64 +225,8 @@
       "id": "recent-roulette",
       "title": "Roulette",
       "description": "Promotional image for Roulette game",
-      "imageUrl": "https://images.unsplash.com/photo-1759701547315-cc8b7f2100f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyb3VsZXR0ZSUyMHdoZWVsfGVufDB8fHx8MTc2MTg4MTQyOXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1759701547315-cc8b7f2100f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyb3VsZXR0ZSUyMHdoZWVsfGVufDB8fHx8MTc2MTg4MTQyOXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "roulette wheel"
-    },
-    {
-      "id": "casino-games-poker-20-20",
-      "title": "Poker 20-20",
-      "description": "Promotional image for Poker 20-20 game",
-      "imageUrl": "https://images.unsplash.com/photo-1700872553220-6aac5870c2c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwb2tlciUyMGdhbWV8ZW58MHx8fHwxNzYxODQ3ODQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "poker game"
-    },
-    {
-      "id": "casino-games-poker-1-day",
-      "title": "Poker 1 Day",
-      "description": "Promotional image for Poker 1 Day game",
-      "imageUrl": "https://images.unsplash.com/photo-1560327317-031f46d0e995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwb2tlciUyMGdhbWV8ZW58MHx8fHwxNzYxODQ3ODQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "poker game"
-    },
-    {
-      "id": "casino-games-lucky-7",
-      "title": "Lucky 7",
-      "description": "Promotional image for Lucky 7 game",
-      "imageUrl": "https://images.unsplash.com/photo-1601162937667-08f083516d57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "card game"
-    },
-    {
-      "id": "casino-games-andar-bahar",
-      "title": "Andar Bahar",
-      "description": "Promotional image for Andar Bahar game",
-      "imageUrl": "https://images.unsplash.com/photo-1646809014367-2c267bcba69f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "card game"
-    },
-    {
-      "id": "casino-games-teenpatti-one-day",
-      "title": "Teenpatti One Day",
-      "description": "Promotional image for Teenpatti One Day game",
-      "imageUrl": "https://images.unsplash.com/photo-1660807304251-9e2012336d19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "card game"
-    },
-    {
-      "id": "casino-games-test-teenpatti",
-      "title": "Test Teenpatti",
-      "description": "Promotional image for Test Teenpatti game",
-      "imageUrl": "https://images.unsplash.com/photo-1632501641765-e568d28b0015?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FyZCUyMGdhbWV8ZW58MHx8fHwxNzYxODU0MjQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "card game"
-    },
-    {
-      "id": "casino-games-2-card-teenpatti",
-      "title": "2 Card Teenpatti One Day",
-      "description": "Promotional image for 2 Card Teenpatti One Day game",
-      "imageUrl": "https://images.unsplash.com/photo-1617286931389-9082553de6be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "card game"
-    },
-    {
-      "id": "casino-games-muflis-teenpatti",
-      "title": "Muflis TeenPatti One Day",
-      "description": "Promotional image for Muflis TeenPatti One Day game",
-      "imageUrl": "https://images.unsplash.com/photo-1660807304251-9e2012336d19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "card game"
     }
   ]
 }
