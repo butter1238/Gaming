@@ -4,16 +4,16 @@ import { Card, CardContent } from '@/components/ui/card';
 
 const GamesGrid = () => {
   const gameImages = PlaceHolderImages.filter(img => 
-    ['game-aviator', 'game-mines', 'game-bombay-live', 'game-color-prediction'].includes(img.id)
+    ['game-aviator', 'game-mines'].includes(img.id)
   );
 
-  const gameOrder = ['game-aviator', 'game-mines', 'game-bombay-live', 'game-color-prediction'];
+  const gameOrder = ['game-aviator', 'game-mines'];
   const sortedGameImages = gameImages.sort((a, b) => gameOrder.indexOf(a.id) - gameOrder.indexOf(b.id));
 
 
   return (
     <div className="mt-2">
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
+      <div className="grid grid-cols-2 md:grid-cols-2 gap-2">
         {sortedGameImages.map(image => (
           <Card key={image.id} className="overflow-hidden border-none rounded-md group">
             <CardContent className="p-0">
