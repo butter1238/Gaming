@@ -239,8 +239,8 @@
       "id": "casino-32-cards",
       "title": "32 Cards",
       "description": "Promotional image for 32 Cards game",
-      "imageUrl": "https://images.unsplash.com/photo-1574281358983-3456b3775334?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHwzMiUyMGNhcmRzJTIwZ2FtZXxlbnwwfHx8fDE3NjgzMzUwODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "playing cards"
+      "imageUrl": "https://images.unsplash.com/photo-1560327317-031f46d0e995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwb2tlciUyMGNhcmRzfGVufDB8fHx8MTc2OTgyNzU1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "poker cards"
     },
     {
       "id": "casino-hi-low",
@@ -253,8 +253,8 @@
       "id": "casino-baccarat",
       "title": "Baccarat",
       "description": "Promotional image for Baccarat game",
-      "imageUrl": "https://images.unsplash.com/photo-1612543956891-39d2c2d1b5a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWNjYXJhdCUyMGdhbWV8ZW58MHx8fHwxNzY4MzM1MDQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "baccarat game"
+      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "slot machine"
     },
     {
       "id": "casino-7-up-down",
@@ -351,13 +351,13 @@
     {
       "id": "mac88-high-low",
       "description": "Promotional image for High Low game",
-      "imageUrl": "https://images.unsplash.com/photo-1520106212299-d99c443e4568?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1520106212299-d99c443e4568?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "card game"
     },
     {
       "id": "mac88-dream-wheel",
       "description": "Promotional image for Dream Wheel game",
-      "imageUrl": "https://images.unsplash.com/photo-1597652579822-7d84b9e8432a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzYxOTExMDExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1587598883529-2827170768f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzY3MzgxOTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "playing cards"
     }
   ]
