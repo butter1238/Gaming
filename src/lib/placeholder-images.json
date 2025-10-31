@@ -51,8 +51,8 @@
     {
       "id": "promo-sports",
       "description": "Promotional banner for sports",
-      "imageUrl": "https://images.unsplash.com/photo-1527980473913-566fcaa9e34e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzcG9ydHMlMjB0cm9waHklMjBwb2RpdW18ZW58MHx8fHwxNzYxOTA0NzI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "sports trophy podium"
+      "imageUrl": "https://images.unsplash.com/photo-1658763386677-3886e81790a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcG9ydHMlMjB0cm9waHl8ZW58MHx8fHwxNzYxOTA1Mzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports trophy"
     },
     {
       "id": "promo-sports-book",
@@ -78,14 +78,14 @@
       "id": "game-bombay-live",
       "title": "Bombay Live",
       "description": "Promotional image for the Bombay Live game.",
-      "imageUrl": "https://images.unsplash.com/photo-1517232115160-ff93364542dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaXZlJTIwY2FzaW5vfGVufDB8fHx8MTc2MTkwNDMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1517232115160-ff93364542dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaXZlJTIwY2FzaW5vfGVufDB8fHx8MTc2MTkwNDMwNXww&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "live casino"
     },
     {
       "id": "game-color-prediction",
       "title": "Color Prediction",
       "description": "Promotional image for the Color Prediction game.",
-      "imageUrl": "https://images.unsplash.com/photo-1598295180434-bab591416209?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29sb3IlMjBnYW1lfGVufDB8fHx8MTc2MTkwNDMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1598295180434-bab591416209?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29sb3IlMjBnYW1lfGVufDB8fHx8MTc2MTkwNDMwNXww&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "color game"
     },
     {
@@ -141,36 +141,92 @@
       "id": "new-launch-unique-teenpatti",
       "title": "Unique Teenpatti",
       "description": "Promotional image for the Unique Teenpatti game.",
-      "imageUrl": "https://images.unsplash.com/photo-1646809014367-2c267bcba69f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1646809014367-2c267bcba69f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "card game"
     },
     {
       "id": "featured-lightning-roulette",
       "title": "Lightning Roulette",
       "description": "Promotional image for the Lightning Roulette game.",
-      "imageUrl": "https://images.unsplash.com/photo-1579377517641-6ee5d5d6e24a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsaWdodG5pbmclMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE5MDY0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1579377517641-6ee5d5d6e24a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsaWdodG5pbmclMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE5MDY0MzR8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "lightning roulette"
     },
     {
       "id": "featured-bikini-games",
       "title": "Bikini Games",
       "description": "Promotional image for the Bikini Games.",
-      "imageUrl": "https://images.unsplash.com/photo-1656466610826-112b67d85de5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiaWtpbmklMjBnYW1lc3xlbnwwfHx8fDE3NjE5MDY0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1656466610826-112b67d85de5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiaWtpbmklMjBnYW1lc3xlbnwwfHx8fDE3NjE5MDY0MzR8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "bikini games"
     },
     {
       "id": "featured-pump",
       "title": "Pump",
       "description": "Promotional image for the Pump game.",
-      "imageUrl": "https://images.unsplash.com/photo-1678954393402-72c2269f2d1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwdW1wJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDY0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1678954393402-72c2269f2d1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwdW1wJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDY0MzV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "pump game"
     },
     {
       "id": "featured-stair-pong",
       "title": "Stair Pong",
       "description": "Promotional image for the Stair Pong game.",
-      "imageUrl": "https://images.unsplash.com/photo-1738141105014-d230cdaba4a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdGFpciUyMHBvbmd8ZW58MHx8fHwxNzYxOTA2NDM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1738141105014-d230cdaba4a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdGFpciUyMHBvbmd8ZW58MHx8fHwxNzYxOTA2NDM0fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "stair pong"
+    },
+    {
+      "id": "recent-dragon-tiger",
+      "title": "Dragon Tiger",
+      "description": "Promotional image for Dragon Tiger game",
+      "imageUrl": "https://images.unsplash.com/photo-1677618009920-3da32e74e879?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkcmFnb24lMjB0aWdlcnxlbnwwfHx8fDE3NjE5MDY3Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dragon tiger"
+    },
+    {
+      "id": "recent-dragon-tiger-lion",
+      "title": "Dragon Tiger Lion",
+      "description": "Promotional image for Dragon Tiger Lion game",
+      "imageUrl": "https://images.unsplash.com/photo-1716573255247-145ebf08dd2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkcmFnb24lMjBsaW9ufGVufDB8fHx8MTc2MTkwNjc3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dragon lion"
+    },
+    {
+      "id": "recent-1-day-dragon-tiger",
+      "title": "1 Day Dragon Tiger",
+      "description": "Promotional image for 1 Day Dragon Tiger game",
+      "imageUrl": "https://images.unsplash.com/photo-1677607221297-6f88a7fc8407?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkcmFnb24lMjB0aWdlcnxlbnwwfHx8fDE3NjE5MDY3Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dragon tiger"
+    },
+    {
+      "id": "recent-baccarat-one-day",
+      "title": "Baccarat One Day",
+      "description": "Promotional image for Baccarat One Day game",
+      "imageUrl": "https://images.unsplash.com/photo-1740593103600-60477ae903e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiYWNjYXJhdCUyMGNhcmRzfGVufDB8fHx8MTc2MTkwNjc3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baccarat cards"
+    },
+    {
+      "id": "recent-baccarat",
+      "title": "Baccarat",
+      "description": "Promotional image for Baccarat game",
+      "imageUrl": "https://images.unsplash.com/photo-1599082660991-5697a1d730af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFjY2FyYXQlMjBnYW1lfGVufDB8fHx8MTc2MTkwNjc3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baccarat game"
+    },
+    {
+      "id": "recent-29-card-baccarat",
+      "title": "29 Card Baccarat",
+      "description": "Promotional image for 29 Card Baccarat game",
+      "imageUrl": "https://images.unsplash.com/photo-1609133468879-1046f6d6545e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJkJTIwYmFjY2FyYXR8ZW58MHx8fHwxNzYxOTA2Nzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "card baccarat"
+    },
+    {
+      "id": "recent-sic-bo",
+      "title": "Sic Bo",
+      "description": "Promotional image for Sic Bo game",
+      "imageUrl": "https://picsum.photos/seed/sicbo1/400/300",
+      "imageHint": "sic bo"
+    },
+    {
+      "id": "recent-roulette",
+      "title": "Roulette",
+      "description": "Promotional image for Roulette game",
+      "imageUrl": "https://images.unsplash.com/photo-1759701547315-cc8b7f2100f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyb3VsZXR0ZSUyMHdoZWVsfGVufDB8fHx8MTc2MTg4MTQyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "roulette wheel"
     }
   ]
 }
