@@ -22,9 +22,6 @@ const RecentGames = () => {
 
   return (
     <div className="mt-4">
-      <div className="bg-red-600 text-white font-bold p-2 text-left uppercase tracking-wider">
-        Recent Games
-      </div>
       <div className="grid grid-cols-2 md:grid-cols-4 gap-2 mt-2">
         {sortedGameImages.map(image => (
           <Card key={image.id} className="overflow-hidden border-none rounded-md group bg-card">
