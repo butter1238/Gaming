@@ -120,7 +120,7 @@
       "id": "new-launch-pick-3",
       "title": "Pick 3",
       "description": "Promotional image for the Pick 3 game.",
-      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "lottery game"
     },
     {
@@ -162,7 +162,7 @@
       "id": "featured-pump",
       "title": "Pump",
       "description": "Promotional image for the Pump game.",
-      "imageUrl": "https://images.unsplash.com/photo-1678954393402-72c2269f2d1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwdW1wJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDY0MzV8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1678954393402-72c2269f2d1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwdW1wJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDY0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "pump game"
     },
     {
@@ -239,7 +239,7 @@
       "id": "casino-32-cards",
       "title": "32 Cards",
       "description": "Promotional image for 32 Cards game",
-      "imageUrl": "https://images.unsplash.com/photo-1587598883529-2827170768f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzY3MzgxOTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1597652579822-7d84b9e8432a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzYxOTExMDExfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "playing cards"
     },
     {
@@ -339,7 +339,7 @@
     {
       "id": "mac88-lottery",
       "description": "Promotional image for Lottery game",
-      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "lottery game"
     },
     {
