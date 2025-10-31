@@ -148,7 +148,7 @@
       "id": "featured-lightning-roulette",
       "title": "Lightning Roulette",
       "description": "Promotional image for the Lightning Roulette game.",
-      "imageUrl": "https://images.unsplash.com/photo-1579377517641-6ee5d5d6e24a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsaWdodG5pbmclMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE5MDY0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1579377517641-6ee5d5d6e24a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsaWdodG5pbmclMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE5MDY0MzR8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "lightning roulette"
     },
     {
@@ -162,7 +162,7 @@
       "id": "featured-pump",
       "title": "Pump",
       "description": "Promotional image for the Pump game.",
-      "imageUrl": "https://images.unsplash.com/photo-1678954393402-72c2269f2d1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwdW1wJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDY0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1678954393402-72c2269f2d1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwdW1wJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDY0MzV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "pump game"
     },
     {
@@ -309,7 +309,7 @@
       "id": "recent-lottery",
       "title": "Lottery",
       "description": "Promotional image for Lottery game",
-      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "lottery game"
     },
     {
@@ -357,8 +357,8 @@
     {
       "id": "mac88-dream-wheel",
       "description": "Promotional image for Dream Wheel game",
-      "imageUrl": "https://images.unsplash.com/photo-1509475893894-155b57224212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyb3VsZXR0ZSUyMGdhbWV8ZW58MHx8fHwxNzYxOTExMDExfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "roulette game"
+      "imageUrl": "https://images.unsplash.com/photo-1587598883529-2827170768f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzY3MzgxOTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "playing cards"
     }
   ]
 }
