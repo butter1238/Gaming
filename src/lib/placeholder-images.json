@@ -47,6 +47,18 @@
       "description": "Banner showing popular sports events",
       "imageUrl": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBjb2xsYWdlfGVufDB8fHx8MTc2NjM5MTU2NHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sports collage"
+    },
+    {
+      "id": "promo-sports",
+      "description": "Promotional banner for sports",
+      "imageUrl": "https://images.unsplash.com/photo-1552667466-07770ae110d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcG9ydHMlMjBjb2xsYWdlfGVufDB8fHx8MTc2NjM5MTU2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports collage trophy"
+    },
+    {
+      "id": "promo-sports-book",
+      "description": "Promotional banner for sports book",
+      "imageUrl": "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcG9ydHMlMjBwbGF5ZXJzfGVufDB8fHx8MTc2NjQ3OTY4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports players collage"
     }
   ]
 }
