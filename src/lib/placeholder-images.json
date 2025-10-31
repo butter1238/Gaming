@@ -51,8 +51,8 @@
     {
       "id": "promo-sports",
       "description": "Promotional banner for sports",
-      "imageUrl": "https://images.unsplash.com/photo-1561580726-1bd7aed04eb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcG9ydHMlMjB0cm9waHl8ZW58MHx8fHwxNzYxOTA1Mzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "sports trophy"
+      "imageUrl": "https://images.unsplash.com/photo-1527980473913-566fcaa9e34e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzcG9ydHMlMjB0cm9waHklMjBwb2RpdW18ZW58MHx8fHwxNzYxOTA0NzI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports trophy podium"
     },
     {
       "id": "promo-sports-book",
@@ -143,6 +143,34 @@
       "description": "Promotional image for the Unique Teenpatti game.",
       "imageUrl": "https://images.unsplash.com/photo-1646809014367-2c267bcba69f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "card game"
+    },
+    {
+      "id": "featured-lightning-roulette",
+      "title": "Lightning Roulette",
+      "description": "Promotional image for the Lightning Roulette game.",
+      "imageUrl": "https://images.unsplash.com/photo-1579377517641-6ee5d5d6e24a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsaWdodG5pbmclMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE5MDY0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lightning roulette"
+    },
+    {
+      "id": "featured-bikini-games",
+      "title": "Bikini Games",
+      "description": "Promotional image for the Bikini Games.",
+      "imageUrl": "https://images.unsplash.com/photo-1656466610826-112b67d85de5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiaWtpbmklMjBnYW1lc3xlbnwwfHx8fDE3NjE5MDY0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bikini games"
+    },
+    {
+      "id": "featured-pump",
+      "title": "Pump",
+      "description": "Promotional image for the Pump game.",
+      "imageUrl": "https://images.unsplash.com/photo-1678954393402-72c2269f2d1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwdW1wJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDY0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pump game"
+    },
+    {
+      "id": "featured-stair-pong",
+      "title": "Stair Pong",
+      "description": "Promotional image for the Stair Pong game.",
+      "imageUrl": "https://images.unsplash.com/photo-1738141105014-d230cdaba4a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdGFpciUyMHBvbmd8ZW58MHx8fHwxNzYxOTA2NDM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stair pong"
     }
   ]
 }
