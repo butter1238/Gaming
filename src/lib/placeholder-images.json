@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "carousel-1",
+      "description": "Promotional banner for a sports event",
+      "imageUrl": "https://images.unsplash.com/photo-1534375754046-291eefbbeff7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcG9ydHMlMjBzdGFkaXVtfGVufDB8fHx8MTc2MTg4NDYzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports stadium"
+    },
+    {
+      "id": "carousel-2",
+      "description": "Promotional banner for a casino game",
+      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "casino roulette"
+    },
+    {
+      "id": "carousel-3",
+      "description": "Promotional banner for a new feature",
+      "imageUrl": "https://images.unsplash.com/photo-1450121982620-84a745035fa8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzcG9ydHMlMjBiZXR0aW5nfGVufDB8fHx8MTc2MTg5MDkzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports betting"
+    },
+    {
+      "id": "casino-1",
+      "description": "Thumbnail for a live casino game",
+      "imageUrl": "https://images.unsplash.com/photo-1560327317-031f46d0e995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwb2tlciUyMGNhcmRzfGVufDB8fHx8MTc2MTg5MDkzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "poker cards"
+    },
+    {
+      "id": "casino-2",
+      "description": "Thumbnail for a live casino game",
+      "imageUrl": "https://images.unsplash.com/photo-1674645164141-00b6ef3047b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibGFja2phY2slMjB0YWJsZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blackjack table"
+    },
+    {
+      "id": "casino-3",
+      "description": "Thumbnail for a live casino game",
+      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "slot machine"
+    },
+    {
+      "id": "casino-4",
+      "description": "Thumbnail for a live casino game",
+      "imageUrl": "https://images.unsplash.com/photo-1590308272905-e1a8b1555915?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkaWNlJTIwY3JhcHN8ZW58MHx8fHwxNzYxODkwOTM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dice craps"
+    }
+  ]
 }

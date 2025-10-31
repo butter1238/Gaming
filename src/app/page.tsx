@@ -1,3 +1,23 @@
+import LeftSidebar from '@/components/layout/LeftSidebar';
+import RightSidebar from '@/components/layout/RightSidebar';
+import ImageCarousel from '@/components/home/ImageCarousel';
+import GameTabs from '@/components/home/GameTabs';
+
 export default function Home() {
-  return <></>;
+  return (
+    <div className="container mx-auto px-2 sm:px-4 py-4">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <aside className="hidden lg:block lg:col-span-2">
+          <LeftSidebar />
+        </aside>
+        <section className="lg:col-span-7 space-y-4">
+          <ImageCarousel />
+          <GameTabs />
+        </section>
+        <aside className="lg:col-span-3">
+          <RightSidebar />
+        </aside>
+      </div>
+    </div>
+  );
 }
