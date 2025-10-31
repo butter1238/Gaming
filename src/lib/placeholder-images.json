@@ -33,13 +33,13 @@
     {
       "id": "casino-3",
       "description": "Thumbnail for a live casino game",
-      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "slot machine"
     },
     {
       "id": "casino-4",
       "description": "Thumbnail for a live casino game",
-      "imageUrl": "https://images.unsplash.com/photo-1590308272905-e1a8b1555915?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkaWNlJTIwY3JhcHN8ZW58MHx8fHwxNzYxODkwOTM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1590308272905-e1a8b1555915?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkaWNlJTIwY3JhcHN8ZW58MHx8fHwxNzYxODkwOTM2fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "dice craps"
     },
     {
@@ -51,13 +51,13 @@
     {
       "id": "promo-sports",
       "description": "Promotional banner for sports",
-      "imageUrl": "https://images.unsplash.com/photo-1658763386677-3886e81790a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcG9ydHMlMjB0cm9waHl8ZW58MHx8fHwxNzYxOTA1Mzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1697209868660-c5991488f7b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjB0cm9waHl8ZW58MHx8fHwxNzYxOTA1Mzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sports trophy"
     },
     {
       "id": "promo-sports-book",
       "description": "Promotional banner for sports book",
-      "imageUrl": "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcG9ydHMlMjBwbGF5ZXJzfGVufDB8fHx8MTc2NjQ3OTY4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcG9ydHMlMjBwbGF5ZXJzfGVufDB8fHx8MTc2NjQ3OTY4N3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "sports players collage"
     },
     {
@@ -127,14 +127,14 @@
       "id": "new-launch-rock-paper-scissors",
       "title": "Rock Paper Scissors",
       "description": "Promotional image for the Rock Paper Scissors game.",
-      "imageUrl": "https://images.unsplash.com/photo-1517127766989-c19048cd61e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYW5kJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1517127766989-c19048cd61e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYW5kJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "hand game"
     },
     {
       "id": "new-launch-marble-race",
       "title": "Marble Race",
       "description": "Promotional image for the Marble Race game.",
-      "imageUrl": "https://images.unsplash.com/photo-1732359874973-311aafb65562?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFyYmxlJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1732359874973-311aafb65562?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFyYmxlJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "marble game"
     },
     {
@@ -197,21 +197,21 @@
       "id": "recent-baccarat-one-day",
       "title": "Baccarat One Day",
       "description": "Promotional image for Baccarat One Day game",
-      "imageUrl": "https://images.unsplash.com/photo-1740593103600-60477ae903e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiYWNjYXJhdCUyMGNhcmRzfGVufDB8fHx8MTc2MTkwNjc3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1740593103600-60477ae903e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiYWNjYXJhdCUyMGNhcmRzfGVufDB8fHx8MTc2MTkwNjc3OXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "baccarat cards"
     },
     {
       "id": "recent-baccarat",
       "title": "Baccarat",
       "description": "Promotional image for Baccarat game",
-      "imageUrl": "https://images.unsplash.com/photo-1599082660991-5697a1d730af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFjY2FyYXQlMjBnYW1lfGVufDB8fHx8MTc2MTkwNjc3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1599082660991-5697a1d730af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFjY2FyYXQlMjBnYW1lfGVufDB8fHx8MTc2MTkwNjc3OXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "baccarat game"
     },
     {
       "id": "recent-29-card-baccarat",
       "title": "29 Card Baccarat",
       "description": "Promotional image for 29 Card Baccarat game",
-      "imageUrl": "https://images.unsplash.com/photo-1609133468879-1046f6d6545e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJkJTIwYmFjY2FyYXR8ZW58MHx8fHwxNzYxOTA2Nzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1609133468879-1046f6d6545e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJkJTIwYmFjY2FyYXR8ZW58MHx8fHwxNzYxOTA2Nzc5fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "card baccarat"
     },
     {
@@ -225,8 +225,64 @@
       "id": "recent-roulette",
       "title": "Roulette",
       "description": "Promotional image for Roulette game",
-      "imageUrl": "https://images.unsplash.com/photo-1759701547315-cc8b7f2100f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyb3VsZXR0ZSUyMHdoZWVsfGVufDB8fHx8MTc2MTg4MTQyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1759701547315-cc8b7f2100f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyb3VsZXR0ZSUyMHdoZWVsfGVufDB8fHx8MTc2MTg4MTQyOXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "roulette wheel"
+    },
+    {
+      "id": "live-casino-muflis-teenpatti",
+      "title": "Muflis Teenpatti",
+      "description": "Promotional image for Muflis Teenpatti game",
+      "imageUrl": "https://images.unsplash.com/photo-1501003878151-d3cb87799705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "card game"
+    },
+    {
+      "id": "live-casino-live-teenpatti",
+      "title": "Live Teenpatti",
+      "description": "Promotional image for Live Teenpatti game",
+      "imageUrl": "https://images.unsplash.com/photo-1745473383212-59428c1156bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsaXZlJTIwY2FzaW5vfGVufDB8fHx8MTc2MTkwNDMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "live casino"
+    },
+    {
+      "id": "live-casino-andar-bahar",
+      "title": "Andar Bahar",
+      "description": "Promotional image for Andar Bahar game",
+      "imageUrl": "https://images.unsplash.com/photo-1604345250885-11f528eec3ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "card game"
+    },
+    {
+      "id": "live-casino-7-up-down",
+      "title": "7 up & down",
+      "description": "Promotional image for 7 up & down game",
+      "imageUrl": "https://images.unsplash.com/photo-1708863827475-57e0f0728bfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWNlJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dice game"
+    },
+    {
+      "id": "live-casino-poker",
+      "title": "Poker",
+      "description": "Promotional image for Poker game",
+      "imageUrl": "https://images.unsplash.com/photo-1560327317-031f46d0e995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwb2tlciUyMGdhbWV8ZW58MHx8fHwxNzYxODQ3ODQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "poker game"
+    },
+    {
+      "id": "live-casino-six-player-poker",
+      "title": "Six-player Poker",
+      "description": "Promotional image for Six-player Poker game",
+      "imageUrl": "https://images.unsplash.com/photo-1631429165281-9d9c07170385?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwb2tlciUyMGNhcmRzfGVufDB8fHx8MTc2MTg5MDkzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "poker cards"
+    },
+    {
+      "id": "live-casino-roulette",
+      "title": "Roulette",
+      "description": "Promotional image for Roulette game",
+      "imageUrl": "https://images.unsplash.com/photo-1666249246330-f705201f19e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyb3VsZXR0ZSUyMHdoZWVsfGVufDB8fHx8MTc2MTg4MTQyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "roulette wheel"
+    },
+    {
+      "id": "live-casino-32-cards-casino",
+      "title": "32 Cards Casino",
+      "description": "Promotional image for 32 Cards Casino game",
+      "imageUrl": "https://images.unsplash.com/photo-1601162937667-08f083516d57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "card game"
     }
   ]
 }
