@@ -59,6 +59,34 @@
       "description": "Promotional banner for sports book",
       "imageUrl": "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcG9ydHMlMjBwbGF5ZXJzfGVufDB8fHx8MTc2NjQ3OTY4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sports players collage"
+    },
+    {
+      "id": "game-aviator",
+      "title": "Aviator",
+      "description": "Promotional image for the Aviator game.",
+      "imageUrl": "https://images.unsplash.com/photo-1670672673625-352a67bd8ba0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXZpYXRvciUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "aviator game"
+    },
+    {
+      "id": "game-mines",
+      "title": "Mines",
+      "description": "Promotional image for the Mines game.",
+      "imageUrl": "https://images.unsplash.com/photo-1744639621226-1908c854bdd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mines game"
+    },
+    {
+      "id": "game-bombay-live",
+      "title": "Bombay Live",
+      "description": "Promotional image for the Bombay Live game.",
+      "imageUrl": "https://images.unsplash.com/photo-1552749412-7bbae756acfc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsaXZlJTIwY2FzaW5vfGVufDB8fHx8MTc2MTkwNDMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "live casino"
+    },
+    {
+      "id": "game-color-prediction",
+      "title": "Color Prediction",
+      "description": "Promotional image for the Color Prediction game.",
+      "imageUrl": "https://images.unsplash.com/photo-1707137361471-9329fdfd42e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2xvciUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "color game"
     }
   ]
 }

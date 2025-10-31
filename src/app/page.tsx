@@ -4,12 +4,14 @@ import ImageCarousel from '@/components/home/ImageCarousel';
 import GameTabs from '@/components/home/GameTabs';
 import PopularEvents from '@/components/home/PopularEvents';
 import PromotionalBanners from '@/components/home/PromotionalBanners';
+import GamesGrid from '@/components/home/GamesGrid';
 
 export default function Home() {
   return (
     <div className="container mx-auto px-2 sm:px-4 py-1">
       <PopularEvents />
       <PromotionalBanners />
+      <GamesGrid />
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-1 mt-2">
         <aside className="hidden lg:block lg:col-span-2">
           <LeftSidebar />
