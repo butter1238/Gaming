@@ -26,7 +26,7 @@ const GamesGrid = () => {
                   data-ai-hint={image.imageHint}
                 />
               </div>
-              <div className="bg-card p-2 text-center">
+              <div className="bg-card p-2 text-left">
                 <p className="text-sm font-semibold text-card-foreground truncate">{image.title}</p>
               </div>
             </CardContent>
