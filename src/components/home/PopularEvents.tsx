@@ -5,7 +5,7 @@ const PopularEvents = () => {
   const popularEventImage = PlaceHolderImages.find(img => img.id === 'popular-events-banner');
 
   return (
-    <div className="relative w-full aspect-[16/3] my-1 rounded-md overflow-hidden">
+    <div className="relative w-full aspect-[16/3] my-2 rounded-md overflow-hidden">
       {popularEventImage && (
         <Image
             src={popularEventImage.imageUrl}
