@@ -8,14 +8,14 @@ const RecentGames = () => {
   );
 
   const gameOrder = [
-    'recent-32-cards',
+    'recent-dragon-tiger',
+    'recent-dragon-tiger-lion',
+    'recent-1-day-dragon-tiger',
+    'recent-baccarat-one-day',
     'recent-baccarat',
+    'recent-29-card-baccarat',
+    'recent-sic-bo',
     'recent-roulette',
-    'recent-worli-matka',
-    'recent-queen-race',
-    'recent-amar-akbar',
-    'recent-super-over',
-    'recent-lottery',
   ];
 
   const sortedGameImages = gameImages.sort((a, b) => gameOrder.indexOf(a.id) - gameOrder.indexOf(b.id));
@@ -50,3 +50,5 @@ const RecentGames = () => {
 };
 
 export default RecentGames;
+
+    
