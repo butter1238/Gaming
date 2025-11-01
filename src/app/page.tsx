@@ -1,7 +1,5 @@
 import LeftSidebar from '@/components/layout/LeftSidebar';
 import RightSidebar from '@/components/layout/RightSidebar';
-import ImageCarousel from '@/components/home/ImageCarousel';
-import GameTabs from '@/components/home/GameTabs';
 import PopularEvents from '@/components/home/PopularEvents';
 import PromotionalBanners from '@/components/home/PromotionalBanners';
 import GamesGrid from '@/components/home/GamesGrid';
@@ -9,6 +7,7 @@ import MoreGamesGrid from '@/components/home/MoreGamesGrid';
 import NewLaunchGames from '@/components/home/NewLaunchGames';
 import FeaturedGames from '@/components/home/FeaturedGames';
 import OurProviders from '@/components/home/OurProviders';
+import RecentGames from '@/components/home/RecentGames';
 
 export default function Home() {
   return (
@@ -20,13 +19,12 @@ export default function Home() {
       <NewLaunchGames />
       <FeaturedGames />
       <OurProviders />
+      <RecentGames />
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-1 mt-2">
         <aside className="hidden lg:block lg:col-span-2">
           <LeftSidebar />
         </aside>
         <section className="lg:col-span-7 space-y-1">
-          <ImageCarousel />
-          <GameTabs />
         </section>
         <aside className="lg:col-span-3">
           <RightSidebar />
