@@ -56,6 +56,22 @@ const InPlayPage = () => {
     { name: 'Reading U21 v Fulham U21', time: '12:16', odds: ['4.2', '4.4', null, null, '2', '2.06'], icons: ['g'] },
   ];
 
+  const tennisEvents = [
+    { name: 'ATP Paris 2025', time: '29/10/2025 04:30', odds: [null, null, null, null, null, null], icons: ['b'] },
+    { name: 'WTA FINALS RIYADH 2025 - WINNER', time: '29/10/2025 05:00', odds: [null, null, null, null, null, null], icons: ['b'] },
+    { name: 'La Tararudee v Tjen', time: '17:07', odds: ['7.6', '7.8', null, null, '1.15', '1.16'], icons: ['play', 'b', 's'] },
+    { name: 'Trungelliti v Mac McDonald', time: '17:10', odds: ['4.7', '5.4', null, null, '1.24', '1.27'], icons: ['play'] },
+    { name: 'Al Shevchenko v Vi Sachko', time: '17:15', odds: ['3.5', '3.65', null, null, '1.38', '1.4'], icons: ['play'] },
+    { name: 'B Harris v Van Assche', time: '17:15', odds: ['5.3', '5.8', null, null, '1.21', '1.23'], icons: ['play'] },
+    { name: 'Bernet v Tirante', time: '17:15', odds: ['1.04', '1.06', null, null, '17.5', '55'], icons: ['play'] },
+    { name: 'Moro Canas v Giustino', time: '17:29', odds: ['0', '0', null, null, '0', '0'], icons: ['play'] },
+    { name: 'Cilec vs. Queray', time: '17:32', odds: [null, null, null, null, null, null], icons: [] },
+    { name: 'Paris, Tom vs. Echargui, Moez', time: '17:50', odds: [null, null, null, null, null, null], icons: ['p'] },
+    { name: 'Muroy vs. Andorsen', time: '18:00', odds: [null, null, null, null, null, null], icons: [] },
+    { name: 'Tararudee, Lanlana vs. Tjen, Janice', time: '18:00', odds: [null, null, null, null, null, null], icons: ['p'] },
+    { name: 'Bernet, Henry vs. Tirante, Thiago Agustin', time: '18:00', odds: [null, null, null, null, null, null], icons: ['p'] },
+  ];
+
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
       <div className="space-y-4">
@@ -183,6 +199,71 @@ const InPlayPage = () => {
                                                     {event.icons.includes('play') && <Play size={14} className="text-blue-400 fill-current" />}
                                                     {event.icons.includes('b') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">B</span>}
                                                     {event.icons.includes('g') && <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">G</span>}
+                                                    <span>{event.time}</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex justify-end items-center gap-1">
+                                        {event.odds[0] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[0]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        {event.odds[1] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[1]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex justify-center items-center gap-1">
+                                        {event.odds[2] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[2]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        {event.odds[3] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[3]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex items-center gap-1">
+                                        {event.odds[4] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[4]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        {event.odds[5] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[5]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        </div>
+                                    </TableCell>
+                                     <TableCell className="text-center">
+                                        <Button variant="ghost" size="icon" className="h-6 w-6">
+                                            <Pin size={16} />
+                                        </Button>
+                                    </TableCell>
+                                    </TableRow>
+                                ))}
+                                </TableBody>
+                            </Table>
+                        </div>
+                        <div className="p-2 border-b flex justify-between items-center bg-slate-800 text-white mt-2">
+                            <h3 className="font-bold text-sm">Tennis</h3>
+                            <div className="flex items-center gap-2 text-xs">
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ LIVE</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ VIRTUAL</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ PREMIUM</Button>
+                            </div>
+                        </div>
+                        <div className="overflow-x-auto">
+                            <Table>
+                                <TableHeader>
+                                <TableRow className="hover:bg-transparent">
+                                    <TableHead className="text-left w-[50%]"></TableHead>
+                                    <TableHead className="text-center">1</TableHead>
+                                    <TableHead className="text-center">X</TableHead>
+                                    <TableHead className="text-center">2</TableHead>
+                                    <TableHead className="text-center"></TableHead>
+                                </TableRow>
+                                </TableHeader>
+                                <TableBody>
+                                {tennisEvents.map((event, index) => (
+                                    <TableRow key={index}>
+                                    <TableCell className="font-medium text-left">
+                                        <div className="flex items-start gap-2">
+                                            <span className="text-green-500 text-lg mt-1">•</span>
+                                            <div>
+                                                <Link href="#" className="hover:underline">{event.name}</Link>
+                                                <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
+                                                    {event.icons.includes('play') && <Play size={14} className="text-blue-400 fill-current" />}
+                                                    {event.icons.includes('b') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">B</span>}
+                                                    {event.icons.includes('s') && <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">S</span>}
+                                                    {event.icons.includes('p') && <span className="bg-purple-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
                                                     <span>{event.time}</span>
                                                 </div>
                                             </div>
