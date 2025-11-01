@@ -12,19 +12,19 @@ import RecentGames from '@/components/home/RecentGames';
 export default function Home() {
   return (
     <div className="container mx-auto px-2 sm:px-4 py-1">
-      <PopularEvents />
-      <PromotionalBanners />
-      <GamesGrid />
-      <MoreGamesGrid />
-      <NewLaunchGames />
-      <FeaturedGames />
-      <OurProviders />
-      <RecentGames />
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-1 mt-2">
         <aside className="hidden lg:block lg:col-span-2">
           <LeftSidebar />
         </aside>
         <section className="lg:col-span-7 space-y-1">
+          <PopularEvents />
+          <PromotionalBanners />
+          <GamesGrid />
+          <MoreGamesGrid />
+          <NewLaunchGames />
+          <FeaturedGames />
+          <OurProviders />
+          <RecentGames />
         </section>
         <aside className="lg:col-span-3">
           <RightSidebar />
