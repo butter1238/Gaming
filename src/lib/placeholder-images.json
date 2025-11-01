@@ -39,7 +39,7 @@
     {
       "id": "casino-4",
       "description": "Thumbnail for a live casino game",
-      "imageUrl": "https://images.unsplash.com/photo-1590308272905-e1a8b1555915?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkaWNlJTIwY3JhcHN8ZW58MHx8fHwxNzYxODkwOTM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1590308272905-e1a8b1555915?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkaWNlJTIwY3JhcHN8ZW58MHx8fHwxNzYxODkwOTM2fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "dice craps"
     },
     {
@@ -71,7 +71,7 @@
       "id": "game-mines",
       "title": "Mines",
       "description": "Promotional image for the Mines game.",
-      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "mines game"
     },
     {
@@ -173,17 +173,73 @@
       "imageHint": "stair pong"
     },
     {
+      "id": "recent-32-cards",
+      "title": "32 Cards",
+      "description": "Promotional image for 32 Cards game",
+      "imageUrl": "https://images.unsplash.com/photo-1597652579822-7d84b9e8432a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzY5NzY2NTI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "playing cards"
+    },
+    {
+      "id": "recent-baccarat",
+      "title": "Baccarat",
+      "description": "Promotional image for Baccarat game",
+      "imageUrl": "https://images.unsplash.com/photo-1605206232962-d9a243a7585f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWNjYXJhdCUyMGdhbWV8ZW58MHx8fHwxNzY5NzY2NDU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baccarat game"
+    },
+    {
+      "id": "recent-roulette",
+      "title": "Roulette",
+      "description": "Promotional image for Roulette game",
+      "imageUrl": "https://images.unsplash.com/photo-1599508704512-2f2d6b1e2e11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyb3VsZXR0ZSUyMHRhYmxlfGVufDB8fHx8MTc2OTc2NjQ2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "roulette table"
+    },
+    {
+      "id": "recent-worli-matka",
+      "title": "Worli Matka",
+      "description": "Promotional image for Worli Matka game",
+      "imageUrl": "https://images.unsplash.com/photo-1509422476901-41d62e1a3a29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXRrYSUyMGdhbWV8ZW58MHx8fHwxNzY5NzY2NDYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "matka game"
+    },
+    {
+      "id": "recent-queen-race",
+      "title": "Queen Race",
+      "description": "Promotional image for Queen Race game",
+      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "casino roulette"
+    },
+    {
+      "id": "recent-amar-akbar",
+      "title": "Amar Akbar Anthony",
+      "description": "Promotional image for Amar Akbar Anthony game",
+      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "slot machine"
+    },
+    {
+      "id": "recent-super-over",
+      "title": "Super Over",
+      "description": "Promotional image for Super Over game",
+      "imageUrl": "https://images.unsplash.com/photo-1552042814-192a60814d59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmlja2V0JTIwYmFsbHxlbnwwfHx8fDE3NjY1Njg3ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cricket ball"
+    },
+    {
+      "id": "recent-lottery",
+      "title": "Lottery",
+      "description": "Promotional image for Lottery game",
+      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "lottery game"
+    },
+    {
       "id": "casino-poker-20-20",
       "title": "Poker 20-20",
       "description": "Promotional image for Poker 20-20 game",
-      "imageUrl": "https://images.unsplash.com/photo-1670251400844-26c200b75a0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwb2tlciUyMGdhbWV8ZW58MHx8fHwxNzYxODQ3ODQ0fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1670251400844-26c200b75a0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwb2tlciUyMGdhbWV8ZW58MHx8fHwxNzYxODQ3ODQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "poker game"
     },
     {
       "id": "casino-poker-1-day",
       "title": "Poker 1 Day",
       "description": "Promotional image for Poker 1 Day game",
-      "imageUrl": "https://images.unsplash.com/photo-1586855471379-27e05b3006ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cG9rZXIlMjBnYW1lfGVufDB8fHx8MTc2MTg0Nzg0NHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1586855471379-27e05b3006ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cG9rZXIlMjBnYW1lfGVufDB8fHx8MTc2MTg0Nzg0NHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "poker game"
     },
     {
@@ -197,35 +253,35 @@
       "id": "casino-andar-bahar",
       "title": "Andar Bahar",
       "description": "Promotional image for Andar Bahar game",
-      "imageUrl": "https://images.unsplash.com/photo-1601162937667-08f083516d57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1601162937667-08f083516d57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "card game"
     },
     {
       "id": "casino-teenpatti-one-day",
       "title": "Teenpatti One Day",
       "description": "Promotional image for Teenpatti One Day game",
-      "imageUrl": "https://images.unsplash.com/photo-1600248131696-d5c5fe996dfa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWVucGF0dGklMjBnYW1lfGVufDB8fHx8MTc2MTkwNzYwMnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600248131696-d5c5fe996dfa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWVucGF0dGklMjBnYW1lfGVufDB8fHx8MTc2MTkwNzYwMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "teenpatti game"
     },
     {
       "id": "casino-test-teenpatti",
       "title": "Test Teenpatti",
       "description": "Promotional image for Test Teenpatti game",
-      "imageUrl": "https://images.unsplash.com/photo-1642278460334-a65640d55509?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWVucGF0dGklMjBnYW1lfGVufDB8fHx8MTc2MTkwNzYwMnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1642278460334-a65640d55509?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWVucGF0dGklMjBnYW1lfGVufDB8fHx8MTc2MTkwNzYwMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "teenpatti game"
     },
     {
       "id": "casino-2-card-teenpatti",
       "title": "2 Card Teenpatti One Day",
       "description": "Promotional image for 2 Card Teenpatti One Day game",
-      "imageUrl": "https://images.unsplash.com/photo-1627457909148-00932761cd2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWVucGF0dGklMjBnYW1lfGVufDB8fHx8MTc2MTkwNzYwMnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1627457909148-00932761cd2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWVucGF0dGklMjBnYW1lfGVufDB8fHx8MTc2MTkwNzYwMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "teenpatti game"
     },
     {
       "id": "casino-muflis-teenpatti",
       "title": "Muflis TeenPatti One Day",
       "description": "Promotional image for Muflis TeenPatti One Day game",
-      "imageUrl": "https://images.unsplash.com/photo-1577271982233-94b63128d1ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0ZWVucGF0dGklMjBnYW1lfGVufDB8fHx8MTc2MTkwNzYwMnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1577271982233-94b63128d1ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0ZWVucGF0dGklMjBnYW1lfGVufDB8fHx8MTc2MTkwNzYwMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "teenpatti game"
     },
     {
@@ -260,7 +316,7 @@
       "id": "casino-7-up-down",
       "title": "7 up & down",
       "description": "Promotional image for 7 up & down game",
-      "imageUrl": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaWNlJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaWNlJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "dice game"
     },
     {
@@ -285,34 +341,6 @@
       "imageHint": "matka game"
     },
     {
-      "id": "recent-queen-race",
-      "title": "Queen Race",
-      "description": "Promotional image for Queen Race game",
-      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "casino roulette"
-    },
-    {
-      "id": "recent-amar-akbar",
-      "title": "Amar Akbar Anthony",
-      "description": "Promotional image for Amar Akbar Anthony game",
-      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "slot machine"
-    },
-    {
-      "id": "recent-super-over",
-      "title": "Super Over",
-      "description": "Promotional image for Super Over game",
-      "imageUrl": "https://images.unsplash.com/photo-1552042814-192a60814d59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmlja2V0JTIwYmFsbHxlbnwwfHx8fDE3NjY1Njg3ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cricket ball"
-    },
-    {
-      "id": "recent-lottery",
-      "title": "Lottery",
-      "description": "Promotional image for Lottery game",
-      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "lottery game"
-    },
-    {
       "id": "mac88-32-cards",
       "description": "Promotional image for 32 Cards game",
       "imageUrl": "https://images.unsplash.com/photo-1599762953232-044715b57e75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHwzMiUyMGNhcmRzJTIwZ2FtZXxlbnwwfHx8fDE3NjgzMzQ3NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -321,19 +349,19 @@
     {
       "id": "mac88-amar-akbar-anthony",
       "description": "Promotional image for Amar Akbar Anthony game",
-      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "slot machine"
     },
     {
       "id": "mac88-3-cards-judgement",
       "description": "Promotional image for 3 Cards Judgement game",
-      "imageUrl": "https://images.unsplash.com/photo-1560327317-031f46d0e995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwb2tlciUyMGNhcmRzfGVufDB8fHx8MTc2MTg5MDkzN3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1560327317-031f46d0e995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwb2tlciUyMGNhcmRzfGVufDB8fHx8MTc2MTg5MDkzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "poker cards"
     },
     {
       "id": "mac88-queen-race",
       "description": "Promotional image for Queen Race game",
-      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "casino roulette"
     },
     {
@@ -345,7 +373,7 @@
     {
       "id": "mac88-super-over",
       "description": "Promotional image for Super Over 1 Day game",
-      "imageUrl": "https://images.unsplash.com/photo-1552042814-192a60814d59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmlja2V0JTIwYmFsbHxlbnwwfHx8fDE3NjY1Njg3ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1552042814-192a60814d59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmlja2V0JTIwYmFsbHxlbnwwfHx8fDE3NjY1Njg3ODl8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "cricket ball"
     },
     {
