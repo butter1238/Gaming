@@ -41,10 +41,10 @@ const OurProviders = () => {
                 data-ai-hint={image.imageHint}
               />
             </div>
-            <div className="p-2 flex justify-between items-center">
-              <p className="text-sm font-semibold text-card-foreground truncate">{image.title}</p>
-              <Button size="sm" className="shine-button text-xs h-6 px-2 bg-gray-600 hover:bg-gray-500 text-white rounded-sm">
-                Play Now <span className="ml-1">►</span>
+            <div className="p-2 flex flex-col sm:flex-row justify-between items-center sm:items-center gap-2 sm:gap-0">
+              <p className="text-sm font-semibold text-card-foreground truncate text-center sm:text-left">{image.title}</p>
+              <Button size="sm" className="shine-button text-xs h-6 px-2 bg-gray-600 hover:bg-gray-500 text-white rounded-sm w-full sm:w-auto">
+                Play Now <span className="ml-1 hidden sm:inline">►</span>
               </Button>
             </div>
           </div>
