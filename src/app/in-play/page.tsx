@@ -17,13 +17,15 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
+import { Pin, Play, Tv } from 'lucide-react';
+import Link from 'next/link';
 
 const InPlayPage = () => {
   const carouselImages = PlaceHolderImages.filter(img =>
     img.id.startsWith('carousel-')
   );
 
-  const events = [
+  const cricketEvents = [
     {
       name: "ICC Women's Cricket World Cup",
       odds: [null, null, null, null, null, null],
@@ -36,6 +38,22 @@ const InPlayPage = () => {
       name: 'Tamil Nadu v Vidarbha',
       odds: ['1.98', '2.0', null, null, '1.98', '2.0'],
     },
+  ];
+
+  const footballEvents = [
+    { name: 'Villarreal v Rayo Vallecano', time: '12:06', odds: ['1.74', '1.75', null, null, '5.7', '5.8'], icons: ['play', 'b', 'g'] },
+    { name: 'Hertha Berlin v Dynamo Dresden', time: '12:07', odds: ['1.4', '1.42', null, null, '11.5', '12.5'], icons: ['play', 'b', 'g'] },
+    { name: 'Nurnberg v Braunschweig', time: '12:07', odds: ['1.38', '1.4', null, null, '12.5', '13.5'], icons: ['play', 'b', 'g'] },
+    { name: 'Karlsruhe v Schalke 04', time: '12:07', odds: ['3.7', '3.8', null, null, '2.72', '2.76'], icons: ['play', 'b', 'g'] },
+    { name: 'West Brom v Sheff Wed', time: '12:10', odds: ['1.53', '1.54', null, null, '8', '8.2'], icons: ['play', 'b', 'g'] },
+    { name: 'Norwich v Hull', time: '12:10', odds: ['2.06', '2.12', null, null, '3.8', '3.9'], icons: ['play', 'b', 'g'] },
+    { name: 'Leicester v Blackburn', time: '12:12', odds: ['1.96', '1.97', null, null, '4.9', '5'], icons: ['g'] },
+    { name: 'Calcio Avellino SSD v Reggiana', time: '12:14', odds: ['2.8', '2.98', null, null, '4.7', '5.2'], icons: ['g'] },
+    { name: 'Bali Utd Pusam v Persib Bandung', time: '12:15', odds: ['4.3', '22', null, null, '1.68', '2.54'], icons: ['g'] },
+    { name: 'Falkenbergs v Vasteras SK', time: '12:15', odds: ['5.7', '5.9', null, null, '1.96', '2.02'], icons: ['g'] },
+    { name: 'Chelsea (W) v London City Lionesses', time: '12:15', odds: ['1.11', '1.13', null, null, '46', '65'], icons: ['g'] },
+    { name: 'Orgryte v Kalmar FF', time: '12:15', odds: ['6.2', '6.8', null, null, '1.65', '1.69'], icons: ['g'] },
+    { name: 'Reading U21 v Fulham U21', time: '12:16', odds: ['4.2', '4.4', null, null, '2', '2.06'], icons: ['g'] },
   ];
 
   return (
@@ -84,7 +102,7 @@ const InPlayPage = () => {
                     <TabsTrigger value="tomorrow" className="flex-1 rounded-tr-md rounded-b-none text-sm font-bold bg-muted data-[state=active]:bg-slate-700 data-[state=active]:text-white data-[state=active]:shadow-none">Tomorrow</TabsTrigger>
                 </TabsList>
                 <TabsContent value="in-play">
-                    <div className="bg-card border-t-0 rounded-b-md">
+                    <div className="bg-card border-t-0 rounded-b-md space-y-2">
                         <div className="p-2 border-b flex justify-between items-center bg-slate-800 text-white">
                             <h3 className="font-bold text-sm">Cricket</h3>
                             <div className="flex items-center gap-2 text-xs">
@@ -104,7 +122,7 @@ const InPlayPage = () => {
                                 </TableRow>
                                 </TableHeader>
                                 <TableBody>
-                                {events.map((event, index) => (
+                                {cricketEvents.map((event, index) => (
                                     <TableRow key={index}>
                                     <TableCell className="font-medium text-left">
                                         <div className="flex items-center gap-2">
@@ -128,6 +146,70 @@ const InPlayPage = () => {
                                         {event.odds[4] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[4]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
                                         {event.odds[5] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[5]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
                                         </div>
+                                    </TableCell>
+                                    </TableRow>
+                                ))}
+                                </TableBody>
+                            </Table>
+                        </div>
+                         <div className="p-2 border-b flex justify-between items-center bg-slate-800 text-white mt-2">
+                            <h3 className="font-bold text-sm">Football</h3>
+                            <div className="flex items-center gap-2 text-xs">
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ LIVE</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ VIRTUAL</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ PREMIUM</Button>
+                            </div>
+                        </div>
+                        <div className="overflow-x-auto">
+                            <Table>
+                                <TableHeader>
+                                <TableRow className="hover:bg-transparent">
+                                    <TableHead className="text-left w-[50%]"></TableHead>
+                                    <TableHead className="text-center">1</TableHead>
+                                    <TableHead className="text-center">X</TableHead>
+                                    <TableHead className="text-center">2</TableHead>
+                                    <TableHead className="text-center"></TableHead>
+                                </TableRow>
+                                </TableHeader>
+                                <TableBody>
+                                {footballEvents.map((event, index) => (
+                                    <TableRow key={index}>
+                                    <TableCell className="font-medium text-left">
+                                        <div className="flex items-start gap-2">
+                                            <span className="text-green-500 text-lg mt-1">•</span>
+                                            <div>
+                                                <Link href="#" className="hover:underline">{event.name}</Link>
+                                                <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
+                                                    {event.icons.includes('play') && <Play size={14} className="text-blue-400 fill-current" />}
+                                                    {event.icons.includes('b') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">B</span>}
+                                                    {event.icons.includes('g') && <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">G</span>}
+                                                    <span>{event.time}</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex justify-end items-center gap-1">
+                                        {event.odds[0] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[0]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        {event.odds[1] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[1]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex justify-center items-center gap-1">
+                                        {event.odds[2] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[2]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        {event.odds[3] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[3]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex items-center gap-1">
+                                        {event.odds[4] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[4]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        {event.odds[5] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[5]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        </div>
+                                    </TableCell>
+                                     <TableCell className="text-center">
+                                        <Button variant="ghost" size="icon" className="h-6 w-6">
+                                            <Pin size={16} />
+                                        </Button>
                                     </TableCell>
                                     </TableRow>
                                 ))}
@@ -137,57 +219,10 @@ const InPlayPage = () => {
                     </div>
                 </TabsContent>
                 <TabsContent value="today">
-                    <div className="bg-card border-t-0 rounded-b-md">
-                        <div className="p-2 border-b flex justify-between items-center bg-slate-800 text-white">
-                            <h3 className="font-bold text-sm">Cricket</h3>
-                            <div className="flex items-center gap-2 text-xs">
-                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ LIVE</Button>
-                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ VIRTUAL</Button>
-                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ PREMIUM</Button>
-                            </div>
-                        </div>
-                        <div className="overflow-x-auto">
-                            <Table>
-                                <TableHeader>
-                                <TableRow className="hover:bg-transparent">
-                                    <TableHead className="text-left w-[50%]"></TableHead>
-                                    <TableHead className="text-center">1</TableHead>
-                                    <TableHead className="text-center">X</TableHead>
-                                    <TableHead className="text-center">2</TableHead>
-                                </TableRow>
-                                </TableHeader>
-                                <TableBody>
-                                {events.map((event, index) => (
-                                    <TableRow key={index}>
-                                    <TableCell className="font-medium text-left">
-                                        <div className="flex items-center gap-2">
-                                            {event.name}
-                                        </div>
-                                    </TableCell>
-                                    <TableCell className="p-0">
-                                        <div className="flex justify-end items-center gap-1">
-                                        {event.odds[0] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[0]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
-                                        {event.odds[1] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[1]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
-                                        </div>
-                                    </TableCell>
-                                    <TableCell className="p-0">
-                                        <div className="flex justify-center items-center gap-1">
-                                        {event.odds[2] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[2]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
-                                        {event.odds[3] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[3]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
-                                        </div>
-                                    </TableCell>
-                                    <TableCell className="p-0">
-                                        <div className="flex items-center gap-1">
-                                        {event.odds[4] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[4]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
-                                        {event.odds[5] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[5]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
-                                        </div>
-                                    </TableCell>
-                                    </TableRow>
-                                ))}
-                                </TableBody>
-                            </Table>
-                        </div>
-                    </div>
+                    {/* Content for Today tab can be added here */}
+                </TabsContent>
+                 <TabsContent value="tomorrow">
+                    {/* Content for Tomorrow tab can be added here */}
                 </TabsContent>
             </Tabs>
         </div>
