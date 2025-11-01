@@ -27,7 +27,7 @@
     {
       "id": "casino-2",
       "description": "Thumbnail for a live casino game",
-      "imageUrl": "https://images.unsplash.com/photo-1674645164141-00b6ef3047b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibGFja2phY2slMjB0YWJsZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1674645164141-00b6ef3047b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibGFja2phY2slMjB0YWJsZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "blackjack table"
     },
     {
@@ -45,13 +45,13 @@
     {
       "id": "popular-events-banner",
       "description": "Banner showing popular sports events",
-      "imageUrl": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBjb2xsYWdlfGVufDB8fHx8MTc2NjM5MTU2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBjb2xsYWdlfGVufDB8fHx8MTc2NjM5MTU2NHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "sports collage"
     },
     {
       "id": "promo-sports",
       "description": "Promotional banner for sports",
-      "imageUrl": "https://images.unsplash.com/photo-1759688983882-cf2b54df1562?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcG9ydHMlMjB0cm9waHl8ZW58MHx8fHwxNzYxOTA1Mzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1759688983882-cf2b54df1562?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcG9ydHMlMjB0cm9waHl8ZW58MHx8fHwxNzYxOTA1Mzc5fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "sports trophy"
     },
     {
@@ -71,7 +71,7 @@
       "id": "game-mines",
       "title": "Mines",
       "description": "Promotional image for the Mines game.",
-      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "mines game"
     },
     {
