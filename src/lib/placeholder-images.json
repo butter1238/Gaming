@@ -57,7 +57,7 @@
     {
       "id": "promo-sports-book",
       "description": "Promotional banner for sports book",
-      "imageUrl": "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcG9ydHMlMjBwbGF5ZXJzfGVufDB8fHx8MTc2NjQ3OTY4N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcG9ydHMlMjBwbGF5ZXJzfGVufDB8fHx8MTc2NjQ3OTY4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sports players collage"
     },
     {
@@ -113,7 +113,7 @@
       "id": "new-launch-poison-teenpatti",
       "title": "Poison Teenpatti",
       "description": "Promotional image for the Poison Teenpatti game.",
-      "imageUrl": "https://images.unsplash.com/photo-1501003878151-d3cb87799705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1501003878151-d3cb87799705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "card game"
     },
     {
@@ -239,14 +239,14 @@
       "id": "provider-mac-excite",
       "title": "Mac Excite",
       "description": "Image for Mac Excite game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1726004721104-664fa88b1160?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjBleGNpdGV8ZW58MHx8fHwxNzYxOTkxMjQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1726004721104-664fa88b1160?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjBleGNpdGV8ZW58MHx8fHwxNzYxOTkxMjQzfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "casino excite"
     },
     {
       "id": "provider-mac88",
       "title": "Mac88",
       "description": "Image for Mac88 game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1678501512127-0cd403983940?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXNpbm8lMjBtYWM4OHxlbnwwfHx8fDE3NjE5OTEyNDN8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1678501512127-0cd403983940?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXNpbm8lMjBtYWM4OHxlbnwwfHx8fDE3NjE5OTEyNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "casino mac88"
     },
     {
@@ -342,14 +342,14 @@
       "id": "provider-netent",
       "title": "NetEnt",
       "description": "Image for NetEnt game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1614036136947-f64431522198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuZXRlbnR8ZW58MHx8fHwxNzY3MTY3MDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1614036136947-f64431522198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuZXRlbnR8ZW58MHx8fHwxNzY3MTY3MDMwfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "netent gaming"
     },
     {
       "id": "provider-play-n-go",
       "title": "Play'n GO",
       "description": "Image for Play'n GO game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1511882155663-5182e1b19323?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGF5JTIwbiUyMGdvfGVufDB8fHx8MTc2NzE2NzAzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1511882155663-5182e1b19323?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGF5JTIwbiUyMGdvfGVufDB8fHx8MTc2NzE2NzAzMHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "playngo gaming"
     }
   ]
