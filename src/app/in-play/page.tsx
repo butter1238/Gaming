@@ -72,6 +72,25 @@ const InPlayPage = () => {
     { name: 'Bernet, Henry vs. Tirante, Thiago Agustin', time: '18:00', odds: [null, null, null, null, null, null], icons: ['p'] },
   ];
 
+  const politicsEvents = [
+    { name: 'Bihar Election 2025', time: '30/11/2025 22:30', odds: [null, null, null, null, null, null], icons: ['f'] },
+  ];
+
+  const basketballEvents = [
+    { name: 'Enisey Krasnoyarsk vs. Zenit Saint Petersburg', time: '16:30', odds: [null, null, null, null, null, null], icons: ['p'] },
+    { name: 'Yalova VIP Genclik vs. Edirne Dsi', time: '16:30', odds: [null, null, null, null, null, null], icons: ['p'] },
+    { name: 'ZKK Crvena Zvezda vs. ZKK Duga Sabac', time: '17:00', odds: [null, null, null, null, null, null], icons: ['p'] },
+    { name: 'Portimonense SC vs. CAB Madeira', time: '17:00', odds: [null, null, null, null, null, null], icons: ['p'] },
+    { name: 'Darussafaka vs. Final Spor', time: '17:15', odds: [null, null, null, null, null, null], icons: [] },
+    { name: 'Kecioren Belediyesi Baglum vs. Eskisehir Birey Koleji', time: '17:30', odds: [null, null, null, null, null, null], icons: ['p'] },
+    { name: 'Canakkale Belediyespor vs. Fenerbahce SK', time: '17:30', odds: [null, null, null, null, null, null], icons: [] },
+    { name: 'Tesvikiye SK vs. Abb Egospor', time: '17:30', odds: [null, null, null, null, null, null], icons: ['p'] },
+    { name: 'Kutahya Belediye vs. Beylikduzu Basket', time: '17:30', odds: [null, null, null, null, null, null], icons: ['p'] },
+    { name: 'Turk Telekom vs. Galatasaray SK', time: '18:00', odds: [null, null, null, null, null, null], icons: ['p'] },
+    { name: 'Athinaikos vs. Mgs Panseraikos', time: '18:00', odds: [null, null, null, null, null, null], icons: [] },
+  ];
+
+
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
       <div className="space-y-4">
@@ -297,6 +316,133 @@ const InPlayPage = () => {
                                 </TableBody>
                             </Table>
                         </div>
+
+                        <div className="p-2 border-b flex justify-between items-center bg-slate-800 text-white mt-2">
+                            <h3 className="font-bold text-sm">Politics</h3>
+                            <div className="flex items-center gap-2 text-xs">
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ LIVE</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ VIRTUAL</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ PREMIUM</Button>
+                            </div>
+                        </div>
+                        <div className="overflow-x-auto">
+                            <Table>
+                                <TableHeader>
+                                <TableRow className="hover:bg-transparent">
+                                    <TableHead className="text-left w-[50%]"></TableHead>
+                                    <TableHead className="text-center">1</TableHead>
+                                    <TableHead className="text-center">X</TableHead>
+                                    <TableHead className="text-center">2</TableHead>
+                                    <TableHead className="text-center"></TableHead>
+                                </TableRow>
+                                </TableHeader>
+                                <TableBody>
+                                {politicsEvents.map((event, index) => (
+                                    <TableRow key={index}>
+                                    <TableCell className="font-medium text-left">
+                                        <div className="flex items-start gap-2">
+                                            <span className="text-green-500 text-lg mt-1">•</span>
+                                            <div>
+                                                <Link href="#" className="hover:underline">{event.name}</Link>
+                                                <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
+                                                    {event.icons.includes('f') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">F</span>}
+                                                    <span>{event.time}</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex justify-end items-center gap-1">
+                                            <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold">-</div>
+                                            <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold">-</div>
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex justify-center items-center gap-1">
+                                            <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold">-</div>
+                                            <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold">-</div>
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex items-center gap-1">
+                                            <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold">-</div>
+                                            <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold">-</div>
+                                        </div>
+                                    </TableCell>
+                                     <TableCell className="text-center">
+                                        <Button variant="ghost" size="icon" className="h-6 w-6">
+                                            <Pin size={16} />
+                                        </Button>
+                                    </TableCell>
+                                    </TableRow>
+                                ))}
+                                </TableBody>
+                            </Table>
+                        </div>
+                        
+                        <div className="p-2 border-b flex justify-between items-center bg-slate-800 text-white mt-2">
+                            <h3 className="font-bold text-sm">Basketball</h3>
+                            <div className="flex items-center gap-2 text-xs">
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ LIVE</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ VIRTUAL</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ PREMIUM</Button>
+                            </div>
+                        </div>
+                        <div className="overflow-x-auto">
+                            <Table>
+                                <TableHeader>
+                                <TableRow className="hover:bg-transparent">
+                                    <TableHead className="text-left w-[50%]"></TableHead>
+                                    <TableHead className="text-center">1</TableHead>
+                                    <TableHead className="text-center">X</TableHead>
+                                    <TableHead className="text-center">2</TableHead>
+                                    <TableHead className="text-center"></TableHead>
+                                </TableRow>
+                                </TableHeader>
+                                <TableBody>
+                                {basketballEvents.map((event, index) => (
+                                    <TableRow key={index}>
+                                    <TableCell className="font-medium text-left">
+                                        <div className="flex items-start gap-2">
+                                            <span className="text-green-500 text-lg mt-1">•</span>
+                                            <div>
+                                                <Link href="#" className="hover:underline">{event.name}</Link>
+                                                <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
+                                                    {event.icons.includes('p') && <span className="bg-purple-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
+                                                    <span>{event.time}</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex justify-end items-center gap-1">
+                                            <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold">-</div>
+                                            <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold">-</div>
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex justify-center items-center gap-1">
+                                            <div className="h-8 w-16 bg-gray-700 rounded-md" />
+                                            <div className="h-8 w-16 bg-gray-700 rounded-md" />
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex items-center gap-1">
+                                            <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold">-</div>
+                                            <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold">-</div>
+                                        </div>
+                                    </TableCell>
+                                     <TableCell className="text-center">
+                                        <Button variant="ghost" size="icon" className="h-6 w-6">
+                                            <Pin size={16} />
+                                        </Button>
+                                    </TableCell>
+                                    </TableRow>
+                                ))}
+                                </TableBody>
+                            </Table>
+                        </div>
+
                     </div>
                 </TabsContent>
                 <TabsContent value="today">
