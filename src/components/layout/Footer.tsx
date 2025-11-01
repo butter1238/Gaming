@@ -47,16 +47,6 @@ const Footer = () => {
 
         </div>
       </footer>
-      <div className="lg:hidden h-16" />
-      <div className="lg:hidden fixed bottom-0 left-0 right-0 bg-card border-t z-40">
-        <div className="flex justify-around items-center h-16">
-          <FooterIconLink href="/" icon={<Home />} label="Home" />
-          <FooterIconLink href="/in-play" icon={<Zap />} label="In-Play" />
-          <FooterIconLink href="/casino" icon={<Spade />} label="Casino" />
-          <FooterIconLink href="/search" icon={<Search />} label="Search" />
-          <FooterIconLink href="/profile" icon={<User />} label="Profile" />
-        </div>
-      </div>
     </>
   );
 };
