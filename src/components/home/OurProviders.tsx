@@ -43,7 +43,7 @@ const OurProviders = () => {
             </div>
             <div className="p-2 flex justify-between items-center">
               <p className="text-sm font-semibold text-card-foreground truncate">{image.title}</p>
-              <Button size="sm" className="text-xs h-6 px-2 bg-gray-600 hover:bg-gray-500 text-white rounded-sm">
+              <Button size="sm" className="shine-button text-xs h-6 px-2 bg-gray-600 hover:bg-gray-500 text-white rounded-sm">
                 Play Now <span className="ml-1">►</span>
               </Button>
             </div>
