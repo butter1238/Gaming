@@ -33,7 +33,7 @@
     {
       "id": "casino-3",
       "description": "Thumbnail for a live casino game",
-      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "slot machine"
     },
     {
@@ -239,6 +239,62 @@
       "description": "Antillephone N.V. Verified gaming license logo",
       "imageUrl": "https://images.unsplash.com/photo-1594191632128-406d44b5f49e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZXJpZmllZCUyMHNlYWx8ZW58MHx8fHwxNzY3MDg0MTExfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "verified seal"
+    },
+    {
+      "id": "provider-creed",
+      "title": "Creed",
+      "description": "Promotional image for Creed gaming provider.",
+      "imageUrl": "https://images.unsplash.com/photo-1542035951-cb5a85553193?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjcwODAwODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "casino creed"
+    },
+    {
+      "id": "provider-mac-excite",
+      "title": "Mac Excite",
+      "description": "Promotional image for Mac Excite gaming provider.",
+      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "casino excite"
+    },
+    {
+      "id": "provider-mac88",
+      "title": "Mac88",
+      "description": "Promotional image for Mac88 gaming provider.",
+      "imageUrl": "https://images.unsplash.com/photo-1517232115160-ff93364542dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaXZlJTIwY2FzaW5vfGVufDB8fHx8MTc2MTkwNDMwNXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "casino mac"
+    },
+    {
+      "id": "provider-mac88-virtual",
+      "title": "Mac88 Virtual",
+      "description": "Promotional image for Mac88 Virtual gaming provider.",
+      "imageUrl": "https://images.unsplash.com/photo-1598295180434-bab591416209?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29sb3IlMjBnYW1lfGVufDB8fHx8MTc2MTkwNDMwNXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "casino virtual"
+    },
+    {
+      "id": "provider-fun-games",
+      "title": "Fun Games",
+      "description": "Promotional image for Fun Games gaming provider.",
+      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXNpbm8lMjBnYW1lfGVufDB8fHx8MTc2MTgyODU1MXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "casino fun"
+    },
+    {
+      "id": "provider-evolution-gaming",
+      "title": "Evolution Gaming",
+      "description": "Promotional image for Evolution Gaming provider.",
+      "imageUrl": "https://images.unsplash.com/photo-1501003878151-d3cb87799705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "casino evolution"
+    },
+    {
+      "id": "provider-ezugi",
+      "title": "Ezugi",
+      "description": "Promotional image for Ezugi gaming provider.",
+      "imageUrl": "https://images.unsplash.com/photo-1708863827475-57e0f0728bfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWNlJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "casino ezugi"
+    },
+    {
+      "id": "provider-vivo-gaming",
+      "title": "Vivo Gaming",
+      "description": "Promotional image for Vivo Gaming provider.",
+      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "casino vivo"
     }
   ]
 }
