@@ -113,36 +113,36 @@ const MainContent = () => {
       </Carousel>
 
       <div className="flex gap-2">
-        <Button className="w-full bg-cyan-500 hover:bg-cyan-600 text-white font-bold">
+        <Button className="w-full bg-slate-800 hover:bg-slate-700 text-white font-bold rounded-md">
           EXCHANGE
         </Button>
-        <Button className="w-full bg-sky-500 hover:bg-sky-600 text-white font-bold">
+        <Button variant="outline" className="w-full bg-sky-500 hover:bg-sky-600 border-sky-500 text-white font-bold rounded-md">
           SPORTSBOOK
         </Button>
       </div>
 
       <div className="bg-card border rounded-md">
-        <div className="p-2 border-b flex justify-between items-center">
-            <h3 className="font-bold text-sm">Highlights</h3>
+        <div className="p-2 border-b flex justify-between items-center bg-gray-800 rounded-t-md">
+            <h3 className="font-bold text-sm text-white">Highlights</h3>
             <div className="flex items-center gap-2 text-xs">
-                <Button variant="ghost" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-700">+ LIVE</Button>
-                <Button variant="ghost" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-700">+ VIRTUAL</Button>
-                <Button variant="ghost" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-700">+ PREMIUM</Button>
-                <Button variant="destructive" size="sm" className="h-6 px-2 text-xs">VIEW BY</Button>
+                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-600 rounded-sm">+ LIVE</Button>
+                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-600 rounded-sm">+ VIRTUAL</Button>
+                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-600 rounded-sm">+ PREMIUM</Button>
+                <Button variant="destructive" size="sm" className="h-6 px-2 text-xs rounded-sm">VIEW BY</Button>
             </div>
         </div>
         <Tabs defaultValue="cricket" className="w-full">
-          <TabsList className="w-full justify-start rounded-none bg-transparent border-b p-0 m-0 overflow-x-auto hide-scrollbar">
-            <TabsTrigger value="cricket" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none">Cricket</TabsTrigger>
-            <TabsTrigger value="football" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none">Football</TabsTrigger>
-            <TabsTrigger value="tennis" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none">Tennis</TabsTrigger>
-            <TabsTrigger value="casino" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none">Casino</TabsTrigger>
-            <TabsTrigger value="sports-book" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none whitespace-nowrap">Sports book</TabsTrigger>
-            <TabsTrigger value="horse-racing" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none whitespace-nowrap">Horse Racing</TabsTrigger>
-            <TabsTrigger value="greyhound-racing" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none whitespace-nowrap">Greyhound Racing</TabsTrigger>
-            <TabsTrigger value="binary" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none">Binary</TabsTrigger>
-            <TabsTrigger value="kabaddi" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none">Kabaddi</TabsTrigger>
-            <TabsTrigger value="politics" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none">Politics</TabsTrigger>
+          <TabsList className="w-full justify-start rounded-none bg-gray-800 p-0 m-0 overflow-x-auto hide-scrollbar">
+            <TabsTrigger value="cricket" className="rounded-none text-white data-[state=active]:text-white data-[state=active]:bg-black data-[state=active]:shadow-none px-4 py-2 text-sm font-bold">Cricket</TabsTrigger>
+            <TabsTrigger value="football" className="rounded-none text-white data-[state=active]:text-white data-[state=active]:bg-black data-[state=active]:shadow-none px-4 py-2 text-sm font-bold">Football</TabsTrigger>
+            <TabsTrigger value="tennis" className="rounded-none text-white data-[state=active]:text-white data-[state=active]:bg-black data-[state=active]:shadow-none px-4 py-2 text-sm font-bold">Tennis</TabsTrigger>
+            <TabsTrigger value="casino" className="rounded-none text-white data-[state=active]:text-white data-[state=active]:bg-black data-[state=active]:shadow-none px-4 py-2 text-sm font-bold">Casino</TabsTrigger>
+            <TabsTrigger value="sports-book" className="rounded-none text-white data-[state=active]:text-white data-[state=active]:bg-black data-[state=active]:shadow-none px-4 py-2 text-sm font-bold whitespace-nowrap">Sports book</TabsTrigger>
+            <TabsTrigger value="horse-racing" className="rounded-none text-white data-[state=active]:text-white data-[state=active]:bg-black data-[state=active]:shadow-none px-4 py-2 text-sm font-bold whitespace-nowrap">Horse Racing</TabsTrigger>
+            <TabsTrigger value="greyhound-racing" className="rounded-none text-white data-[state=active]:text-white data-[state=active]:bg-black data-[state=active]:shadow-none px-4 py-2 text-sm font-bold whitespace-nowrap">Greyhound Racing</TabsTrigger>
+            <TabsTrigger value="binary" className="rounded-none text-white data-[state=active]:text-white data-[state=active]:bg-black data-[state=active]:shadow-none px-4 py-2 text-sm font-bold">Binary</TabsTrigger>
+            <TabsTrigger value="kabaddi" className="rounded-none text-white data-[state=active]:text-white data-[state=active]:bg-black data-[state=active]:shadow-none px-4 py-2 text-sm font-bold">Kabaddi</TabsTrigger>
+            <TabsTrigger value="politics" className="rounded-none text-white data-[state=active]:text-white data-[state=active]:bg-black data-[state=active]:shadow-none px-4 py-2 text-sm font-bold">Politics</TabsTrigger>
           </TabsList>
           <TabsContent value="cricket">
             <div className="overflow-x-auto">
@@ -208,3 +208,5 @@ const MainContent = () => {
 };
 
 export default MainContent;
+
+    
