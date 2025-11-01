@@ -22,9 +22,9 @@ export default function Home() {
           <GamesGrid />
           <MoreGamesGrid />
           <NewLaunchGames />
+          <RecentGames />
           <FeaturedGames />
           <OurProviders />
-          <RecentGames />
         </section>
         <aside className="lg:col-span-3">
           <RightSidebar />
