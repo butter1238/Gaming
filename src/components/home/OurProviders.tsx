@@ -20,6 +20,10 @@ const OurProviders = () => {
     'provider-spribe',
     'provider-gamzix',
     'provider-jili',
+    'provider-pragmatic-play',
+    'provider-red-tiger',
+    'provider-netent',
+    'provider-play-n-go',
   ];
 
   const sortedGameImages = gameImages.sort((a, b) => gameOrder.indexOf(a.id) - gameOrder.indexOf(b.id));

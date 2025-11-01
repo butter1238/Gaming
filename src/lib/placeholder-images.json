@@ -27,7 +27,7 @@
     {
       "id": "casino-2",
       "description": "Thumbnail for a live casino game",
-      "imageUrl": "https://images.unsplash.com/photo-1674645164141-00b6ef3047b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibGFja2phY2slMjB0YWJsZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1674645164141-00b6ef3047b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibGFja2phY2slMjB0YWJsZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "blackjack table"
     },
     {
@@ -71,7 +71,7 @@
       "id": "game-mines",
       "title": "Mines",
       "description": "Promotional image for the Mines game.",
-      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "mines game"
     },
     {
@@ -176,7 +176,7 @@
       "id": "recent-game-dragon-tiger",
       "title": "Dragon Tiger",
       "description": "Promotional image for Dragon Tiger game.",
-      "imageUrl": "https://images.unsplash.com/photo-1542035951-cb5a85553193?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjcwODAwODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1542035951-cb5a85553193?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjcwODAwODR8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "card game"
     },
     {
@@ -246,7 +246,7 @@
       "id": "provider-mac88",
       "title": "Mac88",
       "description": "Image for Mac88 game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1678501512127-0cd403983940?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXNpbm8lMjBtYWM4OHxlbnwwfHx8fDE3NjE5OTEyNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1678501512127-0cd403983940?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXNpbm8lMjBtYWM4OHxlbnwwfHx8fDE3NjE5OTEyNDN8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "casino mac88"
     },
     {
@@ -323,6 +323,34 @@
       "description": "Antillephone N.V. Verified gaming license logo",
       "imageUrl": "https://images.unsplash.com/photo-1594191632128-406d44b5f49e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZXJpZmllZCUyMHNlYWx8ZW58MHx8fHwxNzY3MDg0MTExfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "verified seal"
+    },
+    {
+      "id": "provider-pragmatic-play",
+      "title": "Pragmatic Play",
+      "description": "Image for Pragmatic Play game provider",
+      "imageUrl": "https://images.unsplash.com/photo-1614036136947-f64431522198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmFnbWF0aWMlMjBwbGF5fGVufDB8fHx8MTc2NzE2NzAzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pragmatic play"
+    },
+    {
+      "id": "provider-red-tiger",
+      "title": "Red Tiger",
+      "description": "Image for Red Tiger game provider",
+      "imageUrl": "https://images.unsplash.com/photo-1593539213123-5658639281a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZWQlMjB0aWdlcnxlbnwwfHx8fDE3NjcxNjcwMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red tiger"
+    },
+    {
+      "id": "provider-netent",
+      "title": "NetEnt",
+      "description": "Image for NetEnt game provider",
+      "imageUrl": "https://images.unsplash.com/photo-1614036136947-f64431522198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuZXRlbnR8ZW58MHx8fHwxNzY3MTY3MDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "netent gaming"
+    },
+    {
+      "id": "provider-play-n-go",
+      "title": "Play'n GO",
+      "description": "Image for Play'n GO game provider",
+      "imageUrl": "https://images.unsplash.com/photo-1511882155663-5182e1b19323?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGF5JTIwbiUyMGdvfGVufDB8fHx8MTc2NzE2NzAzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "playngo gaming"
     }
   ]
 }
