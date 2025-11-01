@@ -3,8 +3,8 @@ import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 const Footer = () => {
-  const gcLogo = PlaceHolderImages.find(img => img.id === 'footer-gc-logo');
-  const antillphoneLogo = PlaceHolderImages.find(img => img.id === 'footer-antillphone-logo');
+  const gcLogo = PlaceHolderImages.find(img => img.id === 'footer-gc-logo-new');
+  const antillphoneLogo = PlaceHolderImages.find(img => img.id === 'footer-antillphone-logo-new');
 
   return (
     <footer className="bg-card text-card-foreground border-t mt-8 py-4 hidden lg:block">
@@ -13,12 +13,12 @@ const Footer = () => {
         <div className="border rounded-md p-4 flex items-center gap-4 mb-4">
           <div className="flex items-center gap-4 border-r pr-4">
             {gcLogo && (
-              <div className="relative h-12 w-24 flex-shrink-0">
+              <div className="relative h-16 w-28 flex-shrink-0">
                 <Image src={gcLogo.imageUrl} alt={gcLogo.description} fill className="object-contain" data-ai-hint={gcLogo.imageHint} />
               </div>
             )}
             {antillphoneLogo && (
-              <div className="relative h-12 w-24 flex-shrink-0">
+              <div className="relative h-16 w-28 flex-shrink-0">
                 <Image src={antillphoneLogo.imageUrl} alt={antillphoneLogo.description} fill className="object-contain" data-ai-hint={antillphoneLogo.imageHint} />
               </div>
             )}
@@ -32,7 +32,7 @@ const Footer = () => {
           <p>Our website works best in the newest and last prior version of these browsers: Google Chrome. Firefox</p>
         </div>
         
-        <div className="flex justify-center gap-4 mb-4 text-sm">
+        <div className="flex justify-center gap-4 mb-4 text-sm border-t border-b py-2">
           <Link href="/privacy-policy" className="hover:underline">Privacy Policy</Link>
           <Link href="/terms-and-conditions" className="hover:underline">Terms And Conditions</Link>
           <Link href="/rules-and-regulations" className="hover:underline">Rules And Regulations</Link>
@@ -51,4 +51,3 @@ const Footer = () => {
 };
 
 export default Footer;
-    
