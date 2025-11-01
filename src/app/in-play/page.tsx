@@ -77,12 +77,65 @@ const InPlayPage = () => {
         </div>
 
         <div className="bg-card border rounded-md">
-            <Tabs defaultValue="today" className="w-full">
+            <Tabs defaultValue="in-play" className="w-full">
                 <TabsList className="w-full justify-start rounded-none bg-muted p-0 m-0 border-b">
                     <TabsTrigger value="in-play" className="flex-1 rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none text-sm font-bold bg-muted data-[state=active]:bg-card">In-Play</TabsTrigger>
                     <TabsTrigger value="today" className="flex-1 rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none text-sm font-bold bg-muted data-[state=active]:bg-card">Today</TabsTrigger>
                     <TabsTrigger value="tomorrow" className="flex-1 rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none text-sm font-bold bg-muted data-[state=active]:bg-card">Tomorrow</TabsTrigger>
                 </TabsList>
+                <TabsContent value="in-play">
+                    <div className="bg-card border-t rounded-b-md">
+                        <div className="p-2 border-b flex justify-between items-center bg-slate-700 text-white">
+                            <h3 className="font-bold text-sm">Cricket</h3>
+                            <div className="flex items-center gap-2 text-xs">
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-500 border-gray-500 rounded-sm">+ LIVE</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-500 border-gray-500 rounded-sm">+ VIRTUAL</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-500 border-gray-500 rounded-sm">+ PREMIUM</Button>
+                            </div>
+                        </div>
+                        <div className="overflow-x-auto">
+                            <Table>
+                                <TableHeader>
+                                <TableRow className="hover:bg-transparent">
+                                    <TableHead className="text-left w-[50%]"></TableHead>
+                                    <TableHead className="text-center">1</TableHead>
+                                    <TableHead className="text-center">X</TableHead>
+                                    <TableHead className="text-center">2</TableHead>
+                                </TableRow>
+                                </TableHeader>
+                                <TableBody>
+                                {events.map((event, index) => (
+                                    <TableRow key={index}>
+                                    <TableCell className="font-medium text-left">
+                                        <div className="flex items-center gap-2">
+                                            {event.name}
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex justify-end items-center gap-1">
+                                        {event.odds[0] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[0]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        {event.odds[1] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[1]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex justify-center items-center gap-1">
+                                        {event.odds[2] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[2]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        {event.odds[3] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[3]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="p-0">
+                                        <div className="flex items-center gap-1">
+                                        {event.odds[4] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[4]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        {event.odds[5] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[5]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                                        </div>
+                                    </TableCell>
+                                    </TableRow>
+                                ))}
+                                </TableBody>
+                            </Table>
+                        </div>
+                    </div>
+                </TabsContent>
                 <TabsContent value="today">
                     <div className="bg-card border-t rounded-b-md">
                         <div className="p-2 border-b flex justify-between items-center bg-slate-700 text-white">
