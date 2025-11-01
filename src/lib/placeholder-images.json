@@ -113,7 +113,7 @@
       "id": "new-launch-poison-teenpatti",
       "title": "Poison Teenpatti",
       "description": "Promotional image for the Poison Teenpatti game.",
-      "imageUrl": "https://images.unsplash.com/photo-1501003878151-d3cb87799705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1501003878151-d3cb87799705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "card game"
     },
     {
@@ -229,90 +229,6 @@
       "imageHint": "roulette casino"
     },
     {
-      "id": "provider-creed",
-      "title": "Creed",
-      "description": "Image for Creed game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1576420847647-0b7590de3dc4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXNpbm8lMjB3b21hbnxlbnwwfHx8fDE3NjE5OTEyNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "casino woman"
-    },
-    {
-      "id": "provider-mac-excite",
-      "title": "Mac Excite",
-      "description": "Image for Mac Excite game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1726004721104-664fa88b1160?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjBleGNpdGV8ZW58MHx8fHwxNzYxOTkxMjQzfDA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "casino excite"
-    },
-    {
-      "id": "provider-mac88",
-      "title": "Mac88",
-      "description": "Image for Mac88 game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1678501512127-0cd403983940?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXNpbm8lMjBtYWM4OHxlbnwwfHx8fDE3NjE5OTEyNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "casino mac88"
-    },
-    {
-      "id": "provider-mac88-virtual",
-      "title": "Mac88 Virtual",
-      "description": "Image for Mac88 Virtual game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1696431284448-f79911e62b40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx2aXJ0dWFsJTIwZ2FtZXN8ZW58MHx8fHwxNzYxOTkxMjQzfDA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "virtual games"
-    },
-    {
-      "id": "provider-fun-games",
-      "title": "Fun Games",
-      "description": "Image for Fun Games provider",
-      "imageUrl": "https://images.unsplash.com/photo-1642056446408-b674d89a2133?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmdW4lMjBnYW1lc3xlbnwwfHx8fDE3NjE5OTEyNDN8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "fun games"
-    },
-    {
-      "id": "provider-evolution-gaming",
-      "title": "Evolution Gaming",
-      "description": "Image for Evolution Gaming provider",
-      "imageUrl": "https://images.unsplash.com/photo-1734139890270-d9bea8b3fc55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxldm9sdXRpb24lMjBnYW1pbmd8ZW58MHx8fHwxNzYxOTkxMjQzfDA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "evolution gaming"
-    },
-    {
-      "id": "provider-ezugi",
-      "title": "Ezugi",
-      "description": "Image for Ezugi game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1653981215619-12a857d7f566?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlenVnaSUyMGdhbWluZ3xlbnwwfHx8fDE3NjE5OTEyNDN8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "ezugi gaming"
-    },
-    {
-      "id": "provider-vivo-gaming",
-      "title": "Vivo Gaming",
-      "description": "Image for Vivo Gaming provider",
-      "imageUrl": "https://images.unsplash.com/photo-1582806346149-1069ab0951db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2aXZvJTIwZ2FtaW5nfGVufDB8fHx8MTc2MTk5MTI0M3ww&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "vivo gaming"
-    },
-    {
-      "id": "provider-turbo-games",
-      "title": "Turbo Games",
-      "description": "Image for Turbo Games provider",
-      "imageUrl": "https://images.unsplash.com/photo-1555864400-cc47dd93d427?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0dXJibyUyMGdhbWVzfGVufDB8fHx8MTc2MTk5MTI0M3ww&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "turbo games"
-    },
-    {
-      "id": "provider-spribe",
-      "title": "Spribe",
-      "description": "Image for Spribe game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1552503711-1fac14efc47f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcHJpYmUlMjBnYW1pbmd8ZW58MHx8fHwxNzYxOTkxMjQzfDA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "spribe gaming"
-    },
-    {
-      "id": "provider-gamzix",
-      "title": "Gamzix",
-      "description": "Image for Gamzix game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1698512475067-74ed7c956c8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxnYW16aXglMjBnYW1pbmd8ZW58MHx8fHwxNzYxOTkxMjQzfDA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "gamzix gaming"
-    },
-    {
-      "id": "provider-jili",
-      "title": "Jili",
-      "description": "Image for Jili game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1653981215619-12a857d7f566?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxqaWxpJTIwZ2FtaW5nfGVufDB8fHx8MTc2MTk5MTI0M3ww&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "jili gaming"
-    },
-    {
       "id": "footer-gc-logo",
       "description": "GC gaming logo",
       "imageUrl": "https://images.unsplash.com/photo-1611108022131-6556b1b51b3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnYW1pbmclMjBsb2dvfGVufDB8fHx8MTc2NzA4NDExMXww&ixlib=rb-4.1.0&q=80&w=1080",
@@ -321,36 +237,8 @@
     {
       "id": "footer-antillphone-logo",
       "description": "Antillephone N.V. Verified gaming license logo",
-      "imageUrl": "https://images.unsplash.com/photo-1594191632128-406d44b5f49e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZXJpZmllZCUyMHNlYWx8ZW58MHx8fHwxNzY3MDg0MTExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1594191632128-406d44b5f49e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZXJpZmllZCUyMHNlYWx8ZW58MHx8fHwxNzY3MDg0MTExfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "verified seal"
-    },
-    {
-      "id": "provider-pragmatic-play",
-      "title": "Pragmatic Play",
-      "description": "Image for Pragmatic Play game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1614036136947-f64431522198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmFnbWF0aWMlMjBwbGF5fGVufDB8fHx8MTc2NzE2NzAzMHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "pragmatic play"
-    },
-    {
-      "id": "provider-red-tiger",
-      "title": "Red Tiger",
-      "description": "Image for Red Tiger game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1593539213123-5658639281a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZWQlMjB0aWdlcnxlbnwwfHx8fDE3NjcxNjcwMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "red tiger"
-    },
-    {
-      "id": "provider-netent",
-      "title": "NetEnt",
-      "description": "Image for NetEnt game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1614036136947-f64431522198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuZXRlbnR8ZW58MHx8fHwxNzY3MTY3MDMwfDA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "netent gaming"
-    },
-    {
-      "id": "provider-play-n-go",
-      "title": "Play'n GO",
-      "description": "Image for Play'n GO game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1511882155663-5182e1b19323?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGF5JTIwbiUyMGdvfGVufDB8fHx8MTc2NzE2NzAzMHww&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "playngo gaming"
     }
   ]
 }

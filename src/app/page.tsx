@@ -6,7 +6,6 @@ import GamesGrid from '@/components/home/GamesGrid';
 import MoreGamesGrid from '@/components/home/MoreGamesGrid';
 import NewLaunchGames from '@/components/home/NewLaunchGames';
 import FeaturedGames from '@/components/home/FeaturedGames';
-import OurProviders from '@/components/home/OurProviders';
 import RecentGames from '@/components/home/RecentGames';
 
 export default function Home() {
@@ -24,7 +23,6 @@ export default function Home() {
           <NewLaunchGames />
           <RecentGames />
           <FeaturedGames />
-          <OurProviders />
         </section>
         <aside className="lg:col-span-3">
           <RightSidebar />
