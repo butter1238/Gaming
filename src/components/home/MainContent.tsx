@@ -108,8 +108,8 @@ const MainContent = () => {
             </CarouselItem>
           ))}
         </CarouselContent>
-        <CarouselPrevious className="left-2" />
-        <CarouselNext className="right-2" />
+        <CarouselPrevious className="left-2 bg-black/50 text-white border-none hover:bg-black/70" />
+        <CarouselNext className="right-2 bg-black/50 text-white border-none hover:bg-black/70" />
       </Carousel>
 
       <div className="flex gap-2">
