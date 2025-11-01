@@ -22,7 +22,7 @@ const sports = [
 
 const SportsList = () => {
   return (
-    <div className="bg-background my-2">
+    <div className="bg-card my-2 border rounded-md">
       <ul className="divide-y divide-border">
         {sports.map((sport) => (
           <li key={sport.name}>
