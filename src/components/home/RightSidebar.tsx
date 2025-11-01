@@ -12,7 +12,7 @@ const RightSidebar = () => {
   return (
     <aside className="space-y-4">
       <Card>
-        <CardHeader className="p-2 border-b flex-row items-center justify-between">
+        <CardHeader className="p-2 border-b flex-row items-center justify-between bg-card">
             <CardTitle className="text-sm font-bold">Open Bets</CardTitle>
             <Button variant="ghost" size="icon" className="h-6 w-6">
                 <ChevronUp />
@@ -21,10 +21,10 @@ const RightSidebar = () => {
         <CardContent className="p-0">
             <Input placeholder="Search" className="border-0 border-b rounded-none focus-visible:ring-0"/>
             <Tabs defaultValue="unmatched" className="w-full text-xs">
-                <TabsList className="w-full justify-around rounded-none bg-transparent p-0 m-0 border-b">
-                    <TabsTrigger value="matched" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none text-xs">Matched</TabsTrigger>
-                    <TabsTrigger value="unmatched" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none text-xs">UnMatched</TabsTrigger>
-                    <TabsTrigger value="fancy" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none text-xs">Fancy</TabsTrigger>
+                <TabsList className="w-full justify-around rounded-none bg-card p-0 m-0 border-b">
+                    <TabsTrigger value="matched" className="flex-1 rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none text-xs bg-muted data-[state=active]:bg-card">Matched</TabsTrigger>
+                    <TabsTrigger value="unmatched" className="flex-1 rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none text-xs bg-muted data-[state=active]:bg-card">UnMatched</TabsTrigger>
+                    <TabsTrigger value="fancy" className="flex-1 rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none text-xs bg-muted data-[state=active]:bg-card">Fancy</TabsTrigger>
                 </TabsList>
                 <TabsContent value="matched">
                     <div className="p-2 text-center text-muted-foreground text-xs">You have no matched bets.</div>
@@ -33,7 +33,7 @@ const RightSidebar = () => {
                     <div className="overflow-x-auto">
                         <Table>
                             <TableHeader>
-                                <TableRow className="text-xs">
+                                <TableRow className="text-xs hover:bg-transparent">
                                     <TableHead>Selname</TableHead>
                                     <TableHead>Odds</TableHead>
                                     <TableHead>Stake</TableHead>

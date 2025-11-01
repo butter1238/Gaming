@@ -31,7 +31,9 @@ const SportsList = () => {
               className="flex items-center justify-between p-3 text-sm font-medium hover:bg-muted/50 transition-colors"
             >
               <span>{sport.name}</span>
-              <ChevronRight className="h-5 w-5 text-muted-foreground" />
+              <div className="h-5 w-5 text-muted-foreground border-2 border-current rounded-sm flex items-center justify-center">
+                <ChevronRight className="h-4 w-4" />
+              </div>
             </Link>
           </li>
         ))}

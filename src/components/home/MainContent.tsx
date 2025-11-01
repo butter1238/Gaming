@@ -59,7 +59,7 @@ const MainContent = () => {
       inPlay: true,
       time: '11:00',
       isLive: true,
-      odds: ['2.2', '2.26', null, null, '1.79', '1.83'],
+      odds: ['2.26', '2.3', null, null, '1.78', '1.79'],
     },
     {
       name: 'VICTORIA T10 VS WESTERN AUSTRALIA T10',
@@ -73,7 +73,7 @@ const MainContent = () => {
       inPlay: true,
       time: '13:30',
       isLive: true,
-      odds: ['13.5', '21', null, null, '1.06', '1.08'],
+      odds: ['13.5', '21', null, null, '1.05', '1.08'],
     },
     {
       name: 'E Rajasthan v Uttar Pradesh',
@@ -125,18 +125,24 @@ const MainContent = () => {
         <div className="p-2 border-b flex justify-between items-center">
             <h3 className="font-bold text-sm">Highlights</h3>
             <div className="flex items-center gap-2 text-xs">
-                <Button variant="ghost" size="sm" className="h-6 px-2 text-xs bg-cyan-600 text-white hover:bg-cyan-700">+ LIVE</Button>
-                <Button variant="ghost" size="sm" className="h-6 px-2 text-xs bg-cyan-600 text-white hover:bg-cyan-700">+ VIRTUAL</Button>
-                <Button variant="ghost" size="sm" className="h-6 px-2 text-xs bg-cyan-600 text-white hover:bg-cyan-700">+ PREMIUM</Button>
+                <Button variant="ghost" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-700">+ LIVE</Button>
+                <Button variant="ghost" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-700">+ VIRTUAL</Button>
+                <Button variant="ghost" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-700">+ PREMIUM</Button>
                 <Button variant="destructive" size="sm" className="h-6 px-2 text-xs">VIEW BY</Button>
             </div>
         </div>
         <Tabs defaultValue="cricket" className="w-full">
-          <TabsList className="w-full justify-start rounded-none bg-transparent border-b p-0 m-0">
+          <TabsList className="w-full justify-start rounded-none bg-transparent border-b p-0 m-0 overflow-x-auto hide-scrollbar">
             <TabsTrigger value="cricket" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none">Cricket</TabsTrigger>
             <TabsTrigger value="football" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none">Football</TabsTrigger>
             <TabsTrigger value="tennis" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none">Tennis</TabsTrigger>
             <TabsTrigger value="casino" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none">Casino</TabsTrigger>
+            <TabsTrigger value="sports-book" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none whitespace-nowrap">Sports book</TabsTrigger>
+            <TabsTrigger value="horse-racing" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none whitespace-nowrap">Horse Racing</TabsTrigger>
+            <TabsTrigger value="greyhound-racing" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none whitespace-nowrap">Greyhound Racing</TabsTrigger>
+            <TabsTrigger value="binary" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none">Binary</TabsTrigger>
+            <TabsTrigger value="kabaddi" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none">Kabaddi</TabsTrigger>
+            <TabsTrigger value="politics" className="rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none">Politics</TabsTrigger>
           </TabsList>
           <TabsContent value="cricket">
             <div className="overflow-x-auto">
@@ -168,20 +174,20 @@ const MainContent = () => {
                       </TableCell>
                       <TableCell className="p-0">
                         <div className="flex justify-end items-center gap-1">
-                          {event.odds[0] && <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[0]}</Button>}
-                          {event.odds[1] && <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[1]}</Button>}
+                          {event.odds[0] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[0]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                          {event.odds[1] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[1]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
                         </div>
                       </TableCell>
                        <TableCell className="p-0">
                         <div className="flex justify-center items-center gap-1">
-                          {event.odds[2] && <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[2]}</Button>}
-                          {event.odds[3] && <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[3]}</Button>}
+                          {event.odds[2] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[2]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                          {event.odds[3] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[3]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
                         </div>
                       </TableCell>
                       <TableCell className="p-0">
                          <div className="flex items-center gap-1">
-                          {event.odds[4] && <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[4]}</Button>}
-                          {event.odds[5] && <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[5]}</Button>}
+                          {event.odds[4] ? <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[4]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
+                          {event.odds[5] ? <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[5]}</Button> : <div className="h-8 w-16 bg-gray-700 rounded-md" />}
                         </div>
                       </TableCell>
                       <TableCell className="text-center">
