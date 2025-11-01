@@ -21,7 +21,7 @@
     {
       "id": "casino-1",
       "description": "Thumbnail for a live casino game",
-      "imageUrl": "https://images.unsplash.com/photo-1560327317-031f46d0e995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwb2tlciUyMGNhcmRzfGVufDB8fHx8MTc2MTg5MDkzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1560327317-031f46d0e995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwb2tlciUyMGNhcmRzfGVufDB8fHx8MTc2MTg5MDkzN3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "poker cards"
     },
     {
@@ -33,7 +33,7 @@
     {
       "id": "casino-3",
       "description": "Thumbnail for a live casino game",
-      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "slot machine"
     },
     {
@@ -45,19 +45,19 @@
     {
       "id": "popular-events-banner",
       "description": "Banner showing popular sports events",
-      "imageUrl": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBjb2xsYWdlfGVufDB8fHx8MTc2NjM5MTU2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBjb2xsYWdlfGVufDB8fHx8MTc2NjM5MTU2NHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "sports collage"
     },
     {
       "id": "promo-sports",
       "description": "Promotional banner for sports",
-      "imageUrl": "https://images.unsplash.com/photo-1759688983882-cf2b54df1562?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcG9ydHMlMjB0cm9waHl8ZW58MHx8fHwxNzYxOTA1Mzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1759688983882-cf2b54df1562?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcG9ydHMlMjB0cm9waHl8ZW58MHx8fHwxNzYxOTA1Mzc5fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "sports trophy"
     },
     {
       "id": "promo-sports-book",
       "description": "Promotional banner for sports book",
-      "imageUrl": "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcG9ydHMlMjBwbGF5ZXJzfGVufDB8fHx8MTc2NjQ3OTY4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcG9ydHMlMjBwbGF5ZXJzfGVufDB8fHx8MTc2NjQ3OTY4N3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "sports players collage"
     },
     {
@@ -113,7 +113,7 @@
       "id": "new-launch-poison-teenpatti",
       "title": "Poison Teenpatti",
       "description": "Promotional image for the Poison Teenpatti game.",
-      "imageUrl": "https://images.unsplash.com/photo-1501003878151-d3cb87799705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1501003878151-d3cb87799705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "card game"
     },
     {
@@ -173,32 +173,11 @@
       "imageHint": "stair pong"
     },
     {
-      "id": "recent-dragon-tiger",
-      "title": "Dragon Tiger",
-      "description": "Promotional image for Dragon Tiger game",
-      "imageUrl": "https://images.unsplash.com/photo-1542281286-9e0a16bb7366?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkcmFnb258ZW58MHx8fHwxNzYxOTExMDExfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dragon"
-    },
-    {
-      "id": "recent-dragon-tiger-lion",
-      "title": "Dragon Tiger Lion",
-      "description": "Promotional image for Dragon Tiger Lion game",
-      "imageUrl": "https://images.unsplash.com/photo-1563889958-390317a74797?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaW9uJTIwZHJhZ29ufGVufDB8fHx8MTc3MDQ3NTE1OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "lion dragon"
-    },
-    {
-      "id": "recent-1-day-dragon-tiger",
-      "title": "1 Day Dragon Tiger",
-      "description": "Promotional image for 1 Day Dragon Tiger game",
-      "imageUrl": "https://images.unsplash.com/photo-1598380894589-943a41a4a49c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aWdlciUyMGRyYWdvbnxlbnwwfHx8fDE3NzA0NzUxNjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "tiger dragon"
-    },
-    {
-      "id": "recent-baccarat-one-day",
-      "title": "Baccarat One Day",
-      "description": "Promotional image for Baccarat One Day game",
-      "imageUrl": "https://images.unsplash.com/photo-1605206232962-d9a243a7585f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWNjYXJhdCUyMGdhbWV8ZW58MHx8fHwxNzY5NzY2NDU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "baccarat game"
+      "id": "recent-32-cards",
+      "title": "32 Cards",
+      "description": "Promotional image for 32 Cards game",
+      "imageUrl": "https://images.unsplash.com/photo-1597652579822-7d84b9e8432a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzY5NzY2NTI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "playing cards"
     },
     {
       "id": "recent-baccarat",
@@ -208,25 +187,18 @@
       "imageHint": "baccarat game"
     },
     {
-      "id": "recent-29-card-baccarat",
-      "title": "29 Card Baccarat",
-      "description": "Promotional image for 29 Card Baccarat game",
-      "imageUrl": "https://images.unsplash.com/photo-1542281286-9e0a16bb7366?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWNjYXJhdHxlbnwwfHx8fDE3NzA0NzUxNjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "baccarat"
-    },
-    {
-      "id": "recent-sic-bo",
-      "title": "Sic Bo",
-      "description": "Promotional image for Sic Bo game",
-      "imageUrl": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkaWNlJTIwZ2FtZXxlbnwwfHx8fDE3NzA0NzUxNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dice game"
-    },
-    {
       "id": "recent-roulette",
       "title": "Roulette",
       "description": "Promotional image for Roulette game",
       "imageUrl": "https://images.unsplash.com/photo-1599508704512-2f2d6b1e2e11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyb3VsZXR0ZSUyMHRhYmxlfGVufDB8fHx8MTc2OTc2NjQ2MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "roulette table"
+    },
+    {
+      "id": "recent-worli-matka",
+      "title": "Worli Matka",
+      "description": "Promotional image for Worli Matka game",
+      "imageUrl": "https://images.unsplash.com/photo-1509422476901-41d62e1a3a29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXRrYSUyMGdhbWV8ZW58MHx8fHwxNzY5NzY2NDYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "matka game"
     },
     {
       "id": "casino-poker-20-20",
@@ -246,14 +218,14 @@
       "id": "casino-lucky-7",
       "title": "Lucky 7",
       "description": "Promotional image for Lucky 7 game",
-      "imageUrl": "https://images.unsplash.com/photo-1709540236722-f481bfeb91a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsdWNreSUyMHNldmVufGVufDB8fHx8MTc2MTkwNzYwMnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1709540236722-f481bfeb91a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsdWNreSUyMHNldmVufGVufDB8fHx8MTc2MTkwNzYwMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "lucky seven"
     },
     {
       "id": "casino-andar-bahar",
       "title": "Andar Bahar",
       "description": "Promotional image for Andar Bahar game",
-      "imageUrl": "https://images.unsplash.com/photo-1601162937667-08f083516d57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1601162937667-08f083516d57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "card game"
     },
     {
@@ -292,13 +264,6 @@
       "imageHint": "teenpatti game"
     },
     {
-      "id": "casino-32-cards",
-      "title": "32 Cards",
-      "description": "Promotional image for 32 Cards game",
-      "imageUrl": "https://images.unsplash.com/photo-1597652579822-7d84b9e8432a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzY5NzY2NTI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "playing cards"
-    },
-    {
       "id": "casino-hi-low",
       "title": "Hi Low",
       "description": "Promotional image for Hi Low game",
@@ -306,87 +271,25 @@
       "imageHint": "card game"
     },
     {
-      "id": "casino-baccarat",
-      "title": "Baccarat",
-      "description": "Promotional image for Baccarat game",
-      "imageUrl": "https://images.unsplash.com/photo-1605206232962-d9a243a7585f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWNjYXJhdCUyMGdhbWV8ZW58MHx8fHwxNzY5NzY2NDU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "baccarat game"
-    },
-    {
       "id": "casino-7-up-down",
       "title": "7 up & down",
       "description": "Promotional image for 7 up & down game",
-      "imageUrl": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaWNlJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaWNlJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "dice game"
     },
     {
       "id": "casino-dragon-tiger",
       "title": "Dragon Tiger",
       "description": "Promotional image for Dragon Tiger game",
-      "imageUrl": "https://images.unsplash.com/photo-1542281286-9e0a16bb7366?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkcmFnb258ZW58MHx8fHwxNzYxOTExMDExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1542281286-9e0a16bb7366?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkcmFnb258ZW58MHx8fHwxNzYxOTExMDExfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "dragon"
-    },
-    {
-      "id": "casino-roulette",
-      "title": "Roulette",
-      "description": "Promotional image for Roulette game",
-      "imageUrl": "https://images.unsplash.com/photo-1599508704512-2f2d6b1e2e11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyb3VsZXR0ZSUyMHRhYmxlfGVufDB8fHx8MTc2OTc2NjQ2MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "roulette table"
     },
     {
       "id": "casino-worli-matka",
       "title": "Worli Matka",
       "description": "Promotional image for Worli Matka game",
-      "imageUrl": "https://images.unsplash.com/photo-1509422476901-41d62e1a3a29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXRrYSUyMGdhbWV8ZW58MHx8fHwxNzY5NzY2NDYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1509422476901-41d62e1a3a29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXRrYSUyMGdhbWV8ZW58MHx8fHwxNzY5NzY2NDYwfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "matka game"
-    },
-    {
-      "id": "mac88-32-cards",
-      "description": "Promotional image for 32 Cards game",
-      "imageUrl": "https://images.unsplash.com/photo-1599762953232-044715b57e75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHwzMiUyMGNhcmRzJTIwZ2FtZXxlbnwwfHx8fDE3NjgzMzQ3NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "playing cards"
-    },
-    {
-      "id": "mac88-amar-akbar-anthony",
-      "description": "Promotional image for Amar Akbar Anthony game",
-      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "slot machine"
-    },
-    {
-      "id": "mac88-3-cards-judgement",
-      "description": "Promotional image for 3 Cards Judgement game",
-      "imageUrl": "https://images.unsplash.com/photo-1560327317-031f46d0e995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwb2tlciUyMGNhcmRzfGVufDB8fHx8MTc2MTg5MDkzN3ww&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "poker cards"
-    },
-    {
-      "id": "mac88-queen-race",
-      "description": "Promotional image for Queen Race game",
-      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "casino roulette"
-    },
-    {
-      "id": "mac88-lottery",
-      "description": "Promotional image for Lottery game",
-      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "lottery game"
-    },
-    {
-      "id": "mac88-super-over",
-      "description": "Promotional image for Super Over 1 Day game",
-      "imageUrl": "https://images.unsplash.com/photo-1552042814-192a60814d59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmlja2V0JTIwYmFsbHxlbnwwfHx8fDE3NjY1Njg3ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cricket ball"
-    },
-    {
-      "id": "mac88-high-low",
-      "description": "Promotional image for High Low game",
-      "imageUrl": "https://images.unsplash.com/photo-1520106212299-d99c443e4568?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "card game"
-    },
-    {
-      "id": "mac88-dream-wheel",
-      "description": "Promotional image for Dream Wheel game",
-      "imageUrl": "https://images.unsplash.com/photo-1597652579822-7d84b9e8432a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwbGF5aW5nJTIwY2FyZHN8ZW58MHx8fHwxNzY5NzY2NTI3fDA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "playing cards"
     }
   ]
 }

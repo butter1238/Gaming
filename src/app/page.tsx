@@ -9,6 +9,7 @@ import MoreGamesGrid from '@/components/home/MoreGamesGrid';
 import NewLaunchGames from '@/components/home/NewLaunchGames';
 import FeaturedGames from '@/components/home/FeaturedGames';
 import RecentGames from '@/components/home/RecentGames';
+import CasinoGames from '@/components/home/CasinoGames';
 
 export default function Home() {
   return (
@@ -20,6 +21,7 @@ export default function Home() {
       <NewLaunchGames />
       <FeaturedGames />
       <RecentGames />
+      <CasinoGames />
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-1 mt-2">
         <aside className="hidden lg:block lg:col-span-2">
           <LeftSidebar />
@@ -35,3 +37,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
