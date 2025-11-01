@@ -78,19 +78,19 @@ const InPlayPage = () => {
 
         <div className="bg-card border rounded-md">
             <Tabs defaultValue="in-play" className="w-full">
-                <TabsList className="w-full justify-start rounded-none bg-muted p-0 m-0 border-b">
-                    <TabsTrigger value="in-play" className="flex-1 rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none text-sm font-bold bg-muted data-[state=active]:bg-card">In-Play</TabsTrigger>
-                    <TabsTrigger value="today" className="flex-1 rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none text-sm font-bold bg-muted data-[state=active]:bg-card">Today</TabsTrigger>
-                    <TabsTrigger value="tomorrow" className="flex-1 rounded-none data-[state=active]:border-b-2 border-red-500 data-[state=active]:shadow-none text-sm font-bold bg-muted data-[state=active]:bg-card">Tomorrow</TabsTrigger>
+                <TabsList className="w-full justify-start rounded-t-md rounded-b-none bg-muted p-0 m-0 border-b">
+                    <TabsTrigger value="in-play" className="flex-1 rounded-tl-md rounded-b-none data-[state=active]:bg-slate-700 data-[state=active]:text-white text-sm font-bold bg-muted data-[state=active]:shadow-none">In-Play</TabsTrigger>
+                    <TabsTrigger value="today" className="flex-1 rounded-none text-sm font-bold bg-muted data-[state=active]:bg-slate-700 data-[state=active]:text-white data-[state=active]:shadow-none">Today</TabsTrigger>
+                    <TabsTrigger value="tomorrow" className="flex-1 rounded-tr-md rounded-b-none text-sm font-bold bg-muted data-[state=active]:bg-slate-700 data-[state=active]:text-white data-[state=active]:shadow-none">Tomorrow</TabsTrigger>
                 </TabsList>
                 <TabsContent value="in-play">
-                    <div className="bg-card border-t rounded-b-md">
-                        <div className="p-2 border-b flex justify-between items-center bg-slate-700 text-white">
+                    <div className="bg-card border-t-0 rounded-b-md">
+                        <div className="p-2 border-b flex justify-between items-center bg-slate-800 text-white">
                             <h3 className="font-bold text-sm">Cricket</h3>
                             <div className="flex items-center gap-2 text-xs">
-                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-500 border-gray-500 rounded-sm">+ LIVE</Button>
-                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-500 border-gray-500 rounded-sm">+ VIRTUAL</Button>
-                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-500 border-gray-500 rounded-sm">+ PREMIUM</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ LIVE</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ VIRTUAL</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ PREMIUM</Button>
                             </div>
                         </div>
                         <div className="overflow-x-auto">
@@ -137,13 +137,13 @@ const InPlayPage = () => {
                     </div>
                 </TabsContent>
                 <TabsContent value="today">
-                    <div className="bg-card border-t rounded-b-md">
-                        <div className="p-2 border-b flex justify-between items-center bg-slate-700 text-white">
+                    <div className="bg-card border-t-0 rounded-b-md">
+                        <div className="p-2 border-b flex justify-between items-center bg-slate-800 text-white">
                             <h3 className="font-bold text-sm">Cricket</h3>
                             <div className="flex items-center gap-2 text-xs">
-                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-500 border-gray-500 rounded-sm">+ LIVE</Button>
-                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-500 border-gray-500 rounded-sm">+ VIRTUAL</Button>
-                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-600 text-white hover:bg-gray-500 border-gray-500 rounded-sm">+ PREMIUM</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ LIVE</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ VIRTUAL</Button>
+                                <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ PREMIUM</Button>
                             </div>
                         </div>
                         <div className="overflow-x-auto">
