@@ -27,7 +27,7 @@ const MainContent = () => {
 
   const events = [
     {
-      name: 'ICC Women\'s Cricket World Cup',
+      name: "ICC Women's Cricket World Cup",
       inPlay: true,
       time: '30/09/2025 15:00',
       isLive: true,

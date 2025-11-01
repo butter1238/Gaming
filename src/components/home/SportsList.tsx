@@ -2,22 +2,22 @@ import Link from 'next/link';
 import { ChevronRight } from 'lucide-react';
 
 const sports = [
-  { name: 'Cricket', href: '/cricket' },
-  { name: 'Football', href: '/football' },
-  { name: 'Tennis', href: '/tennis' },
-  { name: 'Horse Racing', href: '/horse-racing' },
-  { name: 'Greyhound Racing', href: '/greyhound-racing' },
-  { name: 'Binary', href: '/binary' },
-  { name: 'Politics', href: '/politics' },
-  { name: 'Basketball', href: '/basketball' },
-  { name: 'Baseball', href: '/baseball' },
-  { name: 'Table Tennis', href: '/table-tennis' },
-  { name: 'Volleyball', href: '/volleyball' },
-  { name: 'Ice Hockey', href: '/ice-hockey' },
-  { name: 'Rugby', href: '/rugby' },
-  { name: 'Mixed Martial Arts', href: '/mixed-martial-arts' },
-  { name: 'Darts', href: '/darts' },
-  { name: 'Futsal', href: '/futsal' },
+  { name: 'Cricket', href: '#' },
+  { name: 'Football', href: '#' },
+  { name: 'Tennis', href: '#' },
+  { name: 'Horse Racing', href: '#' },
+  { name: 'Greyhound Racing', href: '#' },
+  { name: 'Binary', href: '#' },
+  { name: 'Politics', href: '#' },
+  { name: 'Basketball', href: '#' },
+  { name: 'Baseball', href: '#' },
+  { name: 'Table Tennis', href: '#' },
+  { name: 'Volleyball', href: '#' },
+  { name: 'Ice Hockey', href: '#' },
+  { name: 'Rugby', href: '#' },
+  { name: 'Mixed Martial Arts', href: '#' },
+  { name: 'Darts', href: '#' },
+  { name: 'Futsal', href: '#' },
 ];
 
 const SportsList = () => {
