@@ -27,7 +27,7 @@
     {
       "id": "casino-2",
       "description": "Thumbnail for a live casino game",
-      "imageUrl": "https://images.unsplash.com/photo-1674645164141-00b6ef3047b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibGFja2phY2slMjB0YWJsZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1674645164141-00b6ef3047b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibGFja2phY2slMjB0YWJsZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "blackjack table"
     },
     {
@@ -51,7 +51,7 @@
     {
       "id": "promo-sports",
       "description": "Promotional banner for sports",
-      "imageUrl": "https://images.unsplash.com/photo-1759688983882-cf2b54df1562?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcG9ydHMlMjB0cm9waHl8ZW58MHx8fHwxNzYxOTA1Mzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1759688983882-cf2b54df1562?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcG9ydHMlMjB0cm9waHl8ZW58MHx8fHwxNzYxOTA1Mzc5fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "sports trophy"
     },
     {
@@ -71,7 +71,7 @@
       "id": "game-mines",
       "title": "Mines",
       "description": "Promotional image for the Mines game.",
-      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "mines game"
     },
     {
@@ -145,34 +145,6 @@
       "imageHint": "card game"
     },
     {
-      "id": "featured-lightning-roulette",
-      "title": "Lightning Roulette",
-      "description": "Promotional image for the Lightning Roulette game.",
-      "imageUrl": "https://images.unsplash.com/photo-1579377517641-6ee5d5d6e24a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsaWdodG5pbmclMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE5MDY0MzR8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "lightning roulette"
-    },
-    {
-      "id": "featured-bikini-games",
-      "title": "Bikini Games",
-      "description": "Promotional image for the Bikini Games.",
-      "imageUrl": "https://images.unsplash.com/photo-1656466610826-112b67d85de5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiaWtpbmklMjBnYW1lc3xlbnwwfHx8fDE3NjE5MDY0MzR8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "bikini games"
-    },
-    {
-      "id": "featured-pump",
-      "title": "Pump",
-      "description": "Promotional image for the Pump game.",
-      "imageUrl": "https://images.unsplash.com/photo-1678954393402-72c2269f2d1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwdW1wJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDY0MzV8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "pump game"
-    },
-    {
-      "id": "featured-stair-pong",
-      "title": "Stair Pong",
-      "description": "Promotional image for the Stair Pong game.",
-      "imageUrl": "https://images.unsplash.com/photo-1738141105014-d230cdaba4a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdGFpciUyMHBvbmd8ZW58MHx8fHwxNzYxOTA2NDM0fDA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "stair pong"
-    },
-    {
       "id": "recent-game-dragon-tiger",
       "title": "Dragon Tiger",
       "description": "Promotional image for Dragon Tiger game.",
@@ -231,7 +203,7 @@
     {
       "id": "footer-gc-logo",
       "description": "GC gaming logo",
-      "imageUrl": "https://images.unsplash.com/photo-1611108022131-6556b1b51b3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnYW1pbmclMjBsb2dvfGVufDB8fHx8MTc2NzA4NDExMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1611108022131-6556b1b51b3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnYW1pbmclMjBsb2dvfGVufDB8fHx8MTc2NzA4NDExMXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "gaming logo"
     },
     {
@@ -244,7 +216,7 @@
       "id": "provider-creed",
       "title": "Creed",
       "description": "Promotional image for Creed gaming provider.",
-      "imageUrl": "https://images.unsplash.com/photo-1542035951-cb5a85553193?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjcwODAwODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1542035951-cb5a85553193?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjcwODAwODR8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "casino creed"
     },
     {
@@ -295,6 +267,34 @@
       "description": "Promotional image for Vivo Gaming provider.",
       "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb3R0ZXJ5JTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDYyMzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "casino vivo"
+    },
+    {
+      "id": "recent-game-lightning-roulette",
+      "title": "Lightning Roulette",
+      "description": "Promotional image for the Lightning Roulette game.",
+      "imageUrl": "https://images.unsplash.com/photo-1579377517641-6ee5d5d6e24a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsaWdodG5pbmclMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE5MDY0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lightning roulette"
+    },
+    {
+      "id": "recent-game-bikini-games",
+      "title": "Bikini Games",
+      "description": "Promotional image for the Bikini Games.",
+      "imageUrl": "https://images.unsplash.com/photo-1656466610826-112b67d85de5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiaWtpbmklMjBnYW1lc3xlbnwwfHx8fDE3NjE5MDY0MzR8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "bikini games"
+    },
+    {
+      "id": "recent-game-pump",
+      "title": "Pump",
+      "description": "Promotional image for the Pump game.",
+      "imageUrl": "https://images.unsplash.com/photo-1678954393402-72c2269f2d1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwdW1wJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDY0MzV8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "pump game"
+    },
+    {
+      "id": "recent-game-stair-pong",
+      "title": "Stair Pong",
+      "description": "Promotional image for the Stair Pong game.",
+      "imageUrl": "https://images.unsplash.com/photo-1738141105014-d230cdaba4a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdGFpciUyMHBvbmd8ZW58MHx8fHwxNzYxOTA2NDM0fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "stair pong"
     }
   ]
 }

@@ -16,6 +16,10 @@ const RecentGames = () => {
     'recent-game-29-card-baccarat',
     'recent-game-sic-bo',
     'recent-game-roulette',
+    'recent-game-lightning-roulette',
+    'recent-game-bikini-games',
+    'recent-game-pump',
+    'recent-game-stair-pong',
   ];
 
   const sortedGameImages = gameImages.sort((a, b) => gameOrder.indexOf(a.id) - gameOrder.indexOf(b.id));
