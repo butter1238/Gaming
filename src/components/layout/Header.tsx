@@ -65,7 +65,7 @@ const Header = () => {
       <nav className="bg-gradient-to-r from-cyan-600 to-sky-400 text-sm py-1 border-t border-b border-gray-600">
         <div className="container mx-auto px-4">
             <div className="flex items-center justify-start space-x-4 overflow-x-auto whitespace-nowrap hide-scrollbar">
-                <NavLink href="/">Home</NavLink>
+                <NavLink href="/sports-list">Home</NavLink>
                 <NavLink href="/in-play">In-Play</NavLink>
                 <NavLink href="/cricket">Cricket</NavLink>
                 <NavLink href="/football">Football</NavLink>
