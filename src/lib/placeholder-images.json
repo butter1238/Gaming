@@ -71,7 +71,7 @@
       "id": "game-mines",
       "title": "Mines",
       "description": "Promotional image for the Mines game.",
-      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "mines game"
     },
     {
@@ -173,6 +173,34 @@
       "imageHint": "stair pong"
     },
     {
+      "id": "recent-game-32-cards",
+      "title": "32 Cards",
+      "description": "Promotional image for 32 Cards casino game.",
+      "imageUrl": "https://images.unsplash.com/photo-1542035951-cb5a85553193?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjcwODAwODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "card game"
+    },
+    {
+      "id": "recent-game-baccarat",
+      "title": "Baccarat",
+      "description": "Promotional image for Baccarat casino game.",
+      "imageUrl": "https://images.unsplash.com/photo-1674645164141-00b6ef3047b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWNjYXJhdCUyMGNhc2lub3xlbnwwfHx8fDE3NjcwODAwODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baccarat casino"
+    },
+    {
+      "id": "recent-game-roulette",
+      "title": "Roulette",
+      "description": "Promotional image for Roulette casino game.",
+      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb3VsZXR0ZSUyMGNhc2lub3xlbnwwfHx8fDE3NjcwODAwODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "roulette casino"
+    },
+    {
+      "id": "recent-game-worli-matka",
+      "title": "Worli Matka",
+      "description": "Promotional image for Worli Matka game.",
+      "imageUrl": "https://images.unsplash.com/photo-1593453917438-14f60d0d2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsb3R0ZXJ5fGVufDB8fHx8MTc2NzA4MDA4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lottery"
+    },
+    {
       "id": "provider-creed",
       "title": "Creed",
       "description": "Image for Creed game provider",
@@ -204,7 +232,7 @@
       "id": "provider-fun-games",
       "title": "Fun Games",
       "description": "Image for Fun Games provider",
-      "imageUrl": "https://images.unsplash.com/photo-1642056446408-b674d89a2133?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmdW4lMjBnYW1lc3xlbnwwfHx8fDE3NjE5OTEyNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1642056446408-b674d89a2133?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmdW4lMjBnYW1lc3xlbnwwfHx8fDE3NjE5OTEyNDN8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "fun games"
     },
     {
@@ -218,43 +246,55 @@
       "id": "provider-ezugi",
       "title": "Ezugi",
       "description": "Image for Ezugi game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1653981215619-12a857d7f566?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlenVnaSUyMGdhbWluZ3xlbnwwfHx8fDE3NjE5OTEyNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1653981215619-12a857d7f566?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlenVnaSUyMGdhbWluZ3xlbnwwfHx8fDE3NjE5OTEyNDN8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "ezugi gaming"
     },
     {
       "id": "provider-vivo-gaming",
       "title": "Vivo Gaming",
       "description": "Image for Vivo Gaming provider",
-      "imageUrl": "https://images.unsplash.com/photo-1582806346149-1069ab0951db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2aXZvJTIwZ2FtaW5nfGVufDB8fHx8MTc2MTk5MTI0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1582806346149-1069ab0951db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2aXZvJTIwZ2FtaW5nfGVufDB8fHx8MTc2MTk5MTI0M3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "vivo gaming"
     },
     {
       "id": "provider-turbo-games",
       "title": "Turbo Games",
       "description": "Image for Turbo Games provider",
-      "imageUrl": "https://images.unsplash.com/photo-1555864400-cc47dd93d427?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0dXJibyUyMGdhbWVzfGVufDB8fHx8MTc2MTk5MTI0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1555864400-cc47dd93d427?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0dXJibyUyMGdhbWVzfGVufDB8fHx8MTc2MTk5MTI0M3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "turbo games"
     },
     {
       "id": "provider-spribe",
       "title": "Spribe",
       "description": "Image for Spribe game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1552503711-1fac14efc47f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcHJpYmUlMjBnYW1pbmd8ZW58MHx8fHwxNzYxOTkxMjQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1552503711-1fac14efc47f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcHJpYmUlMjBnYW1pbmd8ZW58MHx8fHwxNzYxOTkxMjQzfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "spribe gaming"
     },
     {
       "id": "provider-gamzix",
       "title": "Gamzix",
       "description": "Image for Gamzix game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1698512475067-74ed7c956c8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxnYW16aXglMjBnYW1pbmd8ZW58MHx8fHwxNzYxOTkxMjQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1698512475067-74ed7c956c8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxnYW16aXglMjBnYW1pbmd8ZW58MHx8fHwxNzYxOTkxMjQzfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "gamzix gaming"
     },
     {
       "id": "provider-jili",
       "title": "Jili",
       "description": "Image for Jili game provider",
-      "imageUrl": "https://images.unsplash.com/photo-1653981215619-12a857d7f566?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxqaWxpJTIwZ2FtaW5nfGVufDB8fHx8MTc2MTk5MTI0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1653981215619-12a857d7f566?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxqaWxpJTIwZ2FtaW5nfGVufDB8fHx8MTc2MTk5MTI0M3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "jili gaming"
+    },
+    {
+      "id": "footer-gc-logo",
+      "description": "GC gaming logo",
+      "imageUrl": "https://images.unsplash.com/photo-1611108022131-6556b1b51b3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnYW1pbmclMjBsb2dvfGVufDB8fHx8MTc2NzA4NDExMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gaming logo"
+    },
+    {
+      "id": "footer-antillphone-logo",
+      "description": "Antillphone N.V. Verified gaming license logo",
+      "imageUrl": "https://images.unsplash.com/photo-1594191632128-406d44b5f49e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZXJpZmllZCUyMHNlYWx8ZW58MHx8fHwxNzY3MDg0MTExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "verified seal"
     }
   ]
 }
