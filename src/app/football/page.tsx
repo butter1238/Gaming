@@ -202,7 +202,7 @@ const FootballPage = () => {
                     </TableHeader>
                     <TableBody>
                      {footballEvents.map((event, index) => (
-                        <TableRow key={index}>
+                        <TableRow key={index} className={!event.live ? 'bg-gray-100 dark:bg-gray-800/20' : ''}>
                           <TableCell className="font-medium text-left">
                             <div className="flex items-start gap-2">
                               <span
@@ -236,6 +236,7 @@ const FootballPage = () => {
                           <TableCell className="p-0">
                             <div className="flex justify-center items-center gap-1">
                                {event.odds[2] !== '-' ? ( <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[2]}</Button> ) : ( <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
+                               {event.odds[3] !== '-' ? ( <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold">{event.odds[3]}</Button> ) : ( <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
                             </div>
                           </TableCell>
                           <TableCell className="p-0">
