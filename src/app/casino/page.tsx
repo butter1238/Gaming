@@ -10,7 +10,7 @@ import {
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import { Card, CardContent } from '@/components/ui/card';
 
 const casinoCategories = [
@@ -156,10 +156,18 @@ const CasinoPage = () => {
     img.id.startsWith('carousel-')
   );
   const [activeCategory, setActiveCategory] = useState('DRAGON TIGER');
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
 
   const filteredGames = casinoGames.filter(
     game => game.category === activeCategory
   );
+
+  const scroll = (direction: 'left' | 'right') => {
+    if (scrollContainerRef.current) {
+      const scrollAmount = direction === 'left' ? -300 : 300;
+      scrollContainerRef.current.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+    }
+  };
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -201,14 +209,14 @@ const CasinoPage = () => {
 
         <div className="bg-card border rounded-md">
           <div className="flex items-center justify-between border-b p-1 bg-gray-800">
-             <Button variant="ghost" size="icon" className="h-6 w-6 text-white">◀</Button>
-            <div className="flex-grow overflow-hidden">
-                <div className="flex items-center justify-center gap-1">
+             <Button variant="ghost" size="icon" className="h-6 w-6 text-white" onClick={() => scroll('left')}>◀</Button>
+            <div className="flex-grow overflow-hidden" ref={scrollContainerRef}>
+                <div className="flex items-center justify-start gap-1 w-max">
                 {casinoCategories.map(category => (
                     <button
                     key={category.name}
                     onClick={() => setActiveCategory(category.name)}
-                    className={`flex flex-col items-center justify-center p-2 rounded-md w-24 h-20 text-xs font-bold transition-colors ${
+                    className={`flex flex-col items-center justify-center p-2 rounded-md w-24 h-20 text-xs font-bold transition-colors flex-shrink-0 ${
                         activeCategory === category.name
                         ? 'bg-slate-600 text-white'
                         : 'bg-transparent text-gray-400 hover:bg-slate-700'
@@ -222,7 +230,7 @@ const CasinoPage = () => {
                 ))}
                 </div>
             </div>
-            <Button variant="ghost" size="icon" className="h-6 w-6 text-white">▶</Button>
+            <Button variant="ghost" size="icon" className="h-6 w-6 text-white" onClick={() => scroll('right')}>▶</Button>
           </div>
 
           <div className="p-4 grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4 bg-gray-900">
@@ -255,5 +263,3 @@ const CasinoPage = () => {
 };
 
 export default CasinoPage;
-
-    
