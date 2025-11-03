@@ -202,7 +202,7 @@ const TennisPage = () => {
                     </TableHeader>
                     <TableBody>
                       {tennisEvents.map((event, index) => (
-                        <TableRow key={index}>
+                        <TableRow key={index} className={!event.live ? 'bg-gray-100 dark:bg-gray-800/20' : ''}>
                           <TableCell className="font-medium text-left">
                             <div className="flex items-start gap-2">
                               <span
@@ -278,7 +278,3 @@ const TennisPage = () => {
 };
 
 export default TennisPage;
-
-
-
-    
