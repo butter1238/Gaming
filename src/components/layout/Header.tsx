@@ -15,10 +15,7 @@ import NewsTicker from "./NewsTicker";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 
-const Header = () => {
-  const pathname = usePathname();
-
-  const navLinks = [
+const navLinks = [
     { href: "/sports-list", label: "Home" },
     { href: "/in-play", label: "In-Play" },
     { href: "/sports-book", label: "Sports Book" },
@@ -36,8 +33,10 @@ const Header = () => {
     { href: "/table-tennis", label: "Table Tennis" },
     { href: "/volleyball", label: "Volleyball" },
     { href: "/ice-hockey", label: "Ice Hockey" },
-  ];
+];
 
+const Header = () => {
+  const pathname = usePathname();
 
   return (
     <header className="bg-primary text-primary-foreground shadow-md sticky top-0 z-40">
