@@ -10,9 +10,17 @@ import {
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
-import { Calendar, Play, Star, Circle, Search, ChevronLeft, ChevronRight, Futbol, TennisBall, AmericanFootball, Badminton, Baseball, Basketball, Darts } from 'lucide-react';
+import { Calendar, Play, Star, Circle, Search, ChevronLeft, ChevronRight, Futbol, TennisBall, Football, Baseball, Basketball, Darts } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Card, CardContent } from '@/components/ui/card';
+
+const BadmintonIcon = (props: React.SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <path d="m6 9 6 6 6-6" />
+        <path d="m6 15 6 6 6-6" />
+    </svg>
+);
+
 
 const SportsBookSidebar = () => {
   const menuItems = [
@@ -21,8 +29,8 @@ const SportsBookSidebar = () => {
     { name: 'Soccer', icon: <Futbol size={20} /> },
     { name: 'Tennis', icon: <TennisBall size={20} /> },
     { name: 'SRL', icon: <span className="font-bold text-xs">SRL</span> },
-    { name: 'American Football', icon: <AmericanFootball size={20} /> },
-    { name: 'Badminton', icon: <Badminton size={20} /> },
+    { name: 'American Football', icon: <Football size={20} /> },
+    { name: 'Badminton', icon: <BadmintonIcon className="h-5 w-5" /> },
     { name: 'Baseball', icon: <Baseball size={20} /> },
     { name: 'Basketball', icon: <Basketball size={20} /> },
   ];
@@ -72,8 +80,8 @@ const SportsCategoryBar = () => {
         { name: 'Soccer', icon: <Futbol size={20} />, count: 281 },
         { name: 'Tennis', icon: <TennisBall size={20} />, count: 85 },
         { name: 'SRL', icon: <SRLIcon />, count: 35 },
-        { name: 'American Football', icon: <AmericanFootball size={20} />, count: 2 },
-        { name: 'Badminton', icon: <Badminton size={20} />, count: 0 },
+        { name: 'American Football', icon: <Football size={20} />, count: 2 },
+        { name: 'Badminton', icon: <BadmintonIcon className="h-5 w-5" />, count: 0 },
         { name: 'Baseball', icon: <Baseball size={20} />, count: 0 },
         { name: 'Basketball', icon: <Basketball size={20} />, count: 77 },
         { name: 'Darts', icon: <Darts size={20} />, count: 6 },
@@ -253,3 +261,5 @@ const SportsBookPage = () => {
 };
 
 export default SportsBookPage;
+
+    
