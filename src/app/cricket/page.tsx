@@ -129,6 +129,110 @@ const CricketPage = () => {
       odds: ['-', '-', '-', '-', '-', '-'],
       live: false,
     },
+    {
+      name: 'Guyana Amazon Warriors SRL V St Kitts And Nevis Patriots SRL',
+      status: '16:30',
+      time: '',
+      icons: [],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'Otago SRL V Central Districts SRL',
+      status: '17:30',
+      time: '',
+      icons: [],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'Punjab Kings SRL V Gujarat Titans SRL',
+      status: '18:30',
+      time: '',
+      icons: [],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'Karachi Kings SRL V Multan Sultans SRL',
+      status: '19:30',
+      time: '',
+      icons: [],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'Mumbai Indians SRL V Kolkata Knight Riders SRL',
+      status: '21:30',
+      time: '',
+      icons: [],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'Jhang Union Eagles v Z Sports',
+      status: '22:00',
+      time: '',
+      icons: ['b'],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'Sri Lanka SRL V New Zealand SRL',
+      status: '23:30',
+      time: '',
+      icons: [],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'Joburg Super Kings SRL V Paarl Royals SRL',
+      status: 'Tomorrow 01:30',
+      time: '',
+      icons: [],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'Adelaide Strikers SRL V Sydney Sixers SRL',
+      status: 'Tomorrow 03:30',
+      time: '',
+      icons: [],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'Barbados Royals SRL V Trinbago Knight Riders SRL',
+      status: 'Tomorrow 04:30',
+      time: '',
+      icons: [],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'Australia SRL V West Indies SRL',
+      status: 'Tomorrow 05:30',
+      time: '',
+      icons: [],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'Pakistan v South Africa',
+      status: 'Tomorrow 15:30',
+      time: '',
+      icons: ['b', 't'],
+      odds: ['1.69', '1.7', '-', '-', '2.42', '2.46'],
+      live: false,
+    },
+    {
+      name: 'New Zealand v West Indies',
+      status: '05/11/2025 11:45',
+      time: '',
+      icons: ['b', 't'],
+      odds: ['1.44', '1.51', '-', '-', '2.98', '3.3'],
+      live: false,
+    },
   ];
 
   return (
@@ -207,6 +311,7 @@ const CricketPage = () => {
                               {event.icons.includes('f') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">F</span>}
                               {event.icons.includes('b') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">B</span>}
                               {event.icons.includes('p') && <span className="bg-purple-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
+                              {event.icons.includes('t') && <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">T</span>}
                               {event.icons.includes('gamepad') && <Gamepad size={14} className="text-blue-400" />}
                               <span>{event.status !== 'In-Play' ? event.status : event.time}</span>
                             </div>
