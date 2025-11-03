@@ -26,106 +26,106 @@ const CricketPage = () => {
 
   const cricketEvents = [
     {
-      name: 'Tamil Nadu v Vidarbha',
-      status: 'In-Play',
-      time: '01/11/2025 09:30',
-      icons: ['play', 'f', 'b'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-    {
-      name: 'Punjab v Goa',
-      status: 'In-Play',
-      time: '01/11/2025 09:30',
-      icons: ['play', 'p'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-    {
-      name: 'Northern Brave v Wellington Firebirds',
-      status: '03:00',
-      time: '',
-      icons: ['play', 'f', 'b'],
-      odds: ['0', '0', '-', '-', '0', '0'],
-      live: false,
-    },
-    {
-      name: 'Canterbury Kings v Auckland Aces',
-      status: 'In-Play',
-      time: '03:00',
-      icons: ['play', 'f', 'b'],
-      odds: ['0', '1.01', '-', '-', '100', '0'],
-      live: true,
-    },
-    {
-      name: 'Otago Volts v Central Stags',
-      status: 'In-Play',
-      time: '03:00',
-      icons: ['play', 'f', 'b'],
-      odds: ['2.36', '2.64', '-', '-', '1.61', '1.73'],
-      live: true,
-    },
-    {
-      name: 'New South Wales Blues v Queensland Bulls',
-      status: 'In-Play',
-      time: '04:30',
-      icons: ['play', 'f', 'b'],
-      odds: ['2.54', '2.82', '-', '-', '1.54', '1.65'],
-      live: true,
-    },
-    {
-      name: 'Bangladesh U19 v Afghanistan U19',
-      status: '08:30',
-      time: '',
-      icons: ['play', 'b'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Auckland SRL V Wellington SRL',
-      status: 'In-Play',
-      time: '09:30',
-      icons: [],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-    {
-      name: 'AUSTRALIA T10 VS ENGLAND T10',
-      status: 'In-Play',
-      time: '10:10',
-      icons: ['play', 'b', 'gamepad'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-    {
-      name: 'BRISBANE HEAT SUPER OVER VS SYDNEY SIXERS SUPER OVER',
-      status: 'In-Play',
-      time: '10:30',
-      icons: ['play', 'b', 'gamepad'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-    {
-      name: 'Bangladesh SRL V Afghanistan SRL',
-      status: 'In-Play',
-      time: '10:30',
-      icons: [],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-    {
-      name: 'MI NEW YORK SUPER OVER VS TEXAS SUPER KINGS SUPER',
-      status: '10:45',
-      time: '',
-      icons: ['b', 'gamepad'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'KARACHI KINGS SUPER OVER VS QUETTA GLADIATORS SUPE...',
+      name: 'AFGHANISTAN T10 VS BANGLADESH T10',
       status: '11:00',
       time: '',
-      icons: ['b', 'gamepad'],
+      icons: ['gamepad', 'b'],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'United Arab Emirates v USA',
+      status: 'In-Play',
+      time: '11:00',
+      icons: ['play', 'f', 'b'],
+      odds: ['3.4', '3.6', '-', '-', '1.39', '1.41'],
+      live: true,
+    },
+    {
+      name: 'PUNJAB KINGS SUPER OVER VS RAJASTHAN ROYALS SUPER...',
+      status: '11:15',
+      time: '',
+      icons: ['gamepad', 'b'],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: "PRETORIA CAPITALS SUPER OVER VS DURBAN'S SUPER GIA...",
+      status: '11:30',
+      time: '',
+      icons: ['gamepad', 'b'],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'Durban Super Giants SRL V Sunrisers Eastern Cape SRL',
+      status: '11:30',
+      time: '',
+      icons: [],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'GUJARAT TITANS SUPER OVER VS KOLKATA KNIGHT RIDERS ...',
+      status: '11:45',
+      time: '',
+      icons: ['gamepad', 'b'],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'SOUTH AFRICA T10 VS INDIA T10',
+      status: '11:50',
+      time: '',
+      icons: ['gamepad', 'b'],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'MELBOURNE STARS SUPER OVER VS MELBOURNE RENEGAD...',
+      status: '12:00',
+      time: '',
+      icons: ['gamepad', 'b'],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'INDIA T10 VS SOUTH AFRICA T10',
+      status: '12:00',
+      time: '',
+      icons: ['gamepad'],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'LONDON SPIRIT SUPER OVER VS WELSH FIRE SUPER OVER',
+      status: '12:15',
+      time: '',
+      icons: ['gamepad', 'b'],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'Cyprus v Bulgaria',
+      status: '12:30',
+      time: '',
+      icons: ['b'],
+      odds: ['1.41', '1.54', '-', '-', '2.84', '3.45'],
+      live: false,
+    },
+    {
+      name: 'ROYAL CHALLENGERS BANGALORE SUPER OVER VS CHENN...',
+      status: '12:30',
+      time: '',
+      icons: ['gamepad', 'b'],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: false,
+    },
+    {
+      name: 'Rajasthan Royals SRL V Delhi Capitals SRL',
+      status: '12:30',
+      time: '',
+      icons: [],
       odds: ['-', '-', '-', '-', '-', '-'],
       live: false,
     },
@@ -215,20 +215,20 @@ const CricketPage = () => {
                       </TableCell>
                       <TableCell className="p-0">
                         <div className="flex justify-end items-center gap-1">
-                          {event.odds[0] ? ( <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold"> {event.odds[0]} </Button> ) : ( <div className="h-8 w-16 bg-gray-700 rounded-md" /> )}
-                          {event.odds[1] ? ( <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold"> {event.odds[1]} </Button> ) : ( <div className="h-8 w-16 bg-gray-700 rounded-md" /> )}
+                          {event.odds[0] !== '-' ? ( <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold"> {event.odds[0]} </Button> ) : ( <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
+                          {event.odds[1] !== '-' ? ( <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold"> {event.odds[1]} </Button> ) : ( <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
                         </div>
                       </TableCell>
                       <TableCell className="p-0">
                         <div className="flex justify-center items-center gap-1">
-                          {event.odds[2] ? ( <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold"> {event.odds[2]} </Button> ) : ( <div className="h-8 w-16 bg-gray-700 rounded-md" /> )}
-                          {event.odds[3] ? ( <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold"> {event.odds[3]} </Button> ) : ( <div className="h-8 w-16 bg-gray-700 rounded-md" /> )}
+                          {event.odds[2] !== '-' ? ( <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold"> {event.odds[2]} </Button> ) : ( <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
+                          {event.odds[3] !== '-' ? ( <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold"> {event.odds[3]} </Button> ) : ( <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
                         </div>
                       </TableCell>
                       <TableCell className="p-0">
                         <div className="flex items-center gap-1">
-                          {event.odds[4] ? ( <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold"> {event.odds[4]} </Button> ) : ( <div className="h-8 w-16 bg-gray-700 rounded-md" /> )}
-                          {event.odds[5] ? ( <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold"> {event.odds[5]} </Button> ) : ( <div className="h-8 w-16 bg-gray-700 rounded-md" /> )}
+                          {event.odds[4] !== '-' ? ( <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold"> {event.odds[4]} </Button> ) : ( <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
+                          {event.odds[5] !== '-' ? ( <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold"> {event.odds[5]} </Button> ) : ( <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
                         </div>
                       </TableCell>
                       <TableCell className="text-center">
