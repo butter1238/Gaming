@@ -307,6 +307,18 @@
       "description": "Football banner with a player kicking a flaming ball",
       "imageUrl": "https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/football_banner-1721935272635?alt=media&token=9825b871-3316-43b3-8c46-17b5d1948c3d",
       "imageHint": "football fire"
+    },
+    {
+      "id": "bcci-logo",
+      "description": "BCCI Logo",
+      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/BCCI_logo-1721927706349?alt=media&token=e110c55d-3507-4e00-a50d-a0fe9c433194",
+      "imageHint": "BCCI logo"
+    },
+    {
+      "id": "cricket-australia-logo",
+      "description": "Cricket Australia Logo",
+      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/Cricket_Australia_logo-1721927757053?alt=media&token=48c31405-c96a-4a81-8433-28952802b1b8",
+      "imageHint": "cricket australia logo"
     }
   ]
 }
