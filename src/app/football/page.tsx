@@ -235,7 +235,7 @@ const FootballPage = () => {
                           </TableCell>
                           <TableCell className="p-0">
                             <div className="flex justify-center items-center gap-1">
-                               {event.odds[2] !== '-' ? ( <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold text-black">{event.odds[2]}</div> ) : ( <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
+                               {event.odds[2] !== '-' ? ( <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold">{event.odds[2]}</Button> ) : ( <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
                             </div>
                           </TableCell>
                           <TableCell className="p-0">
