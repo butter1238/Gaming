@@ -15,13 +15,13 @@
     {
       "id": "carousel-3",
       "description": "Promotional banner for a new feature",
-      "imageUrl": "https://images.unsplash.com/photo-1450121982620-84a745035fa8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzcG9ydHMlMjBiZXR0aW5nfGVufDB8fHx8MTc2MTg5MDkzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1450121982620-84a745035fa8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzcG9ydHMlMjBiZXR0aW5nfGVufDB8fHx8MTc2MTg5MDkzN3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "sports betting"
     },
     {
       "id": "casino-1",
       "description": "Thumbnail for a live casino game",
-      "imageUrl": "https://images.unsplash.com/photo-1560327317-031f46d0e995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwb2tlciUyMGNhcmRzfGVufDB8fHx8MTc2MTg5MDkzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1560327317-031f46d0e995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwb2tlciUyMGNhcmRzfGVufDB8fHx8MTc2MTg5MDkzN3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "poker cards"
     },
     {
@@ -33,7 +33,7 @@
     {
       "id": "casino-3",
       "description": "Thumbnail for a live casino game",
-      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1541267646418-54dd246a53db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2xvdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxODA4MDczfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "slot machine"
     },
     {
@@ -64,14 +64,14 @@
       "id": "game-aviator",
       "title": "Aviator",
       "description": "Promotional image for the Aviator game.",
-      "imageUrl": "https://images.unsplash.com/photo-1723873042386-30ada37ad45d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhdmlhdG9yJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDQzMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1723873042386-30ada37ad45d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhdmlhdG9yJTIwZ2FtZXxlbnwwfHx8fDE3NjE5MDQzMDV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "aviator game"
     },
     {
       "id": "game-mines",
       "title": "Mines",
       "description": "Promotional image for the Mines game.",
-      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1651592434995-8c3f7e323e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5lcyUyMGdhbWV8ZW58MHx8fHwxNzYxOTA0MzA1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "mines game"
     },
     {
@@ -92,7 +92,7 @@
       "id": "new-launch-naughty-button",
       "title": "Naughty Button",
       "description": "Promotional image for the Naughty Button game.",
-      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXNpbm8lMjBnYW1lfGVufDB8fHx8MTc2MTgyODU1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXNpbm8lMjBnYW1lfGVufDB8fHx8MTc2MTgyODU1MXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "casino game"
     },
     {
@@ -287,7 +287,7 @@
     {
       "id": "footer-gc-logo-new",
       "description": "GC gaming logo colorful",
-      "imageUrl": "https://images.unsplash.com/photo-1611108022131-6556b1b51b3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnYW1pbmclMjBsb2dvfGVufDB8fHx8MTc2NzA4NDExMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1611108022131-6556b1b51b3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnYW1pbmclMjBsb2dvfGVufDB8fHx8MTc2NzA4NDExMXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "gaming logo"
     },
     {
@@ -295,6 +295,18 @@
       "description": "Antillephone N.V. Verified gaming license seal",
       "imageUrl": "https://images.unsplash.com/photo-1594191632128-406d44b5f49e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZXJpZmllZCUyMHNlYWx8ZW58MHx8fHwxNzY3MDg0MTExfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "verified seal"
+    },
+    {
+      "id": "logo-bcci",
+      "description": "BCCI Logo",
+      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/app-proyotyper.appspot.com/o/BCCI_logo-1721927706349?alt=media&token=e110c55d-3507-4e00-a50d-a0fe9c433194",
+      "imageHint": "BCCI logo"
+    },
+    {
+      "id": "logo-cricket-australia",
+      "description": "Cricket Australia Logo",
+      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/app-proyotyper.appspot.com/o/Cricket-Australia-logo-1721927752044?alt=media&token=85045059-e935-4927-991f-0c4a45053744",
+      "imageHint": "cricket australia logo"
     }
   ]
 }
