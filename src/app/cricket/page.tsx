@@ -348,6 +348,20 @@ const CricketPage = () => {
             </div>
         </div>
       </div>
+      <div className="mt-8 text-xs text-muted-foreground">
+        <hr className="mb-4" />
+        <div className="flex justify-center items-center gap-4">
+          <Link href="#" className="hover:underline">Privacy Policy</Link>
+          <span>|</span>
+          <Link href="#" className="hover:underline">KYC</Link>
+          <span>|</span>
+          <Link href="#" className="hover:underline">Terms and Conditions</Link>
+          <span>|</span>
+          <Link href="#" className="hover:underline">Rules and Regulations</Link>
+          <span>|</span>
+          <Link href="#" className="hover:underline">Responsible Gambling</Link>
+        </div>
+      </div>
     </div>
   );
 };
