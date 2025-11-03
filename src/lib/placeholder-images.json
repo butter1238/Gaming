@@ -3,13 +3,13 @@
     {
       "id": "carousel-1",
       "description": "Promotional banner for a sports event",
-      "imageUrl": "https://images.unsplash.com/photo-1534375754046-291eefbbeff7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcG9ydHMlMjBzdGFkaXVtfGVufDB8fHx8MTc2MTg4NDYzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1534375754046-291eefbbeff7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcG9ydHMlMjBzdGFkaXVtfGVufDB8fHx8MTc2MTg4NDYzN3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "sports stadium"
     },
     {
       "id": "carousel-2",
       "description": "Promotional banner for a casino game",
-      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "casino roulette"
     },
     {
@@ -99,7 +99,7 @@
       "id": "new-launch-race-track",
       "title": "Race Track",
       "description": "Promotional image for the Race Track game.",
-      "imageUrl": "https://images.unsplash.com/photo-1609510038916-9328a3c86966?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxob3JzZSUyMHJhY2luZ3xlbnwwfHx8fDE3NjE4NzcxOTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1609510038916-9328a3c86966?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxob3JzZSUyMHJhY2luZ3xlbnwwfHx8fDE3NjE4NzcxOTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "horse racing"
     },
     {
@@ -225,7 +225,7 @@
       "id": "provider-mac88-virtual",
       "title": "Mac88 Virtual",
       "description": "Promotional image for Mac88 Virtual gaming provider.",
-      "imageUrl": "https://images.unsplash.com/photo-1598295180434-bab591416209?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29sb3IlMjBnYW1lfGVufDB8fHx8MTc2MTkwNDMwNXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1598295180434-bab591416209?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29sb3IlMjBnYW1lfGVufDB8fHx8MTc2MTkwNDMwNXww&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "casino virtual"
     },
     {
@@ -301,6 +301,12 @@
       "description": "Cricket banner with Indian players",
       "imageUrl": "https://firebasestorage.googleapis.com/v0/b/app-proyotyper.appspot.com/o/cricket_banner-1721932371917?alt=media&token=8d2345e6-91b5-4b08-8114-722130383b1d",
       "imageHint": "cricket players"
+    },
+    {
+      "id": "banner-football",
+      "description": "Football banner with a player kicking a flaming ball",
+      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/football_banner-1721935272635?alt=media&token=9825b871-3316-43b3-8c46-17b5d1948c3d",
+      "imageHint": "football fire"
     }
   ]
 }

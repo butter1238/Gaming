@@ -11,7 +11,6 @@ import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
 import { Calendar, Play, Star, Circle, Search } from 'lucide-react';
-import Link from 'next/link';
 
 const SportsBookSidebar = () => {
   const menuItems = [
@@ -62,31 +61,28 @@ const SportsBookSidebar = () => {
 
 
 const SportsBookPage = () => {
-  const cricketBanner = PlaceHolderImages.find(p => p.id === 'banner-cricket');
+  const footballBanner = PlaceHolderImages.find(p => p.id === 'banner-football');
   
   const carouselContent = [
     {
-      id: 'cricket-banner',
-      backgroundClass: '',
-      content: cricketBanner ? (
+      id: 'football-banner',
+      content: footballBanner ? (
         <Image 
-            src={cricketBanner.imageUrl} 
-            alt={cricketBanner.description} 
+            src={footballBanner.imageUrl} 
+            alt={footballBanner.description} 
             fill 
             className="object-cover" 
-            data-ai-hint={cricketBanner.imageHint} 
+            data-ai-hint={footballBanner.imageHint} 
         />
       ) : null
     },
     {
       id: 'carousel-2',
-      backgroundClass: '',
       content: <Image src="https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Casino roulette" fill className="object-cover" data-ai-hint="casino roulette" />
     },
      {
       id: 'carousel-1',
-      backgroundClass: '',
-      content: <Image src="https://images.unsplash.com/photo-1534375754046-291eefbbeff7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcG9ydHMlMjBzdGFkaXVtfGVufDB8fHx8MTc2MTg4NDYzN3ww&ixlib=rb-4.1.0&q=80&w=1080" alt="Sports stadium" fill className="object-cover" data-ai-hint="sports stadium" />
+      content: <Image src="https://images.unsplash.com/photo-1534375754046-291eefbbeff7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcG9ydHMlMjBzdGFkaXVtfGVufDB8fHx8MTc2MTg4NDYzN3ww&ixlib-rb-4.1.0&q=80&w=1080" alt="Sports stadium" fill className="object-cover" data-ai-hint="sports stadium" />
     },
   ];
 
@@ -105,7 +101,7 @@ const SportsBookPage = () => {
             <CarouselContent>
               {carouselContent.map(item => (
                 <CarouselItem key={item.id}>
-                  <div className={`relative aspect-[3/1] w-full rounded-md overflow-hidden ${item.backgroundClass}`}>
+                  <div className="relative aspect-[3/1] w-full rounded-md overflow-hidden">
                     {item.content}
                   </div>
                 </CarouselItem>
