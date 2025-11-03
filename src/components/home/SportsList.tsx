@@ -2,9 +2,9 @@ import Link from 'next/link';
 import { ChevronRight } from 'lucide-react';
 
 const sports = [
-  { name: 'Cricket', href: '#' },
-  { name: 'Football', href: '#' },
-  { name: 'Tennis', href: '#' },
+  { name: 'Cricket', href: '/cricket' },
+  { name: 'Football', href: '/football' },
+  { name: 'Tennis', href: '/tennis' },
   { name: 'Horse Racing', href: '#' },
   { name: 'Greyhound Racing', href: '#' },
   { name: 'Binary', href: '#' },
