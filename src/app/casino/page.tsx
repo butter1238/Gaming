@@ -28,15 +28,127 @@ const casinoCategories = [
 ];
 
 const casinoGames = [
-  { id: 'recent-game-dragon-tiger', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://images.unsplash.com/photo-1542035951-cb5a85553193?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjcwODAwODR8MA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'card game' },
-  { id: 'recent-game-dragon-tiger-lion', title: 'DRAGON TIGER LION', category: 'DRAGON TIGER', imageUrl: 'https://images.unsplash.com/photo-1646809014367-2c267bcba69f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'card game' },
-  { id: 'recent-game-1-day-dragon-tiger', title: '1 DAY DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://images.unsplash.com/photo-1501003878151-d3cb87799705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXJkJTIwZ2FtZXxlbnwwfHx8fDE3NjE4NTQyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'card game' },
-  { id: 'recent-game-baccarat-one-day', title: 'DRAGON TIGER 2', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt2/400/300', imageHint: 'dragon tiger' },
-  { id: 'virtual-dtl-2020', title: '20-20 DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/dtl2020/400/300', imageHint: 'virtual cards' },
-  { id: 'virtual-dragon-tiger', title: 'Dragon Tiger', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/vdt/400/300', imageHint: 'virtual tiger' },
-  { id: 'recent-game-baccarat', title: 'Baccarat', category: 'BACCARAT', imageUrl: 'https://images.unsplash.com/photo-1674645164141-00b6ef3047b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWNjYXJhdCUyMGNhc2lub3xlbnwwfHx8fDE3NjcwODAwODR8MA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'baccarat casino' },
-  { id: 'recent-game-sic-bo', title: 'Sic-Bo', category: 'SICBO', imageUrl: 'https://images.unsplash.com/photo-1590308272905-e1a8b1555915?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkaWNlJTIwY3JhcHN8ZW58MHx8fHwxNzYxODkwOTM2fDA&ixlib-rb-4.1.0&q=80&w=1080', imageHint: 'dice craps' },
-  { id: 'recent-game-roulette', title: 'Roulette', category: 'ROULETTE', imageUrl: 'https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb3VsZXR0ZSUyMGNhc2lub3xlbnwwfHx8fDE3NjcwODAwODR8MA&ixlib-rb-4.1.0&q=80&w=1080', imageHint: 'roulette casino' },
+  // Dragon Tiger
+  { id: 'dt-1', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt1/400/300', imageHint: 'card game' },
+  { id: 'dt-2', title: 'DRAGON TIGER LION', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt2/400/300', imageHint: 'card game' },
+  { id: 'dt-3', title: '1 DAY DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt3/400/300', imageHint: 'card game' },
+  { id: 'dt-4', title: 'DRAGON TIGER 2', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt4/400/300', imageHint: 'dragon tiger' },
+  { id: 'dt-5', title: '20-20 DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/dt5/400/300', imageHint: 'virtual cards' },
+  { id: 'dt-6', title: 'Dragon Tiger', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/dt6/400/300', imageHint: 'virtual tiger' },
+  { id: 'dt-7', title: 'DTL2', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt7/400/300', imageHint: 'card game' },
+  { id: 'dt-8', title: 'Virtual DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/dt8/400/300', imageHint: 'virtual cards' },
+  { id: 'dt-9', title: 'One Day DTL', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt9/400/300', imageHint: 'card game' },
+  { id: 'dt-10', title: 'Super Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt10/400/300', imageHint: 'card game' },
+  // Baccarat
+  { id: 'baccarat-1', title: 'Baccarat', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat1/400/300', imageHint: 'baccarat casino' },
+  { id: 'baccarat-2', title: 'Baccarat 2', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat2/400/300', imageHint: 'baccarat casino' },
+  { id: 'baccarat-3', title: 'Live Baccarat', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat3/400/300', imageHint: 'baccarat live' },
+  { id: 'baccarat-4', title: 'Speed Baccarat', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat4/400/300', imageHint: 'baccarat speed' },
+  { id: 'baccarat-5', title: 'No Commission Baccarat', category: 'BACCARAT', virtual: true, imageUrl: 'https://picsum.photos/seed/baccarat5/400/300', imageHint: 'baccarat game' },
+  { id: 'baccarat-6', title: 'Baccarat Squeeze', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat6/400/300', imageHint: 'baccarat squeeze' },
+  { id: 'baccarat-7', title: 'VIP Baccarat', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat7/400/300', imageHint: 'baccarat vip' },
+  { id: 'baccarat-8', title: 'Mini Baccarat', category: 'BACCARAT', virtual: true, imageUrl: 'https://picsum.photos/seed/baccarat8/400/300', imageHint: 'baccarat mini' },
+  { id: 'baccarat-9', title: 'Baccarat Deluxe', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat9/400/300', imageHint: 'baccarat deluxe' },
+  { id: 'baccarat-10', title: 'Golden Baccarat', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat10/400/300', imageHint: 'baccarat gold' },
+  // Sicbo
+  { id: 'sicbo-1', title: 'Sic-Bo', category: 'SICBO', imageUrl: 'https://picsum.photos/seed/sicbo1/400/300', imageHint: 'dice craps' },
+  { id: 'sicbo-2', title: 'Super Sic Bo', category: 'SICBO', imageUrl: 'https://picsum.photos/seed/sicbo2/400/300', imageHint: 'dice game' },
+  { id: 'sicbo-3', title: 'Live Sic Bo', category: 'SICBO', imageUrl: 'https://picsum.photos/seed/sicbo3/400/300', imageHint: 'live dice' },
+  { id: 'sicbo-4', title: 'Virtual Sic Bo', category: 'SICBO', virtual: true, imageUrl: 'https://picsum.photos/seed/sicbo4/400/300', imageHint: 'virtual dice' },
+  { id: 'sicbo-5', title: 'Sic Bo Deluxe', category: 'SICBO', imageUrl: 'https://picsum.photos/seed/sicbo5/400/300', imageHint: 'deluxe dice' },
+  { id: 'sicbo-6', title: 'Ultimate Sic Bo', category: 'SICBO', imageUrl: 'https://picsum.photos/seed/sicbo6/400/300', imageHint: 'ultimate dice' },
+  { id: 'sicbo-7', title: 'Sic Bo Dragons', category: 'SICBO', imageUrl: 'https://picsum.photos/seed/sicbo7/400/300', imageHint: 'dragon dice' },
+  { id: 'sicbo-8', title: 'Classic Sic Bo', category: 'SICBO', imageUrl: 'https://picsum.photos/seed/sicbo8/400/300', imageHint: 'classic dice' },
+  { id: 'sicbo-9', title: 'Mega Sic Bo', category: 'SICBO', virtual: true, imageUrl: 'https://picsum.photos/seed/sicbo9/400/300', imageHint: 'mega dice' },
+  { id: 'sicbo-10', title: 'Speed Sic Bo', category: 'SICBO', imageUrl: 'https://picsum.photos/seed/sicbo10/400/300', imageHint: 'speed dice' },
+  // Roulette
+  { id: 'roulette-1', title: 'Roulette', category: 'ROULETTE', imageUrl: 'https://picsum.photos/seed/roulette1/400/300', imageHint: 'roulette casino' },
+  { id: 'roulette-2', title: 'American Roulette', category: 'ROULETTE', imageUrl: 'https://picsum.photos/seed/roulette2/400/300', imageHint: 'american roulette' },
+  { id: 'roulette-3', title: 'European Roulette', category: 'ROULETTE', imageUrl: 'https://picsum.photos/seed/roulette3/400/300', imageHint: 'european roulette' },
+  { id: 'roulette-4', title: 'French Roulette', category: 'ROULETTE', imageUrl: 'https://picsum.photos/seed/roulette4/400/300', imageHint: 'french roulette' },
+  { id: 'roulette-5', title: 'Live Roulette', category: 'ROULETTE', imageUrl: 'https://picsum.photos/seed/roulette5/400/300', imageHint: 'live roulette' },
+  { id: 'roulette-6', title: 'Speed Roulette', category: 'ROULETTE', virtual: true, imageUrl: 'https://picsum.photos/seed/roulette6/400/300', imageHint: 'speed roulette' },
+  { id: 'roulette-7', title: 'Lightning Roulette', category: 'ROULETTE', imageUrl: 'https://picsum.photos/seed/roulette7/400/300', imageHint: 'lightning roulette' },
+  { id: 'roulette-8', title: 'VIP Roulette', category: 'ROULETTE', imageUrl: 'https://picsum.photos/seed/roulette8/400/300', imageHint: 'vip roulette' },
+  { id: 'roulette-9', title: 'Double Ball Roulette', category: 'ROULETTE', imageUrl: 'https://picsum.photos/seed/roulette9/400/300', imageHint: 'double ball' },
+  { id: 'roulette-10', title: 'Immersive Roulette', category: 'ROULETTE', virtual: true, imageUrl: 'https://picsum.photos/seed/roulette10/400/300', imageHint: 'immersive roulette' },
+  // Poker
+  { id: 'poker-1', title: 'Casino Hold\'em', category: 'POKER', imageUrl: 'https://picsum.photos/seed/poker1/400/300', imageHint: 'poker game' },
+  { id: 'poker-2', title: 'Texas Hold\'em', category: 'POKER', imageUrl: 'https://picsum.photos/seed/poker2/400/300', imageHint: 'texas holdem' },
+  { id: 'poker-3', title: 'Three Card Poker', category: 'POKER', imageUrl: 'https://picsum.photos/seed/poker3/400/300', imageHint: 'card poker' },
+  { id: 'poker-4', title: 'Caribbean Stud', category: 'POKER', imageUrl: 'https://picsum.photos/seed/poker4/400/300', imageHint: 'caribbean poker' },
+  { id: 'poker-5', title: 'Video Poker', category: 'POKER', virtual: true, imageUrl: 'https://picsum.photos/seed/poker5/400/300', imageHint: 'video poker' },
+  { id: 'poker-6', title: 'Pai Gow Poker', category: 'POKER', imageUrl: 'https://picsum.photos/seed/poker6/400/300', imageHint: 'pai gow' },
+  { id: 'poker-7', title: 'Live Poker', category: 'POKER', imageUrl: 'https://picsum.photos/seed/poker7/400/300', imageHint: 'live poker' },
+  { id: 'poker-8', title: 'Omaha Poker', category: 'POKER', imageUrl: 'https://picsum.photos/seed/poker8/400/300', imageHint: 'omaha poker' },
+  { id: 'poker-9', title: 'Joker Poker', category: 'POKER', virtual: true, imageUrl: 'https://picsum.photos/seed/poker9/400/300', imageHint: 'joker poker' },
+  { id: 'poker-10', title: 'Ultimate Texas Hold\'em', category: 'POKER', imageUrl: 'https://picsum.photos/seed/poker10/400/300', imageHint: 'ultimate poker' },
+  // Lucky7
+  { id: 'lucky7-1', title: 'Lucky 7', category: 'LUCKY7', imageUrl: 'https://picsum.photos/seed/lucky7-1/400/300', imageHint: 'lucky number' },
+  { id: 'lucky7-2', title: 'Lucky 7 Live', category: 'LUCKY7', imageUrl: 'https://picsum.photos/seed/lucky7-2/400/300', imageHint: 'live lucky' },
+  { id: 'lucky7-3', title: 'Super Lucky 7', category: 'LUCKY7', virtual: true, imageUrl: 'https://picsum.photos/seed/lucky7-3/400/300', imageHint: 'super lucky' },
+  { id: 'lucky7-4', title: 'Virtual Lucky 7', category: 'LUCKY7', virtual: true, imageUrl: 'https://picsum.photos/seed/lucky7-4/400/300', imageHint: 'virtual lucky' },
+  { id: 'lucky7-5', title: 'Lucky 7 Jackpot', category: 'LUCKY7', imageUrl: 'https://picsum.photos/seed/lucky7-5/400/300', imageHint: 'lucky jackpot' },
+  { id: 'lucky7-6', title: 'Lucky 7s', category: 'LUCKY7', imageUrl: 'https://picsum.photos/seed/lucky7-6/400/300', imageHint: 'lucky numbers' },
+  { id: 'lucky7-7', title: 'Golden Lucky 7', category: 'LUCKY7', imageUrl: 'https://picsum.photos/seed/lucky7-7/400/300', imageHint: 'golden lucky' },
+  { id: 'lucky7-8', title: 'Lucky 7 Deluxe', category: 'LUCKY7', virtual: true, imageUrl: 'https://picsum.photos/seed/lucky7-8/400/300', imageHint: 'deluxe lucky' },
+  { id: 'lucky7-9', title: 'Speed Lucky 7', category: 'LUCKY7', imageUrl: 'https://picsum.photos/seed/lucky7-9/400/300', imageHint: 'speed lucky' },
+  { id: 'lucky7-10', title: 'Mega Lucky 7', category: 'LUCKY7', imageUrl: 'https://picsum.photos/seed/lucky7-10/400/300', imageHint: 'mega lucky' },
+  // Andarbahar
+  { id: 'andarbahar-1', title: 'Andar Bahar', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/andarbahar1/400/300', imageHint: 'card game' },
+  { id: 'andarbahar-2', title: 'Live Andar Bahar', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/andarbahar2/400/300', imageHint: 'live cards' },
+  { id: 'andarbahar-3', title: 'Speed Andar Bahar', category: 'ANDARBAHAR', virtual: true, imageUrl: 'https://picsum.photos/seed/andarbahar3/400/300', imageHint: 'speed cards' },
+  { id: 'andarbahar-4', title: 'Virtual Andar Bahar', category: 'ANDARBAHAR', virtual: true, imageUrl: 'https://picsum.photos/seed/andarbahar4/400/300', imageHint: 'virtual cards' },
+  { id: 'andarbahar-5', title: 'Andar Bahar Pro', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/andarbahar5/400/300', imageHint: 'pro cards' },
+  { id: 'andarbahar-6', title: 'Ultimate Andar Bahar', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/andarbahar6/400/300', imageHint: 'ultimate cards' },
+  { id: 'andarbahar-7', title: 'Andar Bahar Gold', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/andarbahar7/400/300', imageHint: 'gold cards' },
+  { id: 'andarbahar-8', title: 'Andar Bahar VIP', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/andarbahar8/400/300', imageHint: 'vip cards' },
+  { id: 'andarbahar-9', title: 'Classic Andar Bahar', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/andarbahar9/400/300', imageHint: 'classic cards' },
+  { id: 'andarbahar-10', title: 'Mega Andar Bahar', category: 'ANDARBAHAR', virtual: true, imageUrl: 'https://picsum.photos/seed/andarbahar10/400/300', imageHint: 'mega cards' },
+  // Teenpatti
+  { id: 'teenpatti-1', title: 'Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti1/400/300', imageHint: 'card game' },
+  { id: 'teenpatti-2', title: 'Live Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti2/400/300', imageHint: 'live cards' },
+  { id: 'teenpatti-3', title: 'One Day Teen Patti', category: 'TEENPATTI', virtual: true, imageUrl: 'https://picsum.photos/seed/teenpatti3/400/300', imageHint: 'day cards' },
+  { id: 'teenpatti-4', title: '20-20 Teen Patti', category: 'TEENPATTI', virtual: true, imageUrl: 'https://picsum.photos/seed/teenpatti4/400/300', imageHint: '2020 cards' },
+  { id: 'teenpatti-5', title: 'Bet on Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti5/400/300', imageHint: 'bet cards' },
+  { id: 'teenpatti-6', title: 'Muflis Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti6/400/300', imageHint: 'muflis cards' },
+  { id: 'teenpatti-7', title: 'AK47 Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti7/400/300', imageHint: 'ak47 cards' },
+  { id: 'teenpatti-8', title: 'Teen Patti Pro', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti8/400/300', imageHint: 'pro cards' },
+  { id: 'teenpatti-9', title: 'Royal Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti9/400/300', imageHint: 'royal cards' },
+  { id: 'teenpatti-10', title: 'Ultimate Teen Patti', category: 'TEENPATTI', virtual: true, imageUrl: 'https://picsum.photos/seed/teenpatti10/400/300', imageHint: 'ultimate cards' },
+  // 32Cards
+  { id: '32cards-1', title: '32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards1/400/300', imageHint: 'card game' },
+  { id: '32cards-2', title: 'Live 32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards2/400/300', imageHint: 'live cards' },
+  { id: '32cards-3', title: 'Virtual 32 Cards', category: '32CARDS', virtual: true, imageUrl: 'https://picsum.photos/seed/32cards3/400/300', imageHint: 'virtual cards' },
+  { id: '32cards-4', title: '32 Cards Deluxe', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards4/400/300', imageHint: 'deluxe cards' },
+  { id: '32cards-5', title: 'Speed 32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards5/400/300', imageHint: 'speed cards' },
+  { id: '32cards-6', title: '32 Cards Pro', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards6/400/300', imageHint: 'pro cards' },
+  { id: '32cards-7', title: 'Golden 32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards7/400/300', imageHint: 'golden cards' },
+  { id: '32cards-8', title: 'Mega 32 Cards', category: '32CARDS', virtual: true, imageUrl: 'https://picsum.photos/seed/32cards8/400/300', imageHint: 'mega cards' },
+  { id: '32cards-9', title: 'Ultimate 32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards9/400/300', imageHint: 'ultimate cards' },
+  { id: '32cards-10', title: 'Classic 32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards10/400/300', imageHint: 'classic cards' },
+  // Others
+  { id: 'others-1', title: 'Hi-Lo', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/others1/400/300', imageHint: 'card game' },
+  { id: 'others-2', title: 'Crazy Time', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/others2/400/300', imageHint: 'wheel game' },
+  { id: 'others-3', title: 'Monopoly Live', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/others3/400/300', imageHint: 'board game' },
+  { id: 'others-4', title: 'Deal or No Deal', category: 'OTHERS', virtual: true, imageUrl: 'https://picsum.photos/seed/others4/400/300', imageHint: 'show game' },
+  { id: 'others-5', title: 'Dream Catcher', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/others5/400/300', imageHint: 'wheel game' },
+  { id: 'others-6', title: 'Football Studio', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/others6/400/300', imageHint: 'football game' },
+  { id: 'others-7', title: 'Gonzo\'s Treasure Hunt', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/others7/400/300', imageHint: 'adventure game' },
+  { id: 'others-8', title: 'Cash or Crash', category: 'OTHERS', virtual: true, imageUrl: 'https://picsum.photos/seed/others8/400/300', imageHint: 'crash game' },
+  { id: 'others-9', title: 'Mega Ball', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/others9/400/300', imageHint: 'ball game' },
+  { id: 'others-10', title: 'Fan Tan', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/others10/400/300', imageHint: 'bead game' },
+  // Lottery
+  { id: 'lottery-1', title: 'Lottery', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery1/400/300', imageHint: 'lottery balls' },
+  { id: 'lottery-2', title: 'Live Lottery', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery2/400/300', imageHint: 'live lottery' },
+  { id: 'lottery-3', title: 'Virtual Lottery', category: 'LOTTERY', virtual: true, imageUrl: 'https://picsum.photos/seed/lottery3/400/300', imageHint: 'virtual lottery' },
+  { id: 'lottery-4', title: 'Keno', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery4/400/300', imageHint: 'keno game' },
+  { id: 'lottery-5', title: 'Bingo', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery5/400/300', imageHint: 'bingo game' },
+  { id: 'lottery-6', title: 'Powerball', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery6/400/300', imageHint: 'powerball lottery' },
+  { id: 'lottery-7', title: 'Mega Millions', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery7/400/300', imageHint: 'mega millions' },
+  { id: 'lottery-8', title: 'Lottery Deluxe', category: 'LOTTERY', virtual: true, imageUrl: 'https://picsum.photos/seed/lottery8/400/300', imageHint: 'deluxe lottery' },
+  { id: 'lottery-9', title: 'Speed Lottery', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery9/400/300', imageHint: 'speed lottery' },
+  { id: 'lottery-10', title: 'Golden Lottery', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery10/400/300', imageHint: 'golden lottery' },
 ];
 
 const CasinoPage = () => {
@@ -113,7 +225,7 @@ const CasinoPage = () => {
             <Button variant="ghost" size="icon" className="h-6 w-6 text-white">▶</Button>
           </div>
 
-          <div className="p-4 grid grid-cols-2 md:grid-cols-4 gap-4 bg-gray-900">
+          <div className="p-4 grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4 bg-gray-900">
             {filteredGames.map(game => (
               <Card key={game.id} className="overflow-hidden border border-gray-700 rounded-md group bg-transparent">
                 <CardContent className="p-0 relative">
@@ -143,3 +255,5 @@ const CasinoPage = () => {
 };
 
 export default CasinoPage;
+
+    
