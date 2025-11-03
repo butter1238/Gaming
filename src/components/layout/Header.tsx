@@ -1,3 +1,5 @@
+"use client";
+
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { LogIn, User, ArrowRight } from "lucide-react";
@@ -10,8 +12,33 @@ import {
 import LeftSidebar from "./LeftSidebar";
 import { Menu } from "lucide-react";
 import NewsTicker from "./NewsTicker";
+import { usePathname } from "next/navigation";
+import { cn } from "@/lib/utils";
 
 const Header = () => {
+  const pathname = usePathname();
+
+  const navLinks = [
+    { href: "/sports-list", label: "Home" },
+    { href: "/in-play", label: "In-Play" },
+    { href: "/cricket", label: "Cricket" },
+    { href: "/football", label: "Football" },
+    { href: "/tennis", label: "Tennis" },
+    { href: "/casino", label: "Casino", className: "bg-orange-500 text-white" },
+    { href: "/sports-book", label: "Sports Book", className: "bg-red-600 text-white relative", new: true },
+    { href: "/horse-racing", label: "Horse Racing" },
+    { href: "/greyhound-racing", label: "Greyhound Racing" },
+    { href: "/binary", label: "Binary", className: "relative", new: true },
+    { href: "/kabaddi", label: "Kabaddi" },
+    { href: "/politics", label: "Politics" },
+    { href: "/basketball", label: "Basketball" },
+    { href: "/baseball", label: "Baseball" },
+    { href: "/table-tennis", label: "Table Tennis" },
+    { href: "/volleyball", label: "Volleyball" },
+    { href: "/ice-hockey", label: "Ice Hockey" },
+  ];
+
+
   return (
     <header className="bg-primary text-primary-foreground shadow-md sticky top-0 z-40">
       <div className="container mx-auto px-4">
@@ -65,29 +92,15 @@ const Header = () => {
       <nav className="bg-gradient-to-r from-cyan-600 to-sky-400 text-sm py-1 border-t border-b border-gray-600">
         <div className="container mx-auto px-4">
             <div className="flex items-center justify-start space-x-4 overflow-x-auto whitespace-nowrap hide-scrollbar">
-                <NavLink href="/sports-list">Home</NavLink>
-                <NavLink href="/in-play">In-Play</NavLink>
-                <NavLink href="/cricket">Cricket</NavLink>
-                <NavLink href="/football">Football</NavLink>
-                <NavLink href="/tennis">Tennis</NavLink>
-                <NavLink href="/casino" className="bg-orange-500 text-white">Casino</NavLink>
-                <NavLink href="/sports-book" className="bg-red-600 text-white relative">
-                Sports Book
-                <span className="absolute -top-2 -right-3 text-white text-[8px] bg-red-500 rounded-sm px-1">NEW</span>
-                </NavLink>
-                <NavLink href="/horse-racing">Horse Racing</NavLink>
-                <NavLink href="/greyhound-racing">Greyhound Racing</NavLink>
-                <NavLink href="/binary" className="relative">
-                Binary
-                <span className="absolute -top-2 -right-3 text-white text-[8px] bg-red-500 rounded-sm px-1">NEW</span>
-                </NavLink>
-                <NavLink href="/kabaddi">Kabaddi</NavLink>
-                <NavLink href="/politics">Politics</NavLink>
-                <NavLink href="/basketball">Basketball</NavLink>
-                <NavLink href="/baseball">Baseball</NavLink>
-                <NavLink href="/table-tennis">Table Tennis</NavLink>
-                <NavLink href="/volleyball">Volleyball</NavLink>
-                <NavLink href="/ice-hockey">Ice Hockey</NavLink>
+              {navLinks.map(link => {
+                const isActive = pathname === link.href;
+                return (
+                  <NavLink key={link.href} href={link.href} className={cn(link.className, isActive && 'bg-black/20')}>
+                    {link.label}
+                    {link.new && <span className="absolute -top-2 -right-3 text-white text-[8px] bg-red-500 rounded-sm px-1">NEW</span>}
+                  </NavLink>
+                )
+              })}
             </div>
         </div>
       </nav>
@@ -99,7 +112,7 @@ const Header = () => {
 const NavLink = ({ href, children, className }: { href: string; children: React.ReactNode; className?: string }) => (
   <Link
     href={href}
-    className={`flex items-center gap-2 text-xs font-bold text-primary-foreground hover:bg-black/10 transition-colors px-2 py-1 rounded-sm ${className}`}
+    className={cn("flex items-center gap-2 text-xs font-bold text-primary-foreground hover:bg-black/10 transition-colors px-2 py-1 rounded-sm", className)}
   >
     <span>{children}</span>
   </Link>
