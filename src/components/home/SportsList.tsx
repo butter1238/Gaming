@@ -15,9 +15,6 @@ const sports = [
   { name: 'Volleyball', href: '#' },
   { name: 'Ice Hockey', href: '#' },
   { name: 'Darts', href: '#' },
-  { name: 'Rugby', href: '#' },
-  { name: 'Mixed Martial Arts', href: '#' },
-  { name: 'Futsal', href: '#' },
 ];
 
 const SportsList = () => {
