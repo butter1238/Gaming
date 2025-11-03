@@ -53,35 +53,36 @@ const SportsBookSidebar = () => {
           <span>{item.name}</span>
         </Button>
       ))}
+      <div className="text-center text-xs text-muted-foreground uppercase py-2 border-t mt-2">
+        All Sports
+      </div>
     </aside>
   );
 };
 
 
 const SportsBookPage = () => {
-  const bcciLogo = PlaceHolderImages.find(p => p.id === 'logo-bcci');
-  const cricketAustraliaLogo = PlaceHolderImages.find(p => p.id === 'logo-cricket-australia');
+  const cricketBanner = PlaceHolderImages.find(p => p.id === 'banner-cricket');
   
   const carouselContent = [
     {
-      id: 'india-aus-tour',
-      backgroundClass: 'bg-gradient-to-r from-[#B98E3A] via-[#B98E3A] to-green-800',
-      content: (
-        <div className="flex items-center justify-around w-full h-full p-8 text-white">
-          {bcciLogo && <Image src={bcciLogo.imageUrl} alt={bcciLogo.description} width={150} height={150} className="object-contain" data-ai-hint={bcciLogo.imageHint} />}
-          {cricketAustraliaLogo && <Image src={cricketAustraliaLogo.imageUrl} alt={cricketAustraliaLogo.description} width={100} height={100} className="object-contain" data-ai-hint={cricketAustraliaLogo.imageHint} />}
-          <div className="text-right">
-            <div className="flex items-center gap-4">
-              <p className="text-4xl font-bold text-cyan-400">3 <span className="text-lg text-white">ODIS</span></p>
-              <p className="text-4xl font-bold text-lime-400">5 <span className="text-lg text-white">T20S</span></p>
-            </div>
-            <p className="text-xl font-bold mt-2">INDIA TOUR OF AUSTRALIA, 2025</p>
-            <p className="text-sm">OCT 19 - NOV 08</p>
-          </div>
-        </div>
-      )
+      id: 'cricket-banner',
+      backgroundClass: '',
+      content: cricketBanner ? (
+        <Image 
+            src={cricketBanner.imageUrl} 
+            alt={cricketBanner.description} 
+            fill 
+            className="object-cover" 
+            data-ai-hint={cricketBanner.imageHint} 
+        />
+      ) : null
     },
-    // You can add more carousel items here
+    {
+      id: 'carousel-2',
+      backgroundClass: '',
+      content: <Image src="https://images.unsplash.com/photo-1627831389670-d20f5a01c536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE4OTA5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Casino roulette" fill className="object-cover" data-ai-hint="casino roulette" />
+    },
      {
       id: 'carousel-1',
       backgroundClass: '',

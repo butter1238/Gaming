@@ -297,16 +297,10 @@
       "imageHint": "verified seal"
     },
     {
-      "id": "logo-bcci",
-      "description": "BCCI Logo",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/app-proyotyper.appspot.com/o/BCCI_logo-1721927706349?alt=media&token=e110c55d-3507-4e00-a50d-a0fe9c433194",
-      "imageHint": "BCCI logo"
-    },
-    {
-      "id": "logo-cricket-australia",
-      "description": "Cricket Australia Logo",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/app-proyotyper.appspot.com/o/Cricket-Australia-logo-1721927752044?alt=media&token=85045059-e935-4927-991f-0c4a45053744",
-      "imageHint": "cricket australia logo"
+      "id": "banner-cricket",
+      "description": "Cricket banner with Indian players",
+      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/app-proyotyper.appspot.com/o/cricket_banner-1721932371917?alt=media&token=8d2345e6-91b5-4b08-8114-722130383b1d",
+      "imageHint": "cricket players"
     }
   ]
 }
