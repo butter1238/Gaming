@@ -17,7 +17,7 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Pin, Play, Tv } from 'lucide-react';
+import { Pin, Play, Tv, Filter, ChevronDown } from 'lucide-react';
 import Link from 'next/link';
 
 const InPlayPage = () => {
@@ -179,6 +179,11 @@ const InPlayPage = () => {
                                 <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ LIVE</Button>
                                 <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ VIRTUAL</Button>
                                 <Button variant="outline" size="sm" className="h-6 px-2 text-xs bg-gray-700 text-white hover:bg-gray-600 border-gray-500 rounded-full">+ PREMIUM</Button>
+                                <Button variant="destructive" size="sm" className="h-6 px-2 text-xs rounded-sm">
+                                    <Filter size={12} className="mr-1" />
+                                    VIEW BY
+                                    <ChevronDown size={12} className="ml-1" />
+                                </Button>
                             </div>
                         </div>
                         <div className="overflow-x-auto">
