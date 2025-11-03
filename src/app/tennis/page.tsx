@@ -99,6 +99,118 @@ const TennisPage = () => {
         odds: ['-', '-', '-', '-', '-', '-'],
         live: false,
     },
+    {
+      name: 'Blancaneaux v Gombos',
+      status: '17:00',
+      time: '',
+      icons: ['play'],
+      odds: ['2.3', '2.38', '-', '-', '1.72', '1.77'],
+      live: false,
+    },
+    {
+      name: 'Gueymard Wayenburg v Gentzsch',
+      status: '17:00',
+      time: '',
+      icons: ['play'],
+      odds: ['1.86', '1.88', '-', '-', '2.14', '2.16'],
+      live: false,
+    },
+    {
+      name: 'Dzumhur v Fearnley',
+      status: '17:30',
+      time: '',
+      icons: ['play', 'b'],
+      odds: ['3', '3.05', '-', '-', '1.48', '1.49'],
+      live: false,
+    },
+    {
+      name: 'Errani S / Paolini J vs. Hsieh S / Ostapenko J',
+      status: 'In-Play',
+      time: '17:30',
+      icons: ['p'],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: true,
+    },
+    {
+      name: 'Ug Blanchet v Le Tien',
+      status: '17:40',
+      time: '',
+      icons: ['play', 'b'],
+      odds: ['4.6', '4.8', '-', '-', '1.26', '1.28'],
+      live: false,
+    },
+    {
+      name: 'Ma Dodig v Mar ToPo',
+      status: '18:10',
+      time: '',
+      icons: ['play'],
+      odds: ['2', '2.06', '-', '-', '1.94', '1.99'],
+      live: false,
+    },
+    {
+      name: 'Durasovic v Martineau',
+      status: '18:10',
+      time: '',
+      icons: ['play'],
+      odds: ['2.44', '2.5', '-', '-', '1.66', '1.7'],
+      live: false,
+    },
+    {
+      name: 'Bertola v St Parker',
+      status: '18:10',
+      time: '',
+      icons: ['play'],
+      odds: ['1.58', '1.66', '-', '-', '2.52', '2.7'],
+      live: false,
+    },
+    {
+      name: 'Choinski, Jan vs. Sonego, Lorenzo',
+      status: 'In-Play',
+      time: '18:30',
+      icons: ['p'],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      live: true,
+    },
+    {
+      name: 'Spizzirri v Djere',
+      status: '18:30',
+      time: '',
+      icons: ['play', 'b'],
+      odds: ['1.55', '1.56', '-', '-', '2.78', '2.82'],
+      live: false,
+    },
+    {
+      name: 'Choinski v Sonego',
+      status: '18:30',
+      time: '',
+      icons: ['play', 'b'],
+      odds: ['5', '5.1', '-', '-', '1.24', '1.25'],
+      live: false,
+    },
+    {
+      name: 'Kecmanovic v Majchrzak',
+      status: '18:40',
+      time: '',
+      icons: ['play', 'b'],
+      odds: ['2.14', '2.16', '-', '-', '1.86', '1.87'],
+      live: false,
+    },
+    {
+      name: 'CI Tabur v Al Kovacevic',
+      status: '18:50',
+      time: '',
+      icons: ['play', 'b'],
+      odds: ['2.72', '2.74', '-', '-', '1.57', '1.59'],
+      live: false,
+    },
+    {
+      name: 'Ce v Car Markus',
+      status: '19:30',
+      time: '',
+      icons: ['play'],
+      odds: ['1.22', '1.25', '-', '-', '5.1', '5.5'],
+      live: false,
+    },
   ];
 
   return (
@@ -181,6 +293,7 @@ const TennisPage = () => {
                                   {event.icons.includes('play') && <Play size={14} className="text-blue-400 fill-current" />}
                                   {event.icons.includes('b') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">B</span>}
                                    {event.icons.includes('s') && <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">S</span>}
+                                   {event.icons.includes('p') && <span className="bg-purple-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
                                   <span>{event.status !== 'In-Play' ? event.status : event.time}</span>
                                 </div>
                               </div>
@@ -238,3 +351,6 @@ const TennisPage = () => {
 
 export default TennisPage;
 
+
+
+    
