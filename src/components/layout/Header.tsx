@@ -25,7 +25,6 @@ const Header = () => {
     { href: "/football", label: "Football" },
     { href: "/tennis", label: "Tennis" },
     { href: "/casino", label: "Casino", className: "bg-orange-500 text-white" },
-    { href: "/sports-book", label: "Sports Book", className: "bg-red-600 text-white relative", new: true },
     { href: "/horse-racing", label: "Horse Racing" },
     { href: "/greyhound-racing", label: "Greyhound Racing" },
     { href: "/binary", label: "Binary", className: "relative", new: true },
