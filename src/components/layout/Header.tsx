@@ -21,6 +21,7 @@ const Header = () => {
   const navLinks = [
     { href: "/sports-list", label: "Home" },
     { href: "/in-play", label: "In-Play" },
+    { href: "/sports-book", label: "Sports Book" },
     { href: "/cricket", label: "Cricket" },
     { href: "/football", label: "Football" },
     { href: "/tennis", label: "Tennis" },
