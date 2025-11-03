@@ -10,7 +10,7 @@ import {
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
-import { Calendar, Play, Star, Circle, Search, ChevronLeft, ChevronRight, Futbol, TennisBall, Football, Baseball, Basketball, Darts } from 'lucide-react';
+import { Calendar, Play, Star, Circle, Search, ChevronLeft, ChevronRight, Futbol, TennisBall, Football, Darts } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Card, CardContent } from '@/components/ui/card';
 
@@ -21,6 +21,24 @@ const BadmintonIcon = (props: React.SVGProps<SVGSVGElement>) => (
     </svg>
 );
 
+const BaseballIcon = (props: React.SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <circle cx="12" cy="12" r="10" />
+        <path d="M12 12a5.73 5.73 0 0 0-5.68 4.5" />
+        <path d="M12 12a5.73 5.73 0 0 1 5.68 4.5" />
+        <path d="M4.5 17.68A5.73 5.73 0 0 1 12 12" />
+        <path d="M19.5 17.68A5.73 5.73 0 0 0 12 12" />
+    </svg>
+);
+
+const BasketballIcon = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <circle cx="12" cy="12" r="10" />
+    <path d="M12 2a5 5 0 0 0-5 5c0 1.66 1.34 3 3 3s3-1.34 3-3a5 5 0 0 0-1-3z" />
+    <path d="M12 22a5 5 0 0 1 5-5c0-1.66-1.34-3-3-3s-3 1.34-3 3a5 5 0 0 1 1 3z" />
+    <path d="M2 12h20" />
+  </svg>
+);
 
 const SportsBookSidebar = () => {
   const menuItems = [
@@ -31,8 +49,8 @@ const SportsBookSidebar = () => {
     { name: 'SRL', icon: <span className="font-bold text-xs">SRL</span> },
     { name: 'American Football', icon: <Football size={20} /> },
     { name: 'Badminton', icon: <BadmintonIcon className="h-5 w-5" /> },
-    { name: 'Baseball', icon: <Baseball size={20} /> },
-    { name: 'Basketball', icon: <Basketball size={20} /> },
+    { name: 'Baseball', icon: <BaseballIcon className="h-5 w-5" /> },
+    { name: 'Basketball', icon: <BasketballIcon className="h-5 w-5" /> },
   ];
 
   return (
@@ -82,8 +100,8 @@ const SportsCategoryBar = () => {
         { name: 'SRL', icon: <SRLIcon />, count: 35 },
         { name: 'American Football', icon: <Football size={20} />, count: 2 },
         { name: 'Badminton', icon: <BadmintonIcon className="h-5 w-5" />, count: 0 },
-        { name: 'Baseball', icon: <Baseball size={20} />, count: 0 },
-        { name: 'Basketball', icon: <Basketball size={20} />, count: 77 },
+        { name: 'Baseball', icon: <BaseballIcon className="h-5 w-5" />, count: 0 },
+        { name: 'Basketball', icon: <BasketballIcon className="h-5 w-5" />, count: 77 },
         { name: 'Darts', icon: <Darts size={20} />, count: 6 },
         { name: 'Futsal', icon: <Futbol size={20} />, count: 0 },
     ];
@@ -261,5 +279,3 @@ const SportsBookPage = () => {
 };
 
 export default SportsBookPage;
-
-    
