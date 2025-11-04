@@ -18,7 +18,7 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Filter, ChevronDown } from 'lucide-react';
+import { Filter, ChevronDown, Pin, Play } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
@@ -41,6 +41,17 @@ const KabaddiPage = () => {
   const carouselImages = PlaceHolderImages.filter(img =>
     img.id.startsWith('carousel-')
   );
+
+  const kabaddiEvents = [
+    ...Array.from({ length: 20 }, (_, i) => ({
+        name: `Team ${String.fromCharCode(65 + i)} vs Team ${String.fromCharCode(66 + i)}`,
+        status: i < 5 ? 'In-Play' : '18:00',
+        time: i < 5 ? `${17 + i}:${30 + i * 5}` : '',
+        icons: i < 5 ? ['play'] : [],
+        odds: i < 10 ? [(1.5 + i * 0.1).toFixed(2), (1.55 + i * 0.1).toFixed(2), (4.5 - i * 0.2).toFixed(2), (4.6 - i * 0.2).toFixed(2), (2.5 + i * 0.1).toFixed(2), (2.55 + i * 0.1).toFixed(2)] : ['-', '-', '-', '-', '-', '-'],
+        live: i < 5,
+    }))
+  ];
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -96,18 +107,70 @@ const KabaddiPage = () => {
                 <Table>
                     <TableHeader>
                       <TableRow className="hover:bg-transparent">
-                        <TableHead className="text-left w-full"></TableHead>
-                        <TableHead className="text-center w-24">1</TableHead>
-                        <TableHead className="text-center w-24">X</TableHead>
-                        <TableHead className="text-center w-24">2</TableHead>
+                        <TableHead className="text-left w-[50%]"></TableHead>
+                        <TableHead className="text-center">1</TableHead>
+                        <TableHead className="text-center">X</TableHead>
+                        <TableHead className="text-center">2</TableHead>
+                        <TableHead className="text-center"></TableHead>
                       </TableRow>
                     </TableHeader>
                   <TableBody>
-                    <TableRow>
-                        <TableCell colSpan={4} className="text-center text-muted-foreground py-10">
-                            No data found
-                        </TableCell>
-                    </TableRow>
+                    {kabaddiEvents.length > 0 ? (
+                        kabaddiEvents.map((event, index) => (
+                           <TableRow key={index}>
+                          <TableCell className="font-medium text-left">
+                            <div className="flex items-start gap-2">
+                              <span
+                                className={`${
+                                  event.live ? 'text-green-500' : 'text-gray-400'
+                                } text-lg mt-1`}
+                              >
+                                •
+                              </span>
+                              <div>
+                                <Link href="#" className="hover:underline">
+                                  {event.name}
+                                </Link>
+                                <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
+                                  {event.status === 'In-Play' && <span className="text-green-500 font-bold">In-Play</span>}
+                                  {event.icons.includes('play') && <Play size={14} className="text-blue-400 fill-current" />}
+                                  <span>{event.status !== 'In-Play' ? event.status : event.time}</span>
+                                </div>
+                              </div>
+                            </div>
+                          </TableCell>
+                          <TableCell className="p-0">
+                            <div className="flex justify-end items-center gap-1">
+                              {event.odds[0] !== '-' ? ( <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold"> {event.odds[0]} </Button> ) : ( <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
+                              {event.odds[1] !== '-' ? ( <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold"> {event.odds[1]} </Button> ) : ( <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
+                            </div>
+                          </TableCell>
+                          <TableCell className="p-0">
+                            <div className="flex justify-center items-center gap-1">
+                              {event.odds[2] !== '-' ? ( <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold"> {event.odds[2]} </Button> ) : ( <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
+                              {event.odds[3] !== '-' ? ( <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold"> {event.odds[3]} </Button> ) : ( <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
+                            </div>
+                          </TableCell>
+                          <TableCell className="p-0">
+                            <div className="flex items-center gap-1">
+                              {event.odds[4] !== '-' ? ( <Button variant="outline" className="bg-sky-200 hover:bg-sky-300 h-8 w-16 text-black font-bold"> {event.odds[4]} </Button> ) : ( <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
+                              {event.odds[5] !== '-' ? ( <Button variant="outline" className="bg-rose-200 hover:bg-rose-300 h-8 w-16 text-black font-bold"> {event.odds[5]} </Button> ) : ( <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold text-black">-</div> )}
+                            </div>
+                          </TableCell>
+                          <TableCell className="text-center">
+                            <Button variant="ghost" size="icon" className="h-6 w-6">
+                              <Pin size={16} />
+                            </Button>
+                          </TableCell>
+                        </TableRow>
+                        ))
+                    ) : (
+                        <TableRow>
+                            <TableCell colSpan={5} className="text-center text-muted-foreground py-10">
+                                No data found
+                            </TableCell>
+                        </TableRow>
+                    )}
                   </TableBody>
                 </Table>
               </div>
