@@ -18,7 +18,7 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Filter, ChevronDown, Pin, Futbol } from 'lucide-react';
+import { Filter, ChevronDown, Pin, Footprints } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
@@ -73,7 +73,7 @@ const FutsalPage = () => {
             <div className="bg-card border rounded-md">
               <div className="p-2 border-b flex justify-between items-center bg-slate-800 text-white">
                 <div className="flex items-center gap-2">
-                    <Futbol size={20} />
+                    <Footprints size={20} />
                     <h3 className="font-bold text-sm">Futsal</h3>
                 </div>
                 <div className="flex items-center gap-2 text-xs">
