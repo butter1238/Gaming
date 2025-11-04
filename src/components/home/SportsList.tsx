@@ -12,8 +12,8 @@ const sports = [
   { name: 'Politics', href: '/politics' },
   { name: 'Basketball', href: '/basketball' },
   { name: 'Baseball', href: '/baseball' },
-  { name: 'Table Tennis', href: '#' },
-  { name: 'Volleyball', href: '#' },
+  { name: 'Table Tennis', href: '/table-tennis' },
+  { name: 'Volleyball', href: '/volleyball' },
   { name: 'Ice Hockey', href: '#' },
   { name: 'Darts', href: '#' },
 ];
