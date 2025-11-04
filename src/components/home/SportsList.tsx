@@ -6,7 +6,7 @@ const sports = [
   { name: 'Football', href: '/football' },
   { name: 'Tennis', href: '/tennis' },
   { name: 'Horse Racing', href: '/horse-racing' },
-  { name: 'Greyhound Racing', href: '#' },
+  { name: 'Greyhound Racing', href: '/greyhound-racing' },
   { name: 'Binary', href: '#' },
   { name: 'Politics', href: '#' },
   { name: 'Basketball', href: '#' },
@@ -25,7 +25,7 @@ const SportsList = () => {
           <li key={sport.name}>
             <Link
               href={sport.href}
-              className={`flex items-center justify-between p-3 text-sm font-medium hover:bg-muted/50 transition-colors ${sport.name === 'Horse Racing' ? 'bg-slate-200 text-black' : ''}`}
+              className={`flex items-center justify-between p-3 text-sm font-medium hover:bg-muted/50 transition-colors ${sport.name === 'Greyhound Racing' ? 'bg-slate-200 text-black' : ''}`}
             >
               <span>{sport.name}</span>
               <div className="h-5 w-5 text-muted-foreground border-2 border-current rounded-sm flex items-center justify-center">
