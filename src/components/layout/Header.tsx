@@ -33,6 +33,10 @@ const navLinks = [
     { href: "/table-tennis", label: "Table Tennis" },
     { href: "/volleyball", label: "Volleyball" },
     { href: "/ice-hockey", label: "Ice Hockey" },
+    { href: "/rugby", label: "Rugby" },
+    { href: "/mixed-martial-arts", label: "Mixed Martial Arts" },
+    { href: "/darts", label: "Darts" },
+    { href: "/futsal", label: "Futsal" },
 ];
 
 const Header = () => {
