@@ -18,10 +18,34 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Filter, Pin, TableTennis } from 'lucide-react';
+import { Filter, Pin } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
+
+const TableTennisIcon = () => (
+    <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+    >
+        <path d="M11.16 21.43a2.5 2.5 0 0 0 3.33-2.1" />
+        <path d="M12.55 17.61a2.5 2.5 0 0 0 3.32-2.1" />
+        <path d="M16 14v2a2 2 0 0 0 2 2h2" />
+        <path d="M21.57 13.06a12.6 12.6 0 0 1-1.42 2.37 8.35 8.35 0 0 1-1.18 1.18 12.6 12.6 0 0 1-2.37 1.42" />
+        <path d="M2.43 10.94a12.6 12.6 0 0 1 1.42-2.37 8.35 8.35 0 0 1 1.18-1.18 12.6 12.6 0 0 1 2.37-1.42" />
+        <path d="M8 10V8a2 2 0 0 1 2-2h2" />
+        <path d="M12.84 2.57a2.5 2.5 0 0 1 3.33 2.1" />
+        <path d="M11.45 6.39a2.5 2.5 0 0 1 3.33 2.1" />
+        <circle cx="12" cy="12" r="10" />
+    </svg>
+);
 
 const TableTennisPage = () => {
   const carouselImages = PlaceHolderImages.filter(img =>
@@ -80,7 +104,7 @@ const TableTennisPage = () => {
             <div className="bg-card border rounded-md">
               <div className="p-2 border-b flex justify-between items-center bg-slate-800 text-white">
                 <div className="flex items-center gap-2">
-                  <TableTennis size={20} />
+                  <TableTennisIcon />
                   <h3 className="font-bold text-sm">Table Tennis</h3>
                 </div>
                 <div className="flex items-center gap-2 text-xs">
