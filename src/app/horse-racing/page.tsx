@@ -110,34 +110,26 @@ const HorseRacingPage = () => {
               <CarouselNext className="right-2 bg-black/50 text-white border-none hover:bg-black/70" />
             </Carousel>
 
-            <div className="bg-card border rounded-md">
-              <div className="p-2 border-b flex justify-between items-center bg-slate-800 text-white">
-                <h3 className="font-bold text-sm">Horse Racing</h3>
-              </div>
-              <div className="bg-gray-200 dark:bg-gray-700 p-2">
-                <Button variant="destructive" size="sm" className="h-6 px-4 text-xs rounded-sm">
-                  AU
-                </Button>
-              </div>
+            <div className="bg-slate-800 border border-slate-700 rounded-md">
               <div className="overflow-x-auto">
                 <Table>
                   <TableBody>
                     {racingEvents.map((event, index) => (
-                      <TableRow key={index}>
-                        <TableCell className="w-full">
-                          <div className="flex items-center gap-2">
-                            <Tv size={16} className="text-muted-foreground" />
-                            <span>{event.name}</span>
+                      <TableRow key={index} className="border-slate-700 hover:bg-slate-700/50">
+                        <TableCell className="w-full py-3">
+                          <div className="flex items-center gap-3 text-white">
+                            <Tv size={20} className="text-gray-400" />
+                            <span className="font-medium">{event.name}</span>
                           </div>
                         </TableCell>
-                        <TableCell>
+                        <TableCell className="py-3">
                           <div className="flex items-center gap-2 justify-end">
                             {event.times.map(time => (
                               <Button
                                 key={time}
                                 variant="secondary"
                                 size="sm"
-                                className="h-6 px-2 text-xs bg-slate-700 text-white hover:bg-slate-600 border-slate-500"
+                                className="h-7 px-3 text-xs bg-slate-600 text-white hover:bg-slate-500 border-slate-500"
                               >
                                 {time}
                               </Button>
