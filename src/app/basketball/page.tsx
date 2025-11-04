@@ -18,10 +18,33 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Filter, ChevronDown, Pin, Play, Basketball } from 'lucide-react';
+import { Filter, ChevronDown, Pin, Play } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
+
+const BasketballIcon = () => (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="20"
+      height="20"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <circle cx="12" cy="12" r="10" />
+      <path d="M4.2 14.2l5.6-5.6" />
+      <path d="M14.2 4.2l5.6 5.6" />
+      <path d="M4.2 9.8l5.6 5.6" />
+      <path d="M14.2 19.8l5.6-5.6" />
+      <path d="M2 12h20" />
+      <path d="M12 2v20" />
+    </svg>
+);
+
 
 const BasketballPage = () => {
   const carouselImages = PlaceHolderImages.filter(img =>
@@ -131,7 +154,7 @@ const BasketballPage = () => {
             <div className="bg-card border rounded-md">
               <div className="p-2 border-b flex justify-between items-center bg-slate-800 text-white">
                 <div className="flex items-center gap-2">
-                    <Basketball size={20} />
+                    <BasketballIcon />
                     <h3 className="font-bold text-sm">Basketball</h3>
                 </div>
                 <div className="flex items-center gap-2 text-xs">
