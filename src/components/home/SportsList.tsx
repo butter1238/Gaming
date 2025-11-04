@@ -5,7 +5,7 @@ const sports = [
   { name: 'Cricket', href: '/cricket' },
   { name: 'Football', href: '/football' },
   { name: 'Tennis', href: '/tennis' },
-  { name: 'Horse Racing', href: '#' },
+  { name: 'Horse Racing', href: '/horse-racing' },
   { name: 'Greyhound Racing', href: '#' },
   { name: 'Binary', href: '#' },
   { name: 'Politics', href: '#' },
