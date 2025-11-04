@@ -46,11 +46,16 @@ const DartsPage = () => {
   );
 
   const dartsEvents = [
-    { name: 'PDC World Championship', time: '12:30', live: false },
-    { name: 'Premier League Darts', time: '13:30', live: false },
-    { name: 'World Matchplay', time: '15:30', live: false },
-    { name: 'Grand Slam of Darts', time: '15:30', live: false },
-    { name: 'Players Championship Finals', time: '19:30', live: false },
+    { name: 'Masek, Alexander vs. Small, Alec', time: '15:05' },
+    { name: 'Petersen, Devon vs. Hall, Graham', time: '15:25' },
+    { name: 'Thuillier, Nicolas vs. Green, Steve', time: '15:40' },
+    { name: 'Hall, Graham vs. Masek, Alexander', time: '16:00' },
+    { name: 'Small, Alec vs. Green, Steve', time: '16:15' },
+    { name: 'Petersen, Devon vs. Thuillier, Nicolas', time: '16:35' },
+    { name: 'Green, Steve vs. Hall, Graham', time: '16:50' },
+    { name: 'Masek, Alexander vs. Petersen, Devon', time: '17:10' },
+    { name: 'Thuillier, Nicolas vs. Small, Alec', time: '17:25' },
+    { name: 'Masek, Alexander vs. Green, Steve', time: '17:40' },
   ];
 
   return (
@@ -111,7 +116,7 @@ const DartsPage = () => {
                         <TableHead className="text-center">1</TableHead>
                         <TableHead className="text-center">X</TableHead>
                         <TableHead className="text-center">2</TableHead>
-                        <TableHead className="text-center"></TableHead>
+                        <TableHead className="text-center w-12"></TableHead>
                       </TableRow>
                     </TableHeader>
                   <TableBody>
@@ -135,21 +140,23 @@ const DartsPage = () => {
                             </div>
                           </div>
                         </TableCell>
-                         <TableCell colSpan={3}>
-                           <div className="flex items-center justify-between">
-                            <div className="flex justify-end items-center gap-1">
+                        <TableCell className="p-1">
+                            <div className="flex justify-center items-center gap-1">
                               <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold text-black">-</div>
                               <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold text-black">-</div>
                             </div>
+                        </TableCell>
+                         <TableCell className="p-1">
                             <div className="flex justify-center items-center gap-1">
                                <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold text-black">-</div>
                                <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold text-black">-</div>
                             </div>
-                            <div className="flex items-center gap-1">
+                        </TableCell>
+                        <TableCell className="p-1">
+                            <div className="flex justify-center items-center gap-1">
                               <div className="h-8 w-16 bg-sky-200 rounded-md flex items-center justify-center font-bold text-black">-</div>
                               <div className="h-8 w-16 bg-rose-200 rounded-md flex items-center justify-center font-bold text-black">-</div>
                             </div>
-                           </div>
                         </TableCell>
                         <TableCell className="text-center">
                             <Button variant="ghost" size="icon" className="h-6 w-6">
