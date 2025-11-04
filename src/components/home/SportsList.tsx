@@ -10,7 +10,7 @@ const sports = [
   { name: 'Binary', href: '/binary' },
   { name: 'Kabaddi', href: '/kabaddi' },
   { name: 'Politics', href: '/politics' },
-  { name: 'Basketball', href: '#' },
+  { name: 'Basketball', href: '/basketball' },
   { name: 'Baseball', href: '#' },
   { name: 'Table Tennis', href: '#' },
   { name: 'Volleyball', href: '#' },
