@@ -52,6 +52,24 @@ const liveEvents = [
   },
 ];
 
+const upcomingEvents = [
+    {
+        league: 'UTR PTT Trnava Men 02',
+        time: { day: 'Today', time: '04:20 PM' },
+        player1: 'de Jonge, Daniel',
+        player2: 'Kawanak, Haru',
+        score: '0 : 0',
+        odds: ['1.006', null, '9.5'],
+    },
+    {
+        league: 'UTR PTT Trnava Men 02',
+        time: { day: 'Today', time: '04:25 PM' },
+        player1: 'Postolka, Roman',
+        player2: 'Prechtel, Sebastian',
+        score: '0 : 0',
+        odds: ['3.5', null, '1.222'],
+    },
+];
 
 const TennisLiveEvents = () => {
   return (
@@ -122,6 +140,62 @@ const TennisLiveEvents = () => {
                 View all Tennis live events (10) &raquo;
             </Link>
         </div>
+
+        <Card className="bg-white dark:bg-gray-900 border-gray-200 dark:border-gray-700 mt-4">
+            <CardHeader className="p-2 border-b border-gray-200 dark:border-gray-700 flex flex-row items-center justify-between">
+                <h3 className="text-sm font-bold text-gray-800 dark:text-gray-200 uppercase">Upcoming Events</h3>
+                 <Button variant="ghost" size="icon" className="h-6 w-6">
+                    <ChevronUp className="h-5 w-5" />
+                </Button>
+            </CardHeader>
+            <CardContent className="p-0">
+                <div className="divide-y divide-gray-200 dark:divide-gray-700">
+                {upcomingEvents.map((event, index) => (
+                    <div key={index} className="grid grid-cols-12 gap-4 items-center p-2 text-sm">
+                        <div className="col-span-2 flex flex-col items-center justify-center text-xs text-center">
+                            <span>{event.time.day}</span>
+                            <span>{event.time.time}</span>
+                        </div>
+
+                        <div className="col-span-5">
+                            <p className="text-xs text-gray-500 dark:text-gray-400">{event.league}</p>
+                            <div className="flex items-center gap-2 mt-1">
+                                <TennisBallIcon color="#34d399" />
+                                <span className="font-bold text-gray-800 dark:text-gray-200">{event.player1}</span>
+                            </div>
+                            <div className="flex items-center gap-2 mt-1">
+                                <TennisBallIcon color="#fb923c" />
+                                <span className="font-bold text-gray-800 dark:text-gray-200">{event.player2}</span>
+                            </div>
+                        </div>
+
+                        <div className="col-span-1 flex justify-center items-center">
+                            <Star className="h-5 w-5 text-gray-400 dark:text-gray-500" />
+                        </div>
+                        
+                        <div className="col-span-4 grid grid-cols-4 gap-2 text-center">
+                            <div className="flex flex-col items-center">
+                                <span className="text-xs text-gray-500 dark:text-gray-400">Score</span>
+                                <div className="mt-1 h-8 w-full bg-gray-200 dark:bg-gray-700 rounded-sm flex items-center justify-center font-bold text-xs text-gray-800 dark:text-gray-200">
+                                    {event.score}
+                                </div>
+                            </div>
+                            <div className="flex flex-col items-center col-span-3">
+                                <span className="text-xs text-gray-500 dark:text-gray-400">1x2</span>
+                                <div className="flex gap-1 w-full mt-1">
+                                    {event.odds.map((odd, i) => (
+                                        <Button key={i} size="sm" className="flex-1 h-8 text-xs font-bold bg-slate-800 text-white hover:bg-slate-700 disabled:opacity-100 disabled:bg-gray-700" disabled={!odd}>
+                                        {odd ? odd : <Lock size={12} />}
+                                        </Button>
+                                    ))}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                ))}
+                </div>
+            </CardContent>
+        </Card>
     </>
   );
 };
