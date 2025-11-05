@@ -1,20 +1,20 @@
 'use client';
 
 import { Button } from "@/components/ui/button"
-import { Calendar, Circle, History, Search, Star, Trophy } from "lucide-react"
+import { Calendar, Circle, History, Search, Star, Trophy, Settings } from "lucide-react"
 import Link from 'next/link';
 
 const SportsBookSidebar = () => {
     
     const navItems = [
-        { icon: <Calendar className="w-5 h-5"/>, label: "Events" },
+        { icon: <Calendar className="w-5 h-5"/>, label: "Events", active: true },
         { icon: <Circle className="w-5 h-5"/>, label: "Live" },
         { icon: <Star className="w-5 h-5"/>, label: "Favourite" },
     ];
 
     const secondaryNav = [
-        { icon: <History className="w-5 h-5"/>, label: "My Bets" },
-        { icon: <Trophy className="w-5 h-5"/>, label: "Results" },
+        { icon: <Settings className="w-5 h-5"/>, label: "My Bets" },
+        { icon: <Calendar className="w-5 h-5"/>, label: "Results" },
         { icon: <Search className="w-5 h-5"/>, label: "Search" },
     ];
 
@@ -38,7 +38,7 @@ const SportsBookSidebar = () => {
             <div className="p-2 space-y-1">
                 <div className="grid grid-cols-3 gap-1">
                     {navItems.map(item => (
-                        <Button key={item.label} variant="ghost" className="flex flex-col items-center justify-center h-16 text-xs gap-1 bg-gray-100 dark:bg-gray-800">
+                        <Button key={item.label} variant={item.active ? 'secondary': 'ghost'} className={`flex flex-col items-center justify-center h-16 text-xs gap-1 ${item.active ? 'bg-slate-800 text-white' : 'bg-gray-100 dark:bg-gray-800'}`}>
                             {item.icon}
                             <span>{item.label}</span>
                         </Button>
