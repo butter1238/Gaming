@@ -29,16 +29,22 @@ const casinoCategories = [
 
 const casinoGames = [
   // Dragon Tiger
-  { id: 'dt-1', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt1/400/300', imageHint: 'betting table' },
-  { id: 'dt-2', title: 'DRAGON TIGER LION', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt2/400/300', imageHint: 'card game' },
-  { id: 'dt-3', title: '1 DAY DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt3/400/300', imageHint: 'casino cards' },
-  { id: 'dt-4', title: 'DRAGON TIGER 2', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt4/400/300', imageHint: 'dragon tiger' },
-  { id: 'dt-5', title: '20-20 DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/dt5/400/300', imageHint: 'virtual cards' },
-  { id: 'dt-6', title: 'Dragon Tiger', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/dt6/400/300', imageHint: 'virtual tiger' },
-  { id: 'dt-7', title: 'DTL2', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt7/400/300', imageHint: 'card game' },
-  { id: 'dt-8', title: 'Virtual DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/dt8/400/300', imageHint: 'virtual cards' },
-  { id: 'dt-9', title: 'One Day DTL', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt9/400/300', imageHint: 'card game' },
-  { id: 'dt-10', title: 'Super Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt10/400/300', imageHint: 'card game' },
+  { id: 'dt-1', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt-1/400/300', imageHint: 'dragon tiger game' },
+  { id: 'dt-2', title: 'DRAGON TIGER LION', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt-2/400/300', imageHint: 'dragon lion game' },
+  { id: 'dt-3', title: '1 DAY DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt-3/400/300', imageHint: 'dragon tiger one day' },
+  { id: 'dt-4', title: 'DRAGON TIGER 2', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt-4/400/300', imageHint: 'dragon tiger two' },
+  { id: 'dt-5', title: 'VR 20-20 DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/dt-5/400/300', imageHint: 'virtual dtl' },
+  { id: 'dt-6', title: 'VR DRAGON TIGER', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/dt-6/400/300', imageHint: 'virtual dragon tiger' },
+  { id: 'dt-7', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt-7/400/300', imageHint: 'dragon tiger excite' },
+  { id: 'dt-8', title: 'DRAGON TIGER LION', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt-8/400/300', imageHint: 'dragon tiger lion excite' },
+  { id: 'dt-9', title: 'DRAGON TIGER ONE DAY', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt-9/400/300', imageHint: 'one day dragon tiger' },
+  { id: 'dt-10', title: 'DRAGON TIGER 2', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt-10/400/300', imageHint: 'dragon tiger 2 excite' },
+  { id: 'dt-11', title: 'LIGHTNING DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt-11/400/300', imageHint: 'lightning dragon tiger' },
+  { id: 'dt-12', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt-12/400/300', imageHint: 'dragon tiger live' },
+  { id: 'dt-13', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt-13/400/300', imageHint: 'dragon tiger text' },
+  { id: 'dt-14', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt-14/400/300', imageHint: 'dragon tiger asia' },
+  { id: 'dt-15', title: 'DRAGONS', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt-15/400/300', imageHint: 'dragons game' },
+  { id: 'dt-16', title: 'IMPERIAL', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt-16/400/300', imageHint: 'imperial game' },
   // Baccarat
   { id: 'baccarat-1', title: 'Baccarat', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat1/400/300', imageHint: 'baccarat casino' },
   { id: 'baccarat-2', title: 'Baccarat 2', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat2/400/300', imageHint: 'baccarat table' },
@@ -233,11 +239,11 @@ const CasinoPage = () => {
             <Button variant="ghost" size="icon" className="h-6 w-6 text-white" onClick={() => scroll('right')}>▶</Button>
           </div>
 
-          <div className="p-4 grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4 bg-gray-900">
+          <div className="p-4 grid grid-cols-2 md:grid-cols-4 lg:grid-cols-4 gap-4 bg-gray-900">
             {filteredGames.map(game => (
-              <Card key={game.id} className="overflow-hidden border border-gray-700 rounded-md group bg-transparent">
+              <Card key={game.id} className="overflow-hidden border-gray-700 rounded-md group bg-transparent">
                 <CardContent className="p-0 relative">
-                  <div className="relative aspect-[4/3] w-full">
+                  <div className="relative aspect-video w-full">
                     <Image
                       src={game.imageUrl}
                       alt={game.title}
@@ -247,9 +253,8 @@ const CasinoPage = () => {
                     />
                     {game.virtual && <span className="absolute top-2 left-2 bg-black/70 text-white text-xs px-2 py-1 rounded-sm font-bold">VIRTUAL</span>}
                   </div>
-                  <div className="absolute bottom-0 left-0 right-0 bg-slate-900/80 p-2 text-center">
+                  <div className="bg-slate-900/80 p-2 text-center">
                      <p className="text-sm font-bold text-white uppercase">{game.title}</p>
-                    <Button variant="link" className="text-white p-0 h-auto font-bold text-xs">PLAY NOW</Button>
                   </div>
                 </CardContent>
               </Card>
