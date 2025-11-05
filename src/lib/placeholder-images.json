@@ -299,26 +299,26 @@
     {
       "id": "banner-cricket",
       "description": "Cricket banner with Indian players",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/app-proyotyper.appspot.com/o/cricket_banner-1721932371917?alt=media&token=8d2345e6-91b5-4b08-8114-722130383b1d",
+      "imageUrl": "https://images.unsplash.com/photo-1562078339-15a452194548?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "cricket players"
-    },
-    {
-      "id": "banner-football",
-      "description": "Football banner with a player kicking a flaming ball",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/football_banner-1721935272635?alt=media&token=9825b871-3316-43b3-8c46-17b5d1948c3d",
-      "imageHint": "football fire"
     },
     {
       "id": "bcci-logo",
       "description": "BCCI Logo",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/BCCI_logo-1721927706349?alt=media&token=e110c55d-3507-4e00-a50d-a0fe9c433194",
+      "imageUrl": "https://images.unsplash.com/photo-1631624215749-b62a6a3b6e68?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "BCCI logo"
     },
     {
       "id": "cricket-australia-logo",
       "description": "Cricket Australia Logo",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/Cricket_Australia_logo-1721927757053?alt=media&token=48c31405-c96a-4a81-8433-28952802b1b8",
+      "imageUrl": "https://images.unsplash.com/photo-1557925235-31c042976938?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "cricket australia logo"
+    },
+    {
+      "id": "banner-football",
+      "description": "Football banner with a player kicking a flaming ball",
+      "imageUrl": "https://images.unsplash.com/photo-1543467474-5e5d3f3c467e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "football fire"
     }
   ]
 }
