@@ -22,6 +22,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import SportsBookSidebar from '@/components/sports-book/SportsBookSidebar';
 import LiveEvents from '@/components/sports-book/LiveEvents';
 import SoccerLiveEvents from '@/components/sports-book/SoccerLiveEvents';
+import TennisLiveEvents from '@/components/sports-book/TennisLiveEvents';
 
 const SoccerBallIcon = () => (
     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a10 10 0 0 0-7.5 16.24"></path><path d="M12 2a10 10 0 0 1 7.5 16.24"></path><path d="M2.5 9.5h19"></path><path d="m9.5 2.5 3 10-3 9.5"></path><path d="m14.5 2.5-3 10 3 9.5"></path></svg>
@@ -124,6 +125,7 @@ const SportsBookPage = () => {
             <div className="mt-4">
                 {activeSport === 'Cricket' && <LiveEvents />}
                 {activeSport === 'Soccer' && <SoccerLiveEvents />}
+                {activeSport === 'Tennis' && <TennisLiveEvents />}
             </div>
           </main>
         </div>
