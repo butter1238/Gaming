@@ -29,16 +29,16 @@ const casinoCategories = [
 
 const casinoGames = [
   // Dragon Tiger
-  { id: 'dt-1', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/casino1/400/300', imageHint: 'betting table' },
-  { id: 'dt-2', title: 'DRAGON TIGER LION', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/casino2/400/300', imageHint: 'card game' },
-  { id: 'dt-3', title: '1 DAY DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/casino3/400/300', imageHint: 'casino cards' },
-  { id: 'dt-4', title: 'DRAGON TIGER 2', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/casino4/400/300', imageHint: 'dragon tiger' },
-  { id: 'dt-5', title: '20-20 DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/casino5/400/300', imageHint: 'virtual cards' },
-  { id: 'dt-6', title: 'Dragon Tiger', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/casino6/400/300', imageHint: 'virtual tiger' },
-  { id: 'dt-7', title: 'DTL2', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/casino7/400/300', imageHint: 'card game' },
-  { id: 'dt-8', title: 'Virtual DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/casino8/400/300', imageHint: 'virtual cards' },
-  { id: 'dt-9', title: 'One Day DTL', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/casino9/400/300', imageHint: 'card game' },
-  { id: 'dt-10', title: 'Super Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/casino10/400/300', imageHint: 'card game' },
+  { id: 'dt-1', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt1/400/300', imageHint: 'betting table' },
+  { id: 'dt-2', title: 'DRAGON TIGER LION', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt2/400/300', imageHint: 'card game' },
+  { id: 'dt-3', title: '1 DAY DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt3/400/300', imageHint: 'casino cards' },
+  { id: 'dt-4', title: 'DRAGON TIGER 2', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt4/400/300', imageHint: 'dragon tiger' },
+  { id: 'dt-5', title: '20-20 DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/dt5/400/300', imageHint: 'virtual cards' },
+  { id: 'dt-6', title: 'Dragon Tiger', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/dt6/400/300', imageHint: 'virtual tiger' },
+  { id: 'dt-7', title: 'DTL2', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt7/400/300', imageHint: 'card game' },
+  { id: 'dt-8', title: 'Virtual DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://picsum.photos/seed/dt8/400/300', imageHint: 'virtual cards' },
+  { id: 'dt-9', title: 'One Day DTL', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt9/400/300', imageHint: 'card game' },
+  { id: 'dt-10', title: 'Super Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dt10/400/300', imageHint: 'card game' },
   // Baccarat
   { id: 'baccarat-1', title: 'Baccarat', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat1/400/300', imageHint: 'baccarat casino' },
   { id: 'baccarat-2', title: 'Baccarat 2', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat2/400/300', imageHint: 'baccarat table' },
