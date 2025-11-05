@@ -69,6 +69,38 @@ const upcomingEvents = [
         score: '0 : 0',
         odds: ['3.5', null, '1.222'],
     },
+    {
+        league: 'ITF Men M15 Monastir',
+        time: { day: 'Today', time: '04:30 PM' },
+        player1: 'Gomez, Juan Sebastian',
+        player2: 'Martinez, Mirko',
+        score: '0 : 0',
+        odds: ['1.5', null, '2.5'],
+    },
+    {
+        league: 'ITF Women W15 Monastir',
+        time: { day: 'Today', time: '04:35 PM' },
+        player1: 'Eala, Alexandra',
+        player2: 'Sun, Liran',
+        score: '0 : 0',
+        odds: ['1.2', null, '4.0'],
+    },
+    {
+        league: 'ATP Challenger Prostejov, Czech Republic Men',
+        time: { day: 'Today', time: '04:40 PM' },
+        player1: 'Vesely, Jiri',
+        player2: 'Kolar, Zdenek',
+        score: '0 : 0',
+        odds: ['1.8', null, '1.9'],
+    },
+    {
+        league: 'WTA 125K Makarska, Croatia Women',
+        time: { day: 'Today', time: '04:45 PM' },
+        player1: 'Siniakova, Katerina',
+        player2: 'Sherif, Mayar',
+        score: '0 : 0',
+        odds: ['1.4', null, '2.8'],
+    },
 ];
 
 const TennisLiveEvents = () => {
