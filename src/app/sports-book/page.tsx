@@ -15,10 +15,12 @@ import {
   Trophy,
   History,
   Badge,
+  Settings,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Card, CardContent } from '@/components/ui/card';
 import SportsBookSidebar from '@/components/sports-book/SportsBookSidebar';
+import LiveEvents from '@/components/sports-book/LiveEvents';
 
 const SoccerBallIcon = () => (
     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a10 10 0 0 0-7.5 16.24"></path><path d="M12 2a10 10 0 0 1 7.5 16.24"></path><path d="M2.5 9.5h19"></path><path d="m9.5 2.5 3 10-3 9.5"></path><path d="m14.5 2.5-3 10 3 9.5"></path></svg>
@@ -29,7 +31,7 @@ const TennisBallIcon = () => (
 );
 
 const AmericanFootballIcon = () => (
-    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2Z"></path><path d="m15.5 9-4.5 7"></path><path d="M8.5 9l4.5 7"></path><path d="M16.5 13H18"></path><path d="M6 13h1.5"></path></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2Z"></path><path d="m15.5 9-4.5 7"></path><path d="m8.5 9l4.5 7"></path><path d="M16.5 13H18"></path><path d="M6 13h1.5"></path></svg>
 );
 
 const BadmintonIcon = () => (
@@ -116,7 +118,9 @@ const SportsBookPage = () => {
                     ))}
                  </div>
             </div>
-            {/* Main content for sports book will go here */}
+            <div className="mt-4">
+                <LiveEvents />
+            </div>
           </main>
         </div>
       </div>
