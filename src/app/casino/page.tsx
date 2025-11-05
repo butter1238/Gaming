@@ -29,22 +29,22 @@ const casinoCategories = [
 
 const casinoGames = [
   // Dragon Tiger
-  { id: 'dt-1', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dragon-tiger-1.png?alt=media&token=c6c5b965-38e9-4e78-8d26-258055a4c5f5', imageHint: 'dragon tiger game' },
-  { id: 'dt-2', title: 'DRAGON TIGER LION', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dragon-tiger-lion.png?alt=media&token=242232bb-92d6-444f-8367-1725b77c5c2a', imageHint: 'dragon lion game' },
-  { id: 'dt-3', title: '1 DAY DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/1-day-dragon-tiger.png?alt=media&token=681f251c-81b4-4b51-9e5c-0c1a84f378a9', imageHint: 'dragon tiger one day' },
-  { id: 'dt-4', title: 'DRAGON TIGER 2', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dragon-tiger-2.png?alt=media&token=246a4823-6447-494b-9a99-9602e1b1d0a5', imageHint: 'dragon tiger two' },
-  { id: 'dt-5', title: 'VR 20-20 DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/vr-20-20-dtl.png?alt=media&token=54e7d174-273c-411a-ac89-32d1844b245a', imageHint: 'virtual dtl' },
-  { id: 'dt-6', title: 'VR DRAGON TIGER', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/vr-dragon-tiger.png?alt=media&token=a8698547-4343-4e4b-84a1-03299775084a', imageHint: 'virtual dragon tiger' },
-  { id: 'dt-7', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dragon-tiger-excite.png?alt=media&token=b7e2898c-8433-4f9e-8c34-7a911e3b5e4c', imageHint: 'dragon tiger excite' },
-  { id: 'dt-8', title: 'DRAGON TIGER LION', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dragon-tiger-lion-excite.png?alt=media&token=1e1b1d3d-0d19-4b68-8092-1279a01235b9', imageHint: 'dragon tiger lion excite' },
-  { id: 'dt-9', title: 'DRAGON TIGER ONE DAY', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/1-day-dragon-tiger-excite.png?alt=media&token=e937d7a4-06d9-4b2e-9d29-0639912061de', imageHint: 'one day dragon tiger' },
-  { id: 'dt-10', title: 'DRAGON TIGER 2', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dragon-tiger-2-excite.png?alt=media&token=072b217a-2453-480c-a9f8-13d806a6c4b2', imageHint: 'dragon tiger 2 excite' },
-  { id: 'dt-11', title: 'LIGHTNING DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/lightning-dragon-tiger.png?alt=media&token=c0cb8d23-2895-4b0d-b45e-04f7620e4881', imageHint: 'lightning dragon tiger' },
-  { id: 'dt-12', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dragon-tiger-live.png?alt=media&token=d55f9c5d-0056-4c4f-9477-941c42f0260c', imageHint: 'dragon tiger live' },
-  { id: 'dt-13', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dragon-tiger-text.png?alt=media&token=14f7d431-72f3-4d7a-85b3-3a6f1d93282a', imageHint: 'dragon tiger text' },
-  { id: 'dt-14', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dragon-tiger-asia.png?alt=media&token=42d1033c-35d1-4d37-880c-80a5857e3352', imageHint: 'dragon tiger asia' },
-  { id: 'dt-15', title: 'DRAGONS', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dragons-game.png?alt=media&token=6f562725-7096-419b-81d3-6e3e5585f67a', imageHint: 'dragons game' },
-  { id: 'dt-16', title: 'IMPERIAL', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/imperial-game.png?alt=media&token=a7226154-1596-43f1-9457-3a1e9447385a', imageHint: 'imperial game' },
+  { id: 'dt-1', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-1.png?alt=media&token=8e9bf25e-3363-4811-965a-c9d300f2951b', imageHint: 'dragon tiger game' },
+  { id: 'dt-2', title: 'DRAGON TIGER LION', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-2.png?alt=media&token=d11c7b13-9e44-4860-911e-128c70170a4a', imageHint: 'dragon lion game' },
+  { id: 'dt-3', title: 'DRAGON TIGER ONE DAY', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-3.png?alt=media&token=48f3b0f7-33a3-4899-84d5-8324e934a36f', imageHint: 'dragon tiger one day' },
+  { id: 'dt-4', title: 'DRAGON TIGER 2', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-4.png?alt=media&token=0f7b1968-356a-49ca-9f5b-c25e839e5579', imageHint: 'dragon tiger two' },
+  { id: 'dt-5', title: 'VR 20-20 DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-5.png?alt=media&token=547c17b5-2415-4677-8c31-419b053272e8', imageHint: 'virtual dtl' },
+  { id: 'dt-6', title: 'VR DRAGON TIGER', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-6.png?alt=media&token=7753e8e1-b4f0-4c4f-a496-e633d7feb3a5', imageHint: 'virtual dragon tiger' },
+  { id: 'dt-7', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-7.png?alt=media&token=6a3b27b0-8c88-4603-911d-341604a11221', imageHint: 'dragon tiger excite' },
+  { id: 'dt-8', title: 'DRAGON TIGER LION', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-8.png?alt=media&token=2b55a909-847c-4869-9c5c-74a6147492c1', imageHint: 'dragon tiger lion excite' },
+  { id: 'dt-9', title: 'DRAGON TIGER ONE DAY', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-9.png?alt=media&token=624c9103-5755-4c6e-9311-53460f7e44a4', imageHint: 'one day dragon tiger' },
+  { id: 'dt-10', title: 'DRAGON TIGER 2', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-10.png?alt=media&token=38515c0e-4903-4927-994c-81c033878b20', imageHint: 'dragon tiger 2 excite' },
+  { id: 'dt-11', title: 'LIGHTNING DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-11.png?alt=media&token=73738b55-a24a-442a-952b-789073e51249', imageHint: 'lightning dragon tiger' },
+  { id: 'dt-12', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-12.png?alt=media&token=1d3a5a78-831e-4ce5-8669-7c8734914a51', imageHint: 'dragon tiger live' },
+  { id: 'dt-13', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-13.png?alt=media&token=d1f87933-4632-4e4b-91d3-3520540d9b62', imageHint: 'dragon tiger text' },
+  { id: 'dt-14', title: 'DRAGON TIGER', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-14.png?alt=media&token=82f3b9a5-7313-4318-97a4-8451f221e7d3', imageHint: 'dragon tiger asia' },
+  { id: 'dt-15', title: 'DRAGONS', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-15.png?alt=media&token=3229b35b-1175-4f36-8488-6934c98a3c8e', imageHint: 'dragons game' },
+  { id: 'dt-16', title: 'IMPERIAL', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-16.png?alt=media&token=86799342-6346-4f40-9a2c-9a4d8721c56a', imageHint: 'imperial game' },
   // Baccarat
   { id: 'baccarat-1', title: 'Baccarat', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat1/400/300', imageHint: 'baccarat casino' },
   { id: 'baccarat-2', title: 'Baccarat 2', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat2/400/300', imageHint: 'baccarat table' },
@@ -103,77 +103,69 @@ const casinoGames = [
   // Andarbahar
   { id: 'andarbahar-1', title: 'Andar Bahar', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard1/400/300', imageHint: 'indian cards' },
   { id: 'andarbahar-2', title: 'Live Andar Bahar', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard2/400/300', imageHint: 'live cards' },
-  { id: 'andarbahar-3', title: 'Speed Andar Bahar', category: 'ANDARBAHAR', virtual: true, imageUrl: 'https://picsum.photos/seed/indiancard3/400/300', imageHint: 'speed cards' },
-  { id: 'andarbahar-4', title: 'Virtual Andar Bahar', category: 'ANDARBAHAR', virtual: true, imageUrl: 'https://picsum.photos/seed/indiancard4/400/300', imageHint: 'virtual cards' },
+  { id: 'andarbahar-3', title: 'Speed Andar Bahar', category: 'ANDARBAHAR', virtual: true, imageUrl: 'https://picsum.photos/seed/indiancard3/400/300', imageHint: 'virtual cards' },
+  { id: 'andarbahar-4', title: 'No Commission Andar Bahar', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard4/400/300', imageHint: 'no commission cards' },
   { id: 'andarbahar-5', title: 'Andar Bahar Pro', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard5/400/300', imageHint: 'pro cards' },
-  { id: 'andarbahar-6', title: 'Ultimate Andar Bahar', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard6/400/300', imageHint: 'ultimate cards' },
-  { id: 'andarbahar-7', title: 'Andar Bahar Gold', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard7/400/300', imageHint: 'gold cards' },
-  { id: 'andarbahar-8', title: 'Andar Bahar VIP', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard8/400/300', imageHint: 'vip cards' },
-  { id: 'andarbahar-9', title: 'Classic Andar Bahar', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard9/400/300', imageHint: 'classic cards' },
-  { id: 'andarbahar-10', title: 'Mega Andar Bahar', category: 'ANDARBAHAR', virtual: true, imageUrl: 'https://picsum.photos/seed/indiancard10/400/300', imageHint: 'mega cards' },
+  { id: 'andarbahar-6', title: 'Andar Bahar Classic', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard6/400/300', imageHint: 'classic cards' },
+  { id: 'andarbahar-7', title: 'VIP Andar Bahar', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard7/400/300', imageHint: 'vip cards' },
+  { id: 'andarbahar-8', title: 'Andar Bahar Gold', category: 'ANDARBAHAR', virtual: true, imageUrl: 'https://picsum.photos/seed/indiancard8/400/300', imageHint: 'gold cards' },
+  { id: 'andarbahar-9', title: 'Andar Bahar Supreme', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard9/400/300', imageHint: 'supreme cards' },
+  { id: 'andarbahar-10', title: 'Andar Bahar Deluxe', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard10/400/300', imageHint: 'deluxe cards' },
   // Teenpatti
-  { id: 'teenpatti-1', title: 'Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/patticard1/400/300', imageHint: 'indian poker' },
-  { id: 'teenpatti-2', title: 'Live Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/patticard2/400/300', imageHint: 'live cards' },
-  { id: 'teenpatti-3', title: 'One Day Teen Patti', category: 'TEENPATTI', virtual: true, imageUrl: 'https://picsum.photos/seed/patticard3/400/300', imageHint: 'day cards' },
-  { id: 'teenpatti-4', title: '20-20 Teen Patti', category: 'TEENPATTI', virtual: true, imageUrl: 'https://picsum.photos/seed/patticard4/400/300', imageHint: '2020 cards' },
-  { id: 'teenpatti-5', title: 'Bet on Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/patticard5/400/300', imageHint: 'bet cards' },
-  { id: 'teenpatti-6', title: 'Muflis Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/patticard6/400/300', imageHint: 'muflis cards' },
-  { id: 'teenpatti-7', title: 'AK47 Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/patticard7/400/300', imageHint: 'ak47 cards' },
-  { id: 'teenpatti-8', title: 'Teen Patti Pro', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/patticard8/400/300', imageHint: 'pro cards' },
-  { id: 'teenpatti-9', title: 'Royal Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/patticard9/400/300', imageHint: 'royal cards' },
-  { id: 'teenpatti-10', title: 'Ultimate Teen Patti', category: 'TEENPATTI', virtual: true, imageUrl: 'https://picsum.photos/seed/patticard10/400/300', imageHint: 'ultimate cards' },
+  { id: 'teenpatti-1', title: 'Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti1/400/300', imageHint: 'teen patti' },
+  { id: 'teenpatti-2', title: 'Live Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti2/400/300', imageHint: 'live teen' },
+  { id: 'teenpatti-3', title: '20-20 Teen Patti', category: 'TEENPATTI', virtual: true, imageUrl: 'https://picsum.photos/seed/teenpatti3/400/300', imageHint: '20 20 teen' },
+  { id: 'teenpatti-4', title: 'Teen Patti Pro', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti4/400/300', imageHint: 'pro teen' },
+  { id: 'teenpatti-5', title: 'One Day Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti5/400/300', imageHint: 'one day' },
+  { id: 'teenpatti-6', title: 'Bet on Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti6/400/300', imageHint: 'bet on' },
+  { id: 'teenpatti-7', title: 'Teen Patti Face Off', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti7/400/300', imageHint: 'face off' },
+  { id: 'teenpatti-8', title: 'Open Teen Patti', category: 'TEENPATTI', virtual: true, imageUrl: 'https://picsum.photos/seed/teenpatti8/400/300', imageHint: 'open teen' },
+  { id: 'teenpatti-9', title: 'Teen Patti Saloon', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti9/400/300', imageHint: 'saloon teen' },
+  { id: 'teenpatti-10', title: 'Teen Patti Deluxe', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti10/400/300', imageHint: 'deluxe teen' },
   // 32Cards
-  { id: '32cards-1', title: '32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cardgame1/400/300', imageHint: 'betting cards' },
-  { id: '32cards-2', title: 'Live 32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cardgame2/400/300', imageHint: 'live cards' },
-  { id: '32cards-3', title: 'Virtual 32 Cards', category: '32CARDS', virtual: true, imageUrl: 'https://picsum.photos/seed/32cardgame3/400/300', imageHint: 'virtual cards' },
-  { id: '32cards-4', title: '32 Cards Deluxe', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cardgame4/400/300', imageHint: 'deluxe cards' },
-  { id: '32cards-5', title: 'Speed 32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cardgame5/400/300', imageHint: 'speed cards' },
-  { id: '32cards-6', title: '32 Cards Pro', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cardgame6/400/300', imageHint: 'pro cards' },
-  { id: '32cards-7', title: 'Golden 32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cardgame7/400/300', imageHint: 'golden cards' },
-  { id: '32cards-8', title: 'Mega 32 Cards', category: '32CARDS', virtual: true, imageUrl: 'https://picsum.photos/seed/32cardgame8/400/300', imageHint: 'mega cards' },
-  { id: '32cards-9', title: 'Ultimate 32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cardgame9/400/300', imageHint: 'ultimate cards' },
-  { id: '32cards-10', title: 'Classic 32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cardgame10/400/300', imageHint: 'classic cards' },
+  { id: '32cards-1', title: '32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards1/400/300', imageHint: 'cards game' },
+  { id: '32cards-2', title: 'Live 32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards2/400/300', imageHint: 'live cards' },
+  { id: '32cards-3', title: 'Virtual 32 Cards', category: '32CARDS', virtual: true, imageUrl: 'https://picsum.photos/seed/32cards3/400/300', imageHint: 'virtual cards' },
+  { id: '32cards-4', title: '32 Cards Pro', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards4/400/300', imageHint: 'pro cards' },
+  { id: '32cards-5', title: '32 Cards Supreme', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards5/400/300', imageHint: 'supreme cards' },
   // Others
-  { id: 'others-1', title: 'Hi-Lo', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/othergame1/400/300', imageHint: 'casino lights' },
-  { id: 'others-2', title: 'Crazy Time', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/othergame2/400/300', imageHint: 'game show' },
-  { id: 'others-3', title: 'Monopoly Live', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/othergame3/400/300', imageHint: 'board game' },
-  { id: 'others-4', title: 'Deal or No Deal', category: 'OTHERS', virtual: true, imageUrl: 'https://picsum.photos/seed/othergame4/400/300', imageHint: 'show game' },
-  { id: 'others-5', title: 'Dream Catcher', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/othergame5/400/300', imageHint: 'wheel game' },
-  { id: 'others-6', title: 'Football Studio', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/othergame6/400/300', imageHint: 'football game' },
-  { id: 'others-7', title: 'Gonzo\'s Treasure Hunt', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/othergame7/400/300', imageHint: 'adventure game' },
-  { id: 'others-8', title: 'Cash or Crash', category: 'OTHERS', virtual: true, imageUrl: 'https://picsum.photos/seed/othergame8/400/300', imageHint: 'crash game' },
-  { id: 'others-9', title: 'Mega Ball', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/othergame9/400/300', imageHint: 'ball game' },
-  { id: 'others-10', title: 'Fan Tan', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/othergame10/400/300', imageHint: 'bead game' },
+  { id: 'others-1', title: 'Hi-Lo', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/others1/400/300', imageHint: 'high low' },
+  { id: 'others-2', title: 'Dream Catcher', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/others2/400/300', imageHint: 'dream catcher' },
+  { id: 'others-3', title: 'Monopoly Live', category: 'OTHERS', virtual: true, imageUrl: 'https://picsum.photos/seed/others3/400/300', imageHint: 'monopoly live' },
+  { id: 'others-4', title: 'Crazy Time', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/others4/400/300', imageHint: 'crazy time' },
+  { id: 'others-5', title: 'Deal or No Deal', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/others5/400/300', imageHint: 'deal nodeal' },
   // Lottery
-  { id: 'lottery-1', title: 'Lottery', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lotterygame1/400/300', imageHint: 'lottery balls' },
-  { id: 'lottery-2', title: 'Live Lottery', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lotterygame2/400/300', imageHint: 'live lottery' },
-  { id: 'lottery-3', title: 'Virtual Lottery', category: 'LOTTERY', virtual: true, imageUrl: 'https://picsum.photos/seed/lotterygame3/400/300', imageHint: 'virtual lottery' },
-  { id: 'lottery-4', title: 'Keno', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lotterygame4/400/300', imageHint: 'keno game' },
-  { id: 'lottery-5', title: 'Bingo', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lotterygame5/400/300', imageHint: 'bingo game' },
-  { id: 'lottery-6', title: 'Powerball', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lotterygame6/400/300', imageHint: 'powerball lottery' },
-  { id: 'lottery-7', title: 'Mega Millions', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lotterygame7/400/300', imageHint: 'mega millions' },
-  { id: 'lottery-8', title: 'Lottery Deluxe', category: 'LOTTERY', virtual: true, imageUrl: 'https://picsum.photos/seed/lotterygame8/400/300', imageHint: 'deluxe lottery' },
-  { id: 'lottery-9', title: 'Speed Lottery', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lotterygame9/400/300', imageHint: 'speed lottery' },
-  { id: 'lottery-10', title: 'Golden Lottery', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lotterygame10/400/300', imageHint: 'golden lottery' },
+  { id: 'lottery-1', title: 'Lottery', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery1/400/300', imageHint: 'lottery balls' },
+  { id: 'lottery-2', title: 'Live Lottery', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery2/400/300', imageHint: 'live lottery' },
+  { id: 'lottery-3', title: 'Speed Lottery', category: 'LOTTERY', virtual: true, imageUrl: 'https://picsum.photos/seed/lottery3/400/300', imageHint: 'speed lottery' },
+  { id: 'lottery-4', title: 'Keno', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery4/400/300', imageHint: 'keno game' },
+  { id: 'lottery-5', title: 'Bingo', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery5/400/300', imageHint: 'bingo game' },
 ];
 
 const CasinoPage = () => {
+  const [activeCategory, setActiveCategory] = useState('DRAGON TIGER');
+  const [activeFilter, setActiveFilter] = useState('ALL'); // ALL, LIVE, VIRTUAL
+  const categoryScrollRef = useRef<HTMLDivElement>(null);
+
   const carouselImages = PlaceHolderImages.filter(img =>
     img.id.startsWith('carousel-')
   );
-  const [activeCategory, setActiveCategory] = useState('DRAGON TIGER');
-  const scrollContainerRef = useRef<HTMLDivElement>(null);
 
-  const filteredGames = casinoGames.filter(
-    game => game.category === activeCategory
-  );
+  const filteredGames = casinoGames
+    .filter(game => game.category === activeCategory)
+    .filter(game => {
+      if (activeFilter === 'LIVE') return !game.virtual;
+      if (activeFilter === 'VIRTUAL') return game.virtual;
+      return true;
+    });
 
   const scroll = (direction: 'left' | 'right') => {
-    if (scrollContainerRef.current) {
-      const scrollAmount = direction === 'left' ? -300 : 300;
-      scrollContainerRef.current.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+    if (categoryScrollRef.current) {
+      const scrollAmount = direction === 'left' ? -200 : 200;
+      categoryScrollRef.current.scrollBy({ left: scrollAmount, behavior: 'smooth' });
     }
   };
+
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -204,63 +196,99 @@ const CasinoPage = () => {
           <CarouselNext className="right-2 bg-black/50 text-white border-none hover:bg-black/70" />
         </Carousel>
 
-        <div className="bg-slate-800 text-white p-2 text-sm font-bold">
-          Int Casino
-        </div>
-        <div className="bg-slate-700 p-1 flex justify-between">
-          {[...Array(16)].map((_, i) => (
-            <div key={i} className="w-8 h-8 bg-slate-800 border border-slate-600"></div>
-          ))}
-        </div>
-
         <div className="bg-card border rounded-md">
-          <div className="flex items-center justify-between border-b p-1 bg-gray-800">
-             <Button variant="ghost" size="icon" className="h-6 w-6 text-white" onClick={() => scroll('left')}>◀</Button>
-            <div className="flex-grow overflow-hidden" ref={scrollContainerRef}>
-                <div className="flex items-center justify-start gap-1 w-max">
+          <div className="relative p-2 border-b flex items-center bg-slate-800">
+             <Button
+              variant="ghost"
+              size="icon"
+              className="absolute left-0 z-10 h-full rounded-none bg-slate-800 hover:bg-slate-700"
+              onClick={() => scroll('left')}
+            >
+              {'<'}
+            </Button>
+            <div ref={categoryScrollRef} className="flex-grow overflow-x-auto hide-scrollbar px-10">
+                <div className="flex items-center gap-4 whitespace-nowrap">
                 {casinoCategories.map(category => (
-                    <button
+                  <Button
                     key={category.name}
-                    onClick={() => setActiveCategory(category.name)}
-                    className={`flex flex-col items-center justify-center p-2 rounded-md w-24 h-20 text-xs font-bold transition-colors flex-shrink-0 ${
-                        activeCategory === category.name
-                        ? 'bg-slate-600 text-white'
-                        : 'bg-transparent text-gray-400 hover:bg-slate-700'
+                    variant="ghost"
+                    className={`flex items-center gap-2 p-2 h-auto hover:bg-slate-700 ${
+                      activeCategory === category.name ? 'border-b-2 border-red-500 rounded-none' : ''
                     }`}
-                    >
-                    <div className="w-8 h-8 relative mb-1">
-                      <Image src={category.icon} alt={category.name} fill className="object-contain" />
-                    </div>
-                    <span className="text-center">{category.name}</span>
-                    </button>
+                    onClick={() => setActiveCategory(category.name)}
+                  >
+                    <Image src={category.icon} alt={category.name} width={24} height={24} className="filter invert" />
+                    <span className="text-white text-xs font-bold">{category.name}</span>
+                  </Button>
                 ))}
-                </div>
+              </div>
             </div>
-            <Button variant="ghost" size="icon" className="h-6 w-6 text-white" onClick={() => scroll('right')}>▶</Button>
+             <Button
+              variant="ghost"
+              size="icon"
+              className="absolute right-0 z-10 h-full rounded-none bg-slate-800 hover:bg-slate-700"
+              onClick={() => scroll('right')}
+            >
+              {'>'}
+            </Button>
+          </div>
+          <div className="p-2 border-b flex justify-end items-center gap-2 bg-slate-800 text-white">
+            <Button
+              variant={activeFilter === 'ALL' ? 'destructive' : 'outline'}
+              size="sm"
+              className="h-6 px-3 text-xs"
+              onClick={() => setActiveFilter('ALL')}
+            >
+              All
+            </Button>
+            <Button
+              variant={activeFilter === 'LIVE' ? 'destructive' : 'outline'}
+              size="sm"
+              className="h-6 px-3 text-xs"
+              onClick={() => setActiveFilter('LIVE')}
+            >
+              Live
+            </Button>
+            <Button
+              variant={activeFilter === 'VIRTUAL' ? 'destructive' : 'outline'}
+              size="sm"
+              className="h-6 px-3 text-xs"
+              onClick={() => setActiveFilter('VIRTUAL')}
+            >
+              Virtual
+            </Button>
           </div>
 
-          <div className="p-4 grid grid-cols-2 md:grid-cols-4 lg:grid-cols-4 gap-4 bg-gray-900">
+          <div className="p-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4">
             {filteredGames.map(game => (
-              <Card key={game.id} className="overflow-hidden border-gray-700 rounded-md group bg-transparent">
-                <CardContent className="p-0 relative">
-                  <div className="relative aspect-video w-full">
+              <Card key={game.id} className="overflow-hidden border-none rounded-md group bg-card shadow-lg">
+                 <CardContent className="p-0">
+                  <div className="relative aspect-[4/3] w-full">
                     <Image
                       src={game.imageUrl}
                       alt={game.title}
                       fill
-                      className="object-cover"
+                      className="object-cover transition-transform duration-300 group-hover:scale-105"
                       data-ai-hint={game.imageHint}
                     />
-                    {game.virtual && <span className="absolute top-2 left-2 bg-black/70 text-white text-xs px-2 py-1 rounded-sm font-bold">VIRTUAL</span>}
+                    {game.virtual && (
+                      <div className="absolute top-1 left-1 bg-black/60 text-white text-[10px] font-bold px-1.5 py-0.5 rounded-sm">
+                        VIRTUAL
+                      </div>
+                    )}
                   </div>
-                  <div className="bg-slate-900/80 p-2 text-center">
-                     <p className="text-sm font-bold text-white uppercase">{game.title}</p>
+                  <div className="p-2 text-center bg-slate-900">
+                    <p className="text-sm font-semibold text-white truncate">{game.title}</p>
                   </div>
                 </CardContent>
               </Card>
             ))}
+            {filteredGames.length === 0 && (
+                <div className="col-span-full text-center py-10">
+                    <p className="text-muted-foreground">No games available in this category.</p>
+                </div>
+            )}
           </div>
-
         </div>
       </div>
     </div>
