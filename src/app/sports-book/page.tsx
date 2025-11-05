@@ -18,7 +18,6 @@ import {
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Card, CardContent } from '@/components/ui/card';
-import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 import SportsBookSidebar from '@/components/sports-book/SportsBookSidebar';
 
 const SoccerBallIcon = () => (
@@ -81,7 +80,7 @@ const SportsBookPage = () => {
           </aside>
           <main>
             <div className="bg-white dark:bg-gray-900 rounded-md">
-                <div className="relative w-full aspect-[16/5]">
+                <div className="relative w-full aspect-[16/5] rounded-t-md">
                   {cricketBanner && (
                     <Image
                       src={cricketBanner.imageUrl}
