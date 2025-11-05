@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
@@ -21,6 +21,7 @@ import { cn } from '@/lib/utils';
 import { Card, CardContent } from '@/components/ui/card';
 import SportsBookSidebar from '@/components/sports-book/SportsBookSidebar';
 import LiveEvents from '@/components/sports-book/LiveEvents';
+import SoccerLiveEvents from '@/components/sports-book/SoccerLiveEvents';
 
 const SoccerBallIcon = () => (
     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a10 10 0 0 0-7.5 16.24"></path><path d="M12 2a10 10 0 0 1 7.5 16.24"></path><path d="M2.5 9.5h19"></path><path d="m9.5 2.5 3 10-3 9.5"></path><path d="m14.5 2.5-3 10 3 9.5"></path></svg>
@@ -60,8 +61,10 @@ const SportsBookPage = () => {
   const cricketAustraliaLogo = PlaceHolderImages.find(img => img.id === 'cricket-australia-logo');
   const cricketBanner = PlaceHolderImages.find(img => img.id === 'banner-cricket');
 
+  const [activeSport, setActiveSport] = useState('Cricket');
+
   const sports = [
-    { name: 'Cricket', icon: <Trophy className="w-4 h-4"/>, count: 18, active: true },
+    { name: 'Cricket', icon: <Trophy className="w-4 h-4"/>, count: 18 },
     { name: 'Soccer', icon: <SoccerBallIcon/>, count: 259 },
     { name: 'Tennis', icon: <TennisBallIcon/>, count: 66 },
     { name: 'SRL', icon: <span className="text-xs font-bold">SRL</span>, count: 39 },
@@ -110,7 +113,7 @@ const SportsBookPage = () => {
                  <div className="p-2 flex items-center gap-1 overflow-x-auto hide-scrollbar bg-gray-200 dark:bg-gray-800 rounded-b-md">
                     <Button variant="ghost" size="icon" className="h-8 w-8"><Star className="w-5 h-5"/></Button>
                     {sports.map(sport => (
-                        <Button key={sport.name} variant={sport.active ? 'secondary' : 'ghost'} className={cn("flex items-center gap-2 text-xs h-8 px-3 whitespace-nowrap", {'dark:bg-slate-600 dark:text-white': sport.active})}>
+                        <Button key={sport.name} variant={activeSport === sport.name ? 'secondary' : 'ghost'} onClick={() => setActiveSport(sport.name)} className={cn("flex items-center gap-2 text-xs h-8 px-3 whitespace-nowrap", {'dark:bg-slate-600 dark:text-white': activeSport === sport.name})}>
                            {sport.icon}
                            <span>{sport.name}</span>
                            {sport.count > 0 && <span className="text-blue-500 font-bold">{sport.count}</span>}
@@ -119,7 +122,8 @@ const SportsBookPage = () => {
                  </div>
             </div>
             <div className="mt-4">
-                <LiveEvents />
+                {activeSport === 'Cricket' && <LiveEvents />}
+                {activeSport === 'Soccer' && <SoccerLiveEvents />}
             </div>
           </main>
         </div>
