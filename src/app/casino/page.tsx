@@ -29,14 +29,14 @@ const casinoCategories = [
 
 const casinoGames = [
   // Dragon Tiger
-  { id: 'dt-1', title: 'Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-1.png?alt=media&token=8e9bf25e-3363-4811-965a-c9d300f2951b', imageHint: 'dragon tiger card game' },
-  { id: 'dt-2', title: 'Dragon Tiger Lion', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-2.png?alt=media&token=0034a743-ce05-4f40-b6f7-043374828b43', imageHint: 'dragon tiger lion game' },
-  { id: 'dt-3', title: 'Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-3.png?alt=media&token=489a7486-5085-455b-86b4-a25e24b75294', imageHint: '1day dragon tiger' },
-  { id: 'dt-4', title: 'Dragon Tiger 2', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-4.png?alt=media&token=7c1b504f-961e-4592-805a-115f5c90d540', imageHint: 'dragon tiger 2 game' },
-  { id: 'dt-5', title: '20-20 DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dtl-20-20.png?alt=media&token=e9e80e92-075f-4a37-8b09-e85d9e51c82f', imageHint: 'virtual dtl game' },
-  { id: 'dt-6', title: 'Dragon Tiger', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-virtual.png?alt=media&token=23423719-f55a-40a2-a9b3-463259837943', imageHint: 'virtual dragon tiger' },
-  { id: 'dt-7', title: 'Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dt-7.png?alt=media&token=c1110f0f-90e2-45e3-85f7-c6b71f92c5a2', imageHint: 'dragon tiger excite' },
-  { id: 'dt-8', title: 'Dragon Tiger Lion', category: 'DRAGON TIGER', imageUrl: 'https://firebasestorage.googleapis.com/v0/b/app-prototyper.appspot.com/o/dtl-excite.png?alt=media&token=8544d6c4-b152-4e0e-9273-a17c2f0f46c3', imageHint: 'dragon tiger lion excite' },
+  { id: 'dt-1', title: 'Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac88/dt_mac88.webp', imageHint: 'dragon tiger card game' },
+  { id: 'dt-2', title: 'Dragon Tiger Lion', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac88/dtl_mac88.webp', imageHint: 'dragon tiger lion game' },
+  { id: 'dt-3', title: 'Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac88/oneday_dt_mac88.webp', imageHint: '1day dragon tiger' },
+  { id: 'dt-4', title: 'Dragon Tiger 2', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac88/dt2_mac88.webp', imageHint: 'dragon tiger 2 game' },
+  { id: 'dt-5', title: '20-20 DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://cdn.dreamdelhi.com/mac88/2020_dtl_mac88.webp', imageHint: 'virtual dtl game' },
+  { id: 'dt-6', title: 'Dragon Tiger', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://cdn.dreamdelhi.com/mac88/virtual_dt_mac88.webp', imageHint: 'virtual dragon tiger' },
+  { id: 'dt-7', title: 'Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac_excite/dt_excite.webp', imageHint: 'dragon tiger excite' },
+  { id: 'dt-8', title: 'Dragon Tiger Lion', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac_excite/dtl_excite.webp', imageHint: 'dragon tiger lion excite' },
   { id: 'dt-9', title: 'Dragon Tiger One Day', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dtg9/400/300', imageHint: 'betting game' },
   { id: 'dt-10', title: 'Dragon Tiger 2', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dtg10/400/300', imageHint: 'poker game' },
   { id: 'dt-11', title: 'Lightning Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://picsum.photos/seed/dtg11/400/300', imageHint: 'electric casino' },
