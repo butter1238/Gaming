@@ -69,6 +69,12 @@ const nextConfig: NextConfig = {
         hostname: 'cdn.mac88.com',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'speedcdn.io',
+        port: '',
+        pathname: '/**',
       }
     ],
   },

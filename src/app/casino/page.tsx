@@ -124,11 +124,11 @@ const casinoGames = [
   { id: 'teenpatti-9', title: 'Teen Patti Saloon', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/itp.webp', imageHint: 'saloon teen' },
   { id: 'teenpatti-10', title: 'Teen Patti Deluxe', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/itp.webp', imageHint: 'deluxe teen' },
   // 32Cards
-  { id: '32cards-1', title: '32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards1/400/300', imageHint: 'cards game' },
-  { id: '32cards-2', title: 'Live 32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards2/400/300', imageHint: 'live cards' },
-  { id: '32cards-3', title: 'Virtual 32 Cards', category: '32CARDS', virtual: true, imageUrl: 'https://picsum.photos/seed/32cards3/400/300', imageHint: 'virtual cards' },
-  { id: '32cards-4', title: '32 Cards Pro', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards4/400/300', imageHint: 'pro cards' },
-  { id: '32cards-5', title: '32 Cards Supreme', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards5/400/300', imageHint: 'supreme cards' },
+  { id: '32cards-1', title: '32 Cards', category: '32CARDS', imageUrl: 'https://cdn.dreamdelhi.com/mac88/32_cards.webp', imageHint: 'cards game' },
+  { id: '32cards-2', title: 'Live 32 Cards', category: '32CARDS', imageUrl: 'https://cdn.dreamdelhi.com/mac88/vr_32cards.webp', imageHint: 'live cards' },
+  { id: '32cards-3', title: 'Virtual 32 Cards', category: '32CARDS', virtual: true, imageUrl: 'https://cdn.dreamdelhi.com/macexcite/32c.webp', imageHint: 'virtual cards' },
+  { id: '32cards-4', title: '32 Cards Pro', category: '32CARDS', imageUrl: 'https://cdn.dreamcasino.live/kingmaker/32cards.webp', imageHint: 'pro cards' },
+  { id: '32cards-5', title: '32 Cards Supreme', category: '32CARDS', imageUrl: 'https://speedcdn.io/assets/thumbs/tri_32cardsa.webp', imageHint: 'supreme cards' },
   // Others
   { id: 'others-1', title: 'Hi-Lo', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/others1/400/300', imageHint: 'high low' },
   { id: 'others-2', title: 'Dream Catcher', category: 'OTHERS', imageUrl: 'https://picsum.photos/seed/others2/400/300', imageHint: 'dream catcher' },
