@@ -63,6 +63,12 @@ const nextConfig: NextConfig = {
         hostname: 'cdn.hub88.io',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'cdn.mac88.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
