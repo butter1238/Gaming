@@ -53,6 +53,12 @@ const nextConfig: NextConfig = {
         pathname: "/**",
       },
       {
+        protocol: 'http',
+        hostname: "cdn.dreamcasino.live",
+        port: "",
+        pathname: "/**",
+      },
+      {
         protocol: 'https',
         hostname: 'cdn.hub88.io',
         port: '',
@@ -63,5 +69,3 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
-
-    
