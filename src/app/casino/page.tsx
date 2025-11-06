@@ -143,11 +143,11 @@ const casinoGames = [
   { id: 'others-11', title: '1 Card 1 Day', category: 'OTHERS', imageUrl: 'https://cdn.dreamdelhi.com/mac88/1c1d.webp', imageHint: 'card game' },
   { id: 'others-12', title: 'Race 17', category: 'OTHERS', imageUrl: 'https://cdn.dreamdelhi.com/mac88/race_17.webp', imageHint: 'racing game' },
   // Lottery
-  { id: 'lottery-1', title: 'Lottery', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery1/400/300', imageHint: 'lottery balls' },
-  { id: 'lottery-2', title: 'Live Lottery', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery2/400/300', imageHint: 'live lottery' },
-  { id: 'lottery-3', title: 'Speed Lottery', category: 'LOTTERY', virtual: true, imageUrl: 'https://picsum.photos/seed/lottery3/400/300', imageHint: 'speed lottery' },
-  { id: 'lottery-4', title: 'Keno', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery4/400/300', imageHint: 'keno game' },
-  { id: 'lottery-5', title: 'Bingo', category: 'LOTTERY', imageUrl: 'https://picsum.photos/seed/lottery5/400/300', imageHint: 'bingo game' },
+  { id: 'lottery-1', title: 'Lottery', category: 'LOTTERY', imageUrl: 'https://cdn.dreamdelhi.com/mac88/lottery.webp', imageHint: 'lottery balls' },
+  { id: 'lottery-2', title: 'Live Lottery', category: 'LOTTERY', imageUrl: 'https://cdn.dreamdelhi.com/macexcite/lottery.webp', imageHint: 'live lottery' },
+  { id: 'lottery-3', title: 'Speed Lottery', category: 'LOTTERY', virtual: true, imageUrl: 'https://cdn.dreamcasino.live/kingmaker/jhandimunda.webp', imageHint: 'speed lottery' },
+  { id: 'lottery-4', title: 'Keno', category: 'LOTTERY', imageUrl: 'https://cdn.dreamcasino.live/kingmaker/cointoss.webp', imageHint: 'keno game' },
+  { id: 'lottery-5', title: 'Bingo', category: 'LOTTERY', imageUrl: 'https://cdn.dreamdelhi.com/eeai/109_zaTa9P.webp', imageHint: 'bingo game' },
 ];
 
 const CasinoPage = () => {
