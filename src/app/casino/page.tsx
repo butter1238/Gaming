@@ -175,13 +175,35 @@ const casinoGames = [
   { id: 'hilow-3', title: 'Monk88 HiLo', category: 'HI LOW', imageUrl: 'https://cdn.dreamdelhi.com/monk88/hilo.webp', imageHint: 'hilo game' },
   { id: 'hilow-4', title: 'HiLo Excite', category: 'HI LOW', imageUrl: 'https://cdn.dreamdelhi.com/macexcite/hl.webp', imageHint: 'excite hilo' },
   { id: 'hilow-5', 'title': 'Thai Hi-Lo', category: 'HI LOW', 'imageUrl': 'https://cdn.dreamdelhi.com/awc/thl.webp', 'imageHint': 'thai hilo' },
-  { id: 'slots-1', title: 'Super Slots', category: 'SLOTS', imageUrl: 'https://picsum.photos/seed/slots1/400/300', imageHint: 'slot machine' },
+  // SLOTS
+  { id: 'slots-1', title: 'Packs', category: 'SLOTS', imageUrl: 'https://cdn.mac88.com/mac88/packs.webp', imageHint: 'slot machine' },
+  { id: 'slots-2', title: 'Snakes', category: 'SLOTS', imageUrl: 'https://cdn.mac88.com/mac88/snakes.webp', imageHint: 'slot machine' },
+  { id: 'slots-3', title: 'Dragon Tower', category: 'SLOTS', imageUrl: 'https://cdn.mac88.com/mac88/dragontower.webp', imageHint: 'slot machine' },
+  { id: 'slots-4', title: 'Diamonds', category: 'SLOTS', imageUrl: 'https://cdn.dreamdelhi.com/monk88/diamonds.webp', imageHint: 'slot machine' },
+  { id: 'slots-5', title: 'Dice', category: 'SLOTS', imageUrl: 'https://cdn.dreamdelhi.com/monk88/dice.webp', imageHint: 'slot machine' },
+  { id: 'slots-6', title: 'Limbo', category: 'SLOTS', imageUrl: 'https://cdn.dreamdelhi.com/monk88/limbo.webp', imageHint: 'slot machine' },
+  { id: 'slots-7', title: 'Plinko', category: 'SLOTS', imageUrl: 'https://cdn.dreamdelhi.com/monk88/plinko.webp', imageHint: 'slot machine' },
+  { id: 'slots-8', title: 'Roulette', category: 'SLOTS', imageUrl: 'https://cdn.dreamdelhi.com/monk88/roulette.webp', imageHint: 'slot machine' },
+  { id: 'slots-9', title: 'Twistx', category: 'SLOTS', imageUrl: 'https://cdn.dreamdelhi.com/mac88/twistx.webp', imageHint: 'slot machine' },
+  { id: 'slots-10', title: 'RPS', category: 'SLOTS', imageUrl: 'https://cdn.dreamdelhi.com/mac88/rps.webp', imageHint: 'slot machine' },
+  { id: 'slots-11', title: 'Catanza', category: 'SLOTS', imageUrl: 'https://cdn.dreamdelhi.com/turbo/catanza.webp', imageHint: 'slot machine' },
+  { id: 'slots-12', title: 'Panda Bao', category: 'SLOTS', imageUrl: 'https://cdn.dreamdelhi.com/turbo/pandabao.webp', imageHint: 'slot machine' },
+  { id: 'slots-13', title: 'RPS', category: 'SLOTS', imageUrl: 'https://cdn.dreamdelhi.com/mac88/rps.webp', imageHint: 'slot machine' },
+  { id: 'slots-14', title: 'Catanza', category: 'SLOTS', imageUrl: 'https://cdn.dreamdelhi.com/turbo/catanza.webp', imageHint: 'slot machine' },
+  { id: 'slots-15', title: 'Bayraktar', category: 'SLOTS', imageUrl: 'https://cdn.dreamdelhi.com/dc/tbg_bayraktar.jpg', imageHint: 'slot machine' },
+  // AVIATOR
   { id: 'aviator-1', title: 'Aviator', category: 'AVIATOR', imageUrl: 'https://picsum.photos/seed/aviator1/400/300', imageHint: 'plane game' },
+  // COLOR PREDICTION
   { id: 'color-prediction-1', title: 'Color Prediction', category: 'COLOR PREDICTION', imageUrl: 'https://picsum.photos/seed/color1/400/300', imageHint: 'color wheel' },
+  // CHICKEN GAMES
   { id: 'chicken-games-1', title: 'Chicken Game', category: 'CHICKEN GAMES', imageUrl: 'https://picsum.photos/seed/chicken1/400/300', imageHint: 'farm game' },
+  // FUN GAMES
   { id: 'fun-games-1', title: 'Fun Game', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun1/400/300', imageHint: 'arcade game' },
+  // CRASH
   { id: 'crash-1', title: 'Crash', category: 'CRASH', imageUrl: 'https://picsum.photos/seed/crash1/400/300', imageHint: 'crash game' },
+  // MINES
   { id: 'mines-1', title: 'Mines', category: 'MINES', imageUrl: 'https://picsum.photos/seed/mines1/400/300', imageHint: 'bomb game' },
+  // LIVE GAME SHOW
   { id: 'live-game-show-1', title: 'Live Show', category: 'LIVE GAME SHOW', imageUrl: 'https://picsum.photos/seed/show1/400/300', imageHint: 'game show' },
 ];
 
@@ -339,6 +361,3 @@ const CasinoPage = () => {
 };
 
 export default CasinoPage;
-
-    
-    
