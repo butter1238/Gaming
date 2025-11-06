@@ -112,16 +112,16 @@ const casinoGames = [
   { id: 'lucky7-9', title: 'Crazy 777', category: 'LUCKY7', imageUrl: 'https://cdn.dreamcasino.live/jili/Jili_Crazy_777.webp', imageHint: 'speed lucky' },
   { id: 'lucky7-10', title: '7 Up 7 Down', category: 'LUCKY7', imageUrl: 'https://cdn.dreamcasino.live/kingmaker/7up7down.webp', imageHint: 'mega lucky' },
   // Andarbahar
-  { id: 'andarbahar-1', title: 'Andar Bahar', category: 'ANDARBAHAR', imageUrl: 'https://cdn.dreamdelhi.com/mac88/andar_bahar.webp', imageHint: 'indian cards' },
-  { id: 'andarbahar-2', title: 'Andar Bahar 50', category: 'ANDARBAHAR', imageUrl: 'https://cdn.dreamdelhi.com/mac88/ab50.webp', imageHint: 'live cards' },
-  { id: 'andarbahar-3', title: 'Virtual Andar Bahar', category: 'ANDARBAHAR', virtual: true, imageUrl: 'https://cdn.dreamdelhi.com/mac88/vr_ab.webp', imageHint: 'virtual cards' },
-  { id: 'andarbahar-4', title: 'Andar Bahar Excite', category: 'ANDARBAHAR', imageUrl: 'https://cdn.dreamdelhi.com/macexcite/ab.webp', imageHint: 'no commission cards' },
-  { id: 'andarbahar-5', title: 'Andar Bahar 50 Excite', category: 'ANDARBAHAR', imageUrl: 'https://cdn.dreamdelhi.com/macexcite/ab50.webp', imageHint: 'pro cards' },
-  { id: 'andarbahar-6', title: 'Andar Bahar Live', category: 'ANDARBAHAR', imageUrl: 'https://cdn.dreamcasino.live/andar_bahar_228000.webp', imageHint: 'classic cards' },
-  { id: 'andarbahar-7', title: 'OTT Andar Bahar', category: 'ANDARBAHAR', imageUrl: 'https://cdn.dreamcasino.live/ezugi/ott-ab-thumbnail.webp', imageHint: 'vip cards' },
-  { id: 'andarbahar-8', title: 'OTT Andar Bahar Gold', category: 'ANDARBAHAR', virtual: true, imageUrl: 'https://cdn.dreamcasino.live/ezugi/ott-ab-thumbnail.webp', imageHint: 'gold cards' },
-  { id: 'andarbahar-9', title: 'Andar Bahar Supreme', category: 'ANDARBAHAR', imageUrl: 'https://cdn.dreamdelhi.com/mac88/andar_bahar.webp', imageHint: 'supreme cards' },
-  { id: 'andarbahar-10', title: 'Andar Bahar Deluxe', category: 'ANDARBAHAR', imageUrl: 'https://cdn.dreamcasino.live/ezugi/ott-ab-thumbnail.webp', imageHint: 'deluxe cards' },
+  { id: 'andarbahar-1', title: 'Andar Bahar', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard1/400/300', imageHint: 'indian cards' },
+  { id: 'andarbahar-2', title: 'Andar Bahar 50', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard2/400/300', imageHint: 'live cards' },
+  { id: 'andarbahar-3', title: 'Virtual Andar Bahar', category: 'ANDARBAHAR', virtual: true, imageUrl: 'https://picsum.photos/seed/indiancard3/400/300', imageHint: 'virtual cards' },
+  { id: 'andarbahar-4', title: 'Andar Bahar Excite', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard4/400/300', imageHint: 'no commission cards' },
+  { id: 'andarbahar-5', title: 'Andar Bahar 50 Excite', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard5/400/300', imageHint: 'pro cards' },
+  { id: 'andarbahar-6', title: 'Andar Bahar Live', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard6/400/300', imageHint: 'classic cards' },
+  { id: 'andarbahar-7', title: 'OTT Andar Bahar', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard7/400/300', imageHint: 'vip cards' },
+  { id: 'andarbahar-8', title: 'OTT Andar Bahar Gold', category: 'ANDARBAHAR', virtual: true, imageUrl: 'https://picsum.photos/seed/indiancard8/400/300', imageHint: 'gold cards' },
+  { id: 'andarbahar-9', title: 'Andar Bahar Supreme', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard9/400/300', imageHint: 'supreme cards' },
+  { id: 'andarbahar-10', title: 'Andar Bahar Deluxe', category: 'ANDARBAHAR', imageUrl: 'https://picsum.photos/seed/indiancard10/400/300', imageHint: 'deluxe cards' },
   // Teenpatti
   { id: 'teenpatti-1', title: 'Teen Patti 1 Day', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/tp1d.webp', imageHint: 'teen patti' },
   { id: 'teenpatti-2', title: 'Teen Patti Test', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/teenpatti_test.webp', imageHint: 'live teen' },
@@ -130,9 +130,9 @@ const casinoGames = [
   { id: 'teenpatti-5', title: '20-20 Teen Patti', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/20_20_teenpatti.webp', imageHint: 'one day' },
   { id: 'teenpatti-6', title: '2 Card Teen Patti', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/2_card_tp.webp', imageHint: 'bet on' },
   { id: 'teenpatti-7', title: 'Open Teen Patti', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/open_teen_patti.webp', imageHint: 'face off' },
-  { id: 'teenpatti-8', 'title': 'Instant Teen Patti', 'category': 'TEENPATTI', 'imageUrl': 'https://cdn.dreamdelhi.com/mac88/itp.webp', 'imageHint': 'open teen' },
-  { id: 'teenpatti-9', 'title': 'Muflis Teen Patti', 'category': 'TEENPATTI', 'imageUrl': 'https://cdn.dreamdelhi.com/mac88/mtp.webp', 'imageHint': 'saloon teen' },
-  { id: 'teenpatti-10', 'title': 'Instant Teen Patti 2', 'category': 'TEENPATTI', 'imageUrl': 'https://cdn.dreamdelhi.com/mac88/itp.webp', 'imageHint': 'deluxe teen' },
+  { id: 'teenpatti-8', title: 'Instant Teen Patti', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/itp.webp', imageHint: 'open teen' },
+  { id: 'teenpatti-9', title: 'Muflis Teen Patti', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/mtp.webp', imageHint: 'saloon teen' },
+  { id: 'teenpatti-10', title: 'Instant Teen Patti 2', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/itp.webp', imageHint: 'deluxe teen' },
   // 32Cards
   { id: '32cards-1', title: '32 Cards', category: '32CARDS', imageUrl: 'https://cdn.dreamdelhi.com/mac88/32_cards.webp', imageHint: 'cards game' },
   { id: '32cards-2', title: 'Live 32 Cards', category: '32CARDS', imageUrl: 'https://cdn.dreamdelhi.com/mac88/vr_32cards.webp', imageHint: 'live cards' },
@@ -174,7 +174,7 @@ const casinoGames = [
   { id: 'hilow-2', title: 'Virtual HiLo', category: 'HI LOW', virtual: true, imageUrl: 'https://cdn.dreamdelhi.com/mac88/vr_hilo.webp', imageHint: 'virtual high low' },
   { id: 'hilow-3', title: 'Monk88 HiLo', category: 'HI LOW', imageUrl: 'https://cdn.dreamdelhi.com/monk88/hilo.webp', imageHint: 'hilo game' },
   { id: 'hilow-4', title: 'HiLo Excite', category: 'HI LOW', imageUrl: 'https://cdn.dreamdelhi.com/macexcite/hl.webp', imageHint: 'excite hilo' },
-  { id: 'hilow-5', 'title': 'Thai Hi-Lo', category: 'HI LOW', 'imageUrl': 'https://cdn.dreamdelhi.com/awc/thl.webp', 'imageHint': 'thai hilo' },
+  { id: 'hilow-5', title: 'Thai Hi-Lo', category: 'HI LOW', imageUrl: 'https://cdn.dreamdelhi.com/awc/thl.webp', imageHint: 'thai hilo' },
   // SLOTS
   { id: 'slots-1', title: 'Packs', category: 'SLOTS', imageUrl: 'https://cdn.mac88.com/mac88/packs.webp', imageHint: 'slot machine' },
   { id: 'slots-2', title: 'Snakes', category: 'SLOTS', imageUrl: 'https://cdn.mac88.com/mac88/snakes.webp', imageHint: 'slot machine' },
@@ -220,16 +220,18 @@ const casinoGames = [
   { id: 'chicken-games-5', title: 'SV388 Cockfight', category: 'CHICKEN GAMES', imageUrl: 'https://cdn.dreamcasino.live/awc_aesexy/sv388_cockfight.webp', imageHint: 'farm game' },
   { id: 'chicken-games-6', title: 'Chicken Route', category: 'CHICKEN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/turbo/tbg_chickenroute.webp', imageHint: 'farm game' },
   // FUN GAMES
-  { id: 'fun-games-1', title: 'Lucky K', category: 'FUN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/mac88/lk1.webp', imageHint: 'lucky game' },
-  { id: 'fun-games-2', title: 'Fun Game 2', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun2/400/300', imageHint: 'arcade game' },
-  { id: 'fun-games-3', title: 'Fun Game 3', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun3/400/300', imageHint: 'arcade game' },
-  { id: 'fun-games-4', title: 'Fun Game 4', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun4/400/300', imageHint: 'arcade game' },
-  { id: 'fun-games-5', title: 'Fun Game 5', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun5/400/300', imageHint: 'arcade game' },
-  { id: 'fun-games-6', title: 'Fun Game 6', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun6/400/300', imageHint: 'arcade game' },
-  { id: 'fun-games-7', title: 'Fun Game 7', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun7/400/300', imageHint: 'arcade game' },
-  { id: 'fun-games-8', title: 'Fun Game 8', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun8/400/300', imageHint: 'arcade game' },
-  { id: 'fun-games-9', title: 'Fun Game 9', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun9/400/300', imageHint: 'arcade game' },
-  { id: 'fun-games-10', title: 'Fun Game 10', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun10/400/300', imageHint: 'arcade game' },
+  { id: 'fun-games-1', title: 'Amar Akbar Anthony', category: 'FUN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/mac88/amar_akbar_anthony.webp', imageHint: 'card game' },
+  { id: 'fun-games-2', title: '3 Card Judgement', category: 'FUN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/mac88/3cj.webp', imageHint: 'card game' },
+  { id: 'fun-games-3', title: 'Queen', category: 'FUN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/mac88/queen.webp', imageHint: 'card game' },
+  { id: 'fun-games-4', title: 'Race 20-20', category: 'FUN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/mac88/race_20.webp', imageHint: 'racing game' },
+  { id: 'fun-games-5', title: 'Casino War', category: 'FUN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/mac88/casino_war.webp', imageHint: 'card game' },
+  { id: 'fun-games-6', title: 'Worli Matka', category: 'FUN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/mac88/worli_matka.webp', imageHint: 'number game' },
+  { id: 'fun-games-7', title: 'Trio', category: 'FUN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/mac88/trio.webp', imageHint: 'card game' },
+  { id: 'fun-games-8', title: 'Bollywood Casino', category: 'FUN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/mac88/bollywood_casino.webp', imageHint: 'casino game' },
+  { id: 'fun-games-9', title: '10 Ka Dum', category: 'FUN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/mac88/10kadum.webp', imageHint: 'number game' },
+  { id: 'fun-games-10', title: '1 Card 20-20', category: 'FUN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/mac88/1_card_20_20.webp', imageHint: 'card game' },
+  { id: 'fun-games-11', title: '1 Card 1 Day', category: 'FUN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/mac88/1c1d.webp', imageHint: 'card game' },
+  { id: 'fun-games-12', title: 'Race 17', category: 'FUN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/mac88/race_17.webp', imageHint: 'racing game' },
   // CRASH
   { id: 'crash-1', title: 'Crash', category: 'CRASH', imageUrl: 'https://picsum.photos/seed/crash1/400/300', imageHint: 'crash game' },
   // MINES
@@ -392,6 +394,3 @@ const CasinoPage = () => {
 };
 
 export default CasinoPage;
-
-    
-    
