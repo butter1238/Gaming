@@ -30,7 +30,7 @@ const casinoCategories = [
 const casinoGames = [
   // Dragon Tiger
   { id: 'dt-1', title: 'Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac88/dt_mac88.webp', imageHint: 'dragon tiger card game' },
-  { id: 'dt-2', title: 'Dragon Tiger Lion', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac88/dtl_mac88.webp', imageHint: 'dragon tiger lion game' },
+  { id: 'dt-2', title: 'Dragon Tiger Lion', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac88/dtl_20_20.webp', imageHint: 'dragon tiger lion game' },
   { id: 'dt-3', title: 'Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac88/oneday_dt_mac88.webp', imageHint: '1day dragon tiger' },
   { id: 'dt-4', title: 'Dragon Tiger 2', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac88/dt2_mac88.webp', imageHint: 'dragon tiger 2 game' },
   { id: 'dt-5', title: '20-20 DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://cdn.dreamdelhi.com/mac88/2020_dtl_mac88.webp', imageHint: 'virtual dtl game' },
