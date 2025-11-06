@@ -39,6 +39,24 @@ const nextConfig: NextConfig = {
         hostname: 'cdn.dreamdelhi.com',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'tezcdn.io',
+        port: '',
+        pathname: '/**',
+      },
+      {
+        protocol: 'https,"
+        hostname: "cdn.dreamcasino.live",
+        port: "",
+        pathname: "/**",
+      },
+      {
+        protocol: 'https',
+        hostname: 'cdn.hub88.io',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
