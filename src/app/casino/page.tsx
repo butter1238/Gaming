@@ -15,17 +15,27 @@ import { useState, useRef } from 'react';
 import { Card, CardContent } from '@/components/ui/card';
 
 const casinoCategories = [
-  { name: 'DRAGON TIGER', icon: '/icons/dragon-tiger.svg' },
-  { name: 'BACCARAT', icon: '/icons/baccarat.svg' },
-  { name: 'SICBO', icon: '/icons/sicbo.svg' },
-  { name: 'ROULETTE', icon: '/icons/roulette.svg' },
-  { name: 'POKER', icon: '/icons/poker.svg' },
-  { name: 'LUCKY7', icon: '/icons/lucky7.svg' },
-  { name: 'ANDARBAHAR', icon: '/icons/andarbahar.svg' },
-  { name: 'TEENPATTI', icon: '/icons/teenpatti.svg' },
-  { name: '32CARDS', icon: '/icons/32cards.svg' },
-  { name: 'OTHERS', icon: '/icons/others.svg' },
-  { name: 'LOTTERY', icon: '/icons/lottery.svg' },
+    { name: 'CRICKETWAR', icon: '/icons/cricketwar.svg' },
+    { name: 'HI LOW', icon: '/icons/hilow.svg' },
+    { name: 'SLOTS', icon: '/icons/slots.svg' },
+    { name: 'AVIATOR', icon: '/icons/aviator.svg' },
+    { name: 'COLOR PREDICTION', icon: '/icons/color-prediction.svg' },
+    { name: 'CHICKEN GAMES', icon: '/icons/chicken-games.svg' },
+    { name: 'FUN GAMES', icon: '/icons/fun-games.svg' },
+    { name: 'CRASH', icon: '/icons/crash.svg' },
+    { name: 'MINES', icon: '/icons/mines.svg' },
+    { name: 'LIVE GAME SHOW', icon: '/icons/live-game-show.svg' },
+    { name: 'DRAGON TIGER', icon: '/icons/dragon-tiger.svg' },
+    { name: 'BACCARAT', icon: '/icons/baccarat.svg' },
+    { name: 'SICBO', icon: '/icons/sicbo.svg' },
+    { name: 'ROULETTE', icon: '/icons/roulette.svg' },
+    { name: 'POKER', icon: '/icons/poker.svg' },
+    { name: 'LUCKY7', icon: '/icons/lucky7.svg' },
+    { name: 'ANDARBAHAR', icon: '/icons/andarbahar.svg' },
+    { name: 'TEENPATTI', icon: '/icons/teenpatti.svg' },
+    { name: '32CARDS', icon: '/icons/32cards.svg' },
+    { name: 'OTHERS', icon: '/icons/others.svg' },
+    { name: 'LOTTERY', icon: '/icons/lottery.svg' },
 ];
 
 const casinoGames = [
@@ -148,10 +158,21 @@ const casinoGames = [
   { id: 'lottery-3', title: 'Speed Lottery', category: 'LOTTERY', virtual: true, imageUrl: 'https://cdn.dreamcasino.live/kingmaker/jhandimunda.webp', imageHint: 'speed lottery' },
   { id: 'lottery-4', title: 'Keno', category: 'LOTTERY', imageUrl: 'https://cdn.dreamcasino.live/kingmaker/cointoss.webp', imageHint: 'keno game' },
   { id: 'lottery-5', title: 'Bingo', category: 'LOTTERY', imageUrl: 'https://cdn.dreamdelhi.com/eeai/109_zaTa9P.webp', imageHint: 'bingo game' },
+  // New Categories from Screenshot
+  { id: 'cricketwar-1', title: 'Cricket War', category: 'CRICKETWAR', imageUrl: 'https://picsum.photos/seed/cricketwar1/400/300', imageHint: 'cricket cards' },
+  { id: 'hilow-1', title: 'Hi Low', category: 'HI LOW', imageUrl: 'https://picsum.photos/seed/hilow1/400/300', imageHint: 'high low' },
+  { id: 'slots-1', title: 'Super Slots', category: 'SLOTS', imageUrl: 'https://picsum.photos/seed/slots1/400/300', imageHint: 'slot machine' },
+  { id: 'aviator-1', title: 'Aviator', category: 'AVIATOR', imageUrl: 'https://picsum.photos/seed/aviator1/400/300', imageHint: 'plane game' },
+  { id: 'color-prediction-1', title: 'Color Prediction', category: 'COLOR PREDICTION', imageUrl: 'https://picsum.photos/seed/color1/400/300', imageHint: 'color wheel' },
+  { id: 'chicken-games-1', title: 'Chicken Game', category: 'CHICKEN GAMES', imageUrl: 'https://picsum.photos/seed/chicken1/400/300', imageHint: 'farm game' },
+  { id: 'fun-games-1', title: 'Fun Game', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun1/400/300', imageHint: 'arcade game' },
+  { id: 'crash-1', title: 'Crash', category: 'CRASH', imageUrl: 'https://picsum.photos/seed/crash1/400/300', imageHint: 'crash game' },
+  { id: 'mines-1', title: 'Mines', category: 'MINES', imageUrl: 'https://picsum.photos/seed/mines1/400/300', imageHint: 'bomb game' },
+  { id: 'live-game-show-1', title: 'Live Show', category: 'LIVE GAME SHOW', imageUrl: 'https://picsum.photos/seed/show1/400/300', imageHint: 'game show' },
 ];
 
 const CasinoPage = () => {
-  const [activeCategory, setActiveCategory] = useState('DRAGON TIGER');
+  const [activeCategory, setActiveCategory] = useState('CRICKETWAR');
   const [activeFilter, setActiveFilter] = useState('ALL'); // ALL, LIVE, VIRTUAL
   const categoryScrollRef = useRef<HTMLDivElement>(null);
 
@@ -220,7 +241,7 @@ const CasinoPage = () => {
                   <Button
                     key={category.name}
                     variant="ghost"
-                    className={`flex items-center gap-2 p-2 h-auto hover:bg-slate-700 ${
+                    className={`flex flex-col items-center justify-center gap-2 p-2 h-auto hover:bg-slate-700 ${
                       activeCategory === category.name ? 'border-b-2 border-red-500 rounded-none' : ''
                     }`}
                     onClick={() => setActiveCategory(category.name)}
