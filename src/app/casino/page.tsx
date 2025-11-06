@@ -220,7 +220,16 @@ const casinoGames = [
   { id: 'chicken-games-5', title: 'SV388 Cockfight', category: 'CHICKEN GAMES', imageUrl: 'https://cdn.dreamcasino.live/awc_aesexy/sv388_cockfight.webp', imageHint: 'farm game' },
   { id: 'chicken-games-6', title: 'Chicken Route', category: 'CHICKEN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/turbo/tbg_chickenroute.webp', imageHint: 'farm game' },
   // FUN GAMES
-  { id: 'fun-games-1', title: 'Fun Game', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun1/400/300', imageHint: 'arcade game' },
+  { id: 'fun-games-1', title: 'Lucky K', category: 'FUN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/mac88/lk1.webp', imageHint: 'lucky game' },
+  { id: 'fun-games-2', title: 'Fun Game 2', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun2/400/300', imageHint: 'arcade game' },
+  { id: 'fun-games-3', title: 'Fun Game 3', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun3/400/300', imageHint: 'arcade game' },
+  { id: 'fun-games-4', title: 'Fun Game 4', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun4/400/300', imageHint: 'arcade game' },
+  { id: 'fun-games-5', title: 'Fun Game 5', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun5/400/300', imageHint: 'arcade game' },
+  { id: 'fun-games-6', title: 'Fun Game 6', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun6/400/300', imageHint: 'arcade game' },
+  { id: 'fun-games-7', title: 'Fun Game 7', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun7/400/300', imageHint: 'arcade game' },
+  { id: 'fun-games-8', title: 'Fun Game 8', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun8/400/300', imageHint: 'arcade game' },
+  { id: 'fun-games-9', title: 'Fun Game 9', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun9/400/300', imageHint: 'arcade game' },
+  { id: 'fun-games-10', title: 'Fun Game 10', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun10/400/300', imageHint: 'arcade game' },
   // CRASH
   { id: 'crash-1', title: 'Crash', category: 'CRASH', imageUrl: 'https://picsum.photos/seed/crash1/400/300', imageHint: 'crash game' },
   // MINES
@@ -384,4 +393,5 @@ const CasinoPage = () => {
 
 export default CasinoPage;
 
+    
     
