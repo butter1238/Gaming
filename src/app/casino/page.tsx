@@ -192,7 +192,19 @@ const casinoGames = [
   { id: 'slots-14', title: 'Catanza', category: 'SLOTS', imageUrl: 'https://cdn.dreamdelhi.com/turbo/catanza.webp', imageHint: 'slot machine' },
   { id: 'slots-15', title: 'Bayraktar', category: 'SLOTS', imageUrl: 'https://cdn.dreamdelhi.com/dc/tbg_bayraktar.jpg', imageHint: 'slot machine' },
   // AVIATOR
-  { id: 'aviator-1', title: 'Aviator', category: 'AVIATOR', imageUrl: 'https://picsum.photos/seed/aviator1/400/300', imageHint: 'plane game' },
+  { id: 'aviator-1', title: 'Naughty Button', category: 'AVIATOR', imageUrl: 'https://cdn.mac88.com/mac88/naughtybutton.webp', imageHint: 'plane game' },
+  { id: 'aviator-2', title: 'Crashman', category: 'AVIATOR', imageUrl: 'https://cdn.mac88.com/mac88/crashman.webp', imageHint: 'plane game' },
+  { id: 'aviator-3', title: 'Plane Crash', category: 'AVIATOR', imageUrl: 'https://cdn.mac88.com/mac88/planecrash.webp', imageHint: 'plane game' },
+  { id: 'aviator-4', title: 'Aviator X2', category: 'AVIATOR', imageUrl: 'https://cdn.dreamdelhi.com/mac88/aviatorx2.webp', imageHint: 'plane game' },
+  { id: 'aviator-5', title: 'JetX', category: 'AVIATOR', imageUrl: 'https://cdn.dreamdelhi.com/mac88/jetxt.webp', imageHint: 'plane game' },
+  { id: 'aviator-6', title: 'Skyfall', category: 'AVIATOR', imageUrl: 'https://cdn.mac88.com/mac88/skyfall.webp', imageHint: 'plane game' },
+  { id: 'aviator-7', title: 'SBE Aviator', category: 'AVIATOR', imageUrl: 'https://cdn.hub88.io/spribe/sbe_aviator1.jpg', imageHint: 'plane game' },
+  { id: 'aviator-8', title: 'Crash X Football', category: 'AVIATOR', imageUrl: 'https://cdn.dreamdelhi.com/dc/tbg_crashxfootballeditionpng.png', imageHint: 'plane game' },
+  { id: 'aviator-9', title: 'Aero', category: 'AVIATOR', imageUrl: 'https://cdn.dreamdelhi.com/dc/tbg_aero.jpg', imageHint: 'plane game' },
+  { id: 'aviator-10', title: 'Monk88 Aviator', category: 'AVIATOR', imageUrl: 'https://cdn.dreamdelhi.com/monk88/aviator.webp', imageHint: 'plane game' },
+  { id: 'aviator-11', title: 'Aviabet', category: 'AVIATOR', imageUrl: 'https://cdn.dreamdelhi.com/pascal/pascal_aviabet.webp', imageHint: 'plane game' },
+  { id: 'aviator-12', title: 'Pilot Cup', category: 'AVIATOR', imageUrl: 'https://cdn.hub88.io/gamzix/gmx_pilotcup.jpg', imageHint: 'plane game' },
+  { id: 'aviator-13', title: 'Pilot', category: 'AVIATOR', imageUrl: 'https://cdn.hub88.io/gamzix/gmx_pilot.jpg', imageHint: 'plane game' },
   // COLOR PREDICTION
   { id: 'color-prediction-1', title: 'Color Prediction', category: 'COLOR PREDICTION', imageUrl: 'https://picsum.photos/seed/color1/400/300', imageHint: 'color wheel' },
   // CHICKEN GAMES
