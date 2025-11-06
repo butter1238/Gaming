@@ -206,7 +206,12 @@ const casinoGames = [
   { id: 'aviator-12', title: 'Pilot Cup', category: 'AVIATOR', imageUrl: 'https://cdn.hub88.io/gamzix/gmx_pilotcup.jpg', imageHint: 'plane game' },
   { id: 'aviator-13', title: 'Pilot', category: 'AVIATOR', imageUrl: 'https://cdn.hub88.io/gamzix/gmx_pilot.jpg', imageHint: 'plane game' },
   // COLOR PREDICTION
-  { id: 'color-prediction-1', title: 'Color Prediction', category: 'COLOR PREDICTION', imageUrl: 'https://picsum.photos/seed/color1/400/300', imageHint: 'color wheel' },
+  { id: 'color-prediction-1', title: 'Color Game', category: 'COLOR PREDICTION', imageUrl: 'https://cdn.dreamdelhi.com/color_game.webp', imageHint: 'color wheel' },
+  { id: 'color-prediction-2', title: 'SD Lotto', category: 'COLOR PREDICTION', imageUrl: 'https://cdn.dreamdelhi.com/monk88/sd_lotto.webp', imageHint: 'lotto game' },
+  { id: 'color-prediction-3', title: '3K Lotre', category: 'COLOR PREDICTION', imageUrl: 'https://cdn.dreamdelhi.com/monk88/3k_lotre.webp', imageHint: 'lottery game' },
+  { id: 'color-prediction-4', title: 'Color Game Mac88', category: 'COLOR PREDICTION', imageUrl: 'https://cdn.dreamdelhi.com/mac88/colorgame.webp', imageHint: 'color game' },
+  { id: 'color-prediction-5', title: 'Pick 3', category: 'COLOR PREDICTION', imageUrl: 'https://cdn.mac88.com/mac88/pick3.webp', imageHint: 'number game' },
+  { id: 'color-prediction-6', title: 'Jalwa Color Game', category: 'COLOR PREDICTION', imageUrl: 'https://cdn.mac88.com/mac88/jalwacolorgame.webp', imageHint: 'color game' },
   // CHICKEN GAMES
   { id: 'chicken-games-1', title: 'Chicken Game', category: 'CHICKEN GAMES', imageUrl: 'https://picsum.photos/seed/chicken1/400/300', imageHint: 'farm game' },
   // FUN GAMES
@@ -373,3 +378,5 @@ const CasinoPage = () => {
 };
 
 export default CasinoPage;
+
+    
