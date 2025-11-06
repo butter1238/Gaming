@@ -46,16 +46,16 @@ const casinoGames = [
   { id: 'dt-15', title: 'Dragon Tiger Da Sorte', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/ezugi/dt_da_sorte.webp', imageHint: 'fantasy casino' },
   { id: 'dt-16', title: 'Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://tezcdn.io/thumbs/vivo_281.png', imageHint: 'royal flush' },
   // Baccarat
-  { id: 'baccarat-1', title: 'Baccarat', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat1/400/300', imageHint: 'baccarat casino' },
-  { id: 'baccarat-2', title: 'Baccarat 2', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat2/400/300', imageHint: 'baccarat table' },
-  { id: 'baccarat-3', title: 'Live Baccarat', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat3/400/300', imageHint: 'baccarat live' },
-  { id: 'baccarat-4', title: 'Speed Baccarat', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat4/400/300', imageHint: 'baccarat speed' },
-  { id: 'baccarat-5', title: 'No Commission Baccarat', category: 'BACCARAT', virtual: true, imageUrl: 'https://picsum.photos/seed/baccarat5/400/300', imageHint: 'baccarat game' },
-  { id: 'baccarat-6', title: 'Baccarat Squeeze', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat6/400/300', imageHint: 'baccarat squeeze' },
-  { id: 'baccarat-7', title: 'VIP Baccarat', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat7/400/300', imageHint: 'baccarat vip' },
-  { id: 'baccarat-8', title: 'Mini Baccarat', category: 'BACCARAT', virtual: true, imageUrl: 'https://picsum.photos/seed/baccarat8/400/300', imageHint: 'baccarat mini' },
-  { id: 'baccarat-9', title: 'Baccarat Deluxe', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat9/400/300', imageHint: 'baccarat deluxe' },
-  { id: 'baccarat-10', title: 'Golden Baccarat', category: 'BACCARAT', imageUrl: 'https://picsum.photos/seed/baccarat10/400/300', imageHint: 'baccarat gold' },
+  { id: 'baccarat-1', title: 'Baccarat', category: 'BACCARAT', imageUrl: 'https://cdn.dreamdelhi.com/mac88/baccarat_mac88.webp', imageHint: 'baccarat casino' },
+  { id: 'baccarat-2', title: 'Baccarat 2', category: 'BACCARAT', imageUrl: 'https://cdn.dreamdelhi.com/mac88/29b.webp', imageHint: 'baccarat table' },
+  { id: 'baccarat-3', title: 'Live Baccarat', category: 'BACCARAT', imageUrl: 'https://cdn.dreamdelhi.com/mac88/vr_29b.webp', imageHint: 'baccarat live' },
+  { id: 'baccarat-4', title: 'Speed Baccarat', category: 'BACCARAT', imageUrl: 'https://cdn.dreamdelhi.com/macexcite/baccarat.webp', imageHint: 'baccarat speed' },
+  { id: 'baccarat-5', title: 'No Commission Baccarat', category: 'BACCARAT', virtual: true, imageUrl: 'https://cdn.dreamdelhi.com/macexcite/29b.webp', imageHint: 'baccarat game' },
+  { id: 'baccarat-6', title: 'Baccarat Squeeze', category: 'BACCARAT', imageUrl: 'https://cdn.dreamdelhi.com/dc/hindi_speed_baccarat.webp', imageHint: 'baccarat squeeze' },
+  { id: 'baccarat-7', title: 'VIP Baccarat', category: 'BACCARAT', imageUrl: 'https://cdn.dreamdelhi.com/dc/evo_hindi_speed_baccarat_b.webp', imageHint: 'baccarat vip' },
+  { id: 'baccarat-8', title: 'Mini Baccarat', category: 'BACCARAT', virtual: true, imageUrl: 'https://cdn.dreamdelhi.com/evolution/always8baccarat.png', imageHint: 'baccarat mini' },
+  { id: 'baccarat-9', title: 'Baccarat Deluxe', category: 'BACCARAT', imageUrl: 'https://cdn.dreamcasino.live/evo_prosperity_tree_baccarat/thumb.webp', imageHint: 'baccarat deluxe' },
+  { id: 'baccarat-10', title: 'Golden Baccarat', category: 'BACCARAT', imageUrl: 'https://cdn.dreamcasino.live/evo_xxxtreme_lightning_baccarat/thumb.webp', imageHint: 'baccarat gold' },
   // Sicbo
   { id: 'sicbo-1', title: 'Sic-Bo', category: 'SICBO', imageUrl: 'https://picsum.photos/seed/dice1/400/300', imageHint: 'dice craps' },
   { id: 'sicbo-2', title: 'Super Sic Bo', category: 'SICBO', imageUrl: 'https://picsum.photos/seed/dice2/400/300', imageHint: 'dice game' },
@@ -296,5 +296,3 @@ const CasinoPage = () => {
 };
 
 export default CasinoPage;
-
-    
