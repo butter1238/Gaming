@@ -1,3 +1,4 @@
+
 'use client';
 
 import {
@@ -32,11 +33,11 @@ const casinoGames = [
   { id: 'dt-1', title: 'Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac88/dt_mac88.webp', imageHint: 'dragon tiger card game' },
   { id: 'dt-2', title: 'Dragon Tiger Lion', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac88/dtl_20_20.webp', imageHint: 'dragon tiger lion game' },
   { id: 'dt-3', title: 'Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac88/dt_1day.webp', imageHint: '1day dragon tiger' },
-  { id: 'dt-4', title: 'Dragon Tiger 2', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac88/dt2_mac88.webp', imageHint: 'dragon tiger 2 game' },
-  { id: 'dt-5', title: '20-20 DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://cdn.dreamdelhi.com/mac88/2020_dtl_mac88.webp', imageHint: 'virtual dtl game' },
-  { id: 'dt-6', title: 'Dragon Tiger', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://cdn.dreamdelhi.com/mac88/virtual_dt_mac88.webp', imageHint: 'virtual dragon tiger' },
-  { id: 'dt-7', title: 'Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac_excite/dt_excite.webp', imageHint: 'dragon tiger excite' },
-  { id: 'dt-8', title: 'Dragon Tiger Lion', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/mac_excite/dtl_excite.webp', imageHint: 'dragon tiger lion excite' },
+  { id: 'dt-4', title: 'Dragon Tiger 2', category: 'DRAGON TIGER', imageUrl: 'https://tezcdn.io/casino/mac88-500*299/blue/dt2.webp', imageHint: 'dragon tiger 2 game' },
+  { id: 'dt-5', title: '20-20 DTL', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://cdn.dreamdelhi.com/mac88/vr_2020_dtl.webp', imageHint: 'virtual dtl game' },
+  { id: 'dt-6', title: 'Dragon Tiger', category: 'DRAGON TIGER', virtual: true, imageUrl: 'https://cdn.dreamdelhi.com/mac88/vr_dragontiger.webp', imageHint: 'virtual dragon tiger' },
+  { id: 'dt-7', title: 'Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/macexcite/dt.webp', imageHint: 'dragon tiger excite' },
+  { id: 'dt-8', title: 'Dragon Tiger Lion', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/macexcite/dtl.webp', imageHint: 'dragon tiger lion excite' },
   { id: 'dt-9', title: 'Dragon Tiger One Day', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/macexcite/dt1d.webp', imageHint: 'betting game' },
   { id: 'dt-10', title: 'Dragon Tiger 2', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/macexcite/dt2.webp', imageHint: 'poker game' },
   { id: 'dt-11', title: 'Lightning Dragon Tiger', category: 'DRAGON TIGER', imageUrl: 'https://cdn.dreamdelhi.com/dc/lightning_dragon_tiger.webp', imageHint: 'electric casino' },
@@ -112,16 +113,16 @@ const casinoGames = [
   { id: 'andarbahar-9', title: 'Andar Bahar Supreme', category: 'ANDARBAHAR', imageUrl: 'https://cdn.dreamdelhi.com/mac88/andar_bahar.webp', imageHint: 'supreme cards' },
   { id: 'andarbahar-10', title: 'Andar Bahar Deluxe', category: 'ANDARBAHAR', imageUrl: 'https://cdn.dreamdelhi.com/mac88/ab50.webp', imageHint: 'deluxe cards' },
   // Teenpatti
-  { id: 'teenpatti-1', title: 'Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti1/400/300', imageHint: 'teen patti' },
-  { id: 'teenpatti-2', title: 'Live Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti2/400/300', imageHint: 'live teen' },
-  { id: 'teenpatti-3', title: '20-20 Teen Patti', category: 'TEENPATTI', virtual: true, imageUrl: 'https://picsum.photos/seed/teenpatti3/400/300', imageHint: '20 20 teen' },
-  { id: 'teenpatti-4', title: 'Teen Patti Pro', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti4/400/300', imageHint: 'pro teen' },
-  { id: 'teenpatti-5', title: 'One Day Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti5/400/300', imageHint: 'one day' },
-  { id: 'teenpatti-6', title: 'Bet on Teen Patti', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti6/400/300', imageHint: 'bet on' },
-  { id: 'teenpatti-7', title: 'Teen Patti Face Off', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti7/400/300', imageHint: 'face off' },
-  { id: 'teenpatti-8', title: 'Open Teen Patti', category: 'TEENPATTI', virtual: true, imageUrl: 'https://picsum.photos/seed/teenpatti8/400/300', imageHint: 'open teen' },
-  { id: 'teenpatti-9', title: 'Teen Patti Saloon', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti9/400/300', imageHint: 'saloon teen' },
-  { id: 'teenpatti-10', title: 'Teen Patti Deluxe', category: 'TEENPATTI', imageUrl: 'https://picsum.photos/seed/teenpatti10/400/300', imageHint: 'deluxe teen' },
+  { id: 'teenpatti-1', title: 'Teen Patti', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/tp1d.webp', imageHint: 'teen patti' },
+  { id: 'teenpatti-2', title: 'Live Teen Patti', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/teenpatti_test.webp', imageHint: 'live teen' },
+  { id: 'teenpatti-3', title: '20-20 Teen Patti', category: 'TEENPATTI', virtual: true, imageUrl: 'https://cdn.dreamdelhi.com/mac88/2_cards_teenpatti.webp', imageHint: '20 20 teen' },
+  { id: 'teenpatti-4', title: 'Teen Patti Pro', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/muflis_teenpati.webp', imageHint: 'pro teen' },
+  { id: 'teenpatti-5', title: 'One Day Teen Patti', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/20_20_teenpatti.webp', imageHint: 'one day' },
+  { id: 'teenpatti-6', title: 'Bet on Teen Patti', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/2_card_tp.webp', imageHint: 'bet on' },
+  { id: 'teenpatti-7', title: 'Teen Patti Face Off', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/open_teen_patti.webp', imageHint: 'face off' },
+  { id: 'teenpatti-8', title: 'Open Teen Patti', category: 'TEENPATTI', virtual: true, imageUrl: 'https://cdn.dreamdelhi.com/mac88/mtp.webp', imageHint: 'open teen' },
+  { id: 'teenpatti-9', title: 'Teen Patti Saloon', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/itp.webp', imageHint: 'saloon teen' },
+  { id: 'teenpatti-10', title: 'Teen Patti Deluxe', category: 'TEENPATTI', imageUrl: 'https://cdn.dreamdelhi.com/mac88/itp.webp', imageHint: 'deluxe teen' },
   // 32Cards
   { id: '32cards-1', title: '32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards1/400/300', imageHint: 'cards game' },
   { id: '32cards-2', title: 'Live 32 Cards', category: '32CARDS', imageUrl: 'https://picsum.photos/seed/32cards2/400/300', imageHint: 'live cards' },
@@ -296,3 +297,5 @@ const CasinoPage = () => {
 };
 
 export default CasinoPage;
+
+    
