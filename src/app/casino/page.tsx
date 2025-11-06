@@ -213,7 +213,12 @@ const casinoGames = [
   { id: 'color-prediction-5', title: 'Pick 3', category: 'COLOR PREDICTION', imageUrl: 'https://cdn.mac88.com/mac88/pick3.webp', imageHint: 'number game' },
   { id: 'color-prediction-6', title: 'Jalwa Color Game', category: 'COLOR PREDICTION', imageUrl: 'https://cdn.mac88.com/mac88/jalwacolorgame.webp', imageHint: 'color game' },
   // CHICKEN GAMES
-  { id: 'chicken-games-1', title: 'Chicken Game', category: 'CHICKEN GAMES', imageUrl: 'https://picsum.photos/seed/chicken1/400/300', imageHint: 'farm game' },
+  { id: 'chicken-games-1', title: 'Chicken Road Cross 2', category: 'CHICKEN GAMES', imageUrl: 'https://cdn.mac88.com/mac88/chicken_road_cross2.webp', imageHint: 'farm game' },
+  { id: 'chicken-games-2', title: 'Chicky Road Cross', category: 'CHICKEN GAMES', imageUrl: 'https://cdn.mac88.com/mac88/chickyroadcross.webp', imageHint: 'farm game' },
+  { id: 'chicken-games-3', title: 'Chicken X', category: 'CHICKEN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/dc2/mig_chicken_x.webp', imageHint: 'farm game' },
+  { id: 'chicken-games-4', title: 'Uncrossable Rush', category: 'CHICKEN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/dc2/evp_uncrossablerush.webp', imageHint: 'farm game' },
+  { id: 'chicken-games-5', title: 'SV388 Cockfight', category: 'CHICKEN GAMES', imageUrl: 'https://cdn.dreamcasino.live/awc_aesexy/sv388_cockfight.webp', imageHint: 'farm game' },
+  { id: 'chicken-games-6', title: 'Chicken Route', category: 'CHICKEN GAMES', imageUrl: 'https://cdn.dreamdelhi.com/turbo/tbg_chickenroute.webp', imageHint: 'farm game' },
   // FUN GAMES
   { id: 'fun-games-1', title: 'Fun Game', category: 'FUN GAMES', imageUrl: 'https://picsum.photos/seed/fun1/400/300', imageHint: 'arcade game' },
   // CRASH
