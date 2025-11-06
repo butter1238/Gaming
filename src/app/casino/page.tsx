@@ -264,21 +264,18 @@ const casinoGames = [
   { id: 'mines-7', title: 'SBE Mines', category: 'MINES', imageUrl: 'https://cdn.dreamcasino.live/sbe_mines.webp', imageHint: 'bomb game' },
   { id: 'mines-8', title: 'Minesweeper', category: 'MINES', imageUrl: 'https://cdn.dreamcasino.live/kingmaker/minesweeper.webp', imageHint: 'bomb game' },
   // LIVE GAME SHOW
-  { id: 'live-game-show-1', title: 'Dream Wheel', category: 'LIVE GAME SHOW', imageUrl: 'https://cdn.dreamdelhi.com/mac88/dw.webp', imageHint: 'game show wheel' },
-  { id: 'live-game-show-2', title: 'Dream Wheel Excite', category: 'LIVE GAME SHOW', imageUrl: 'https://cdn.dreamdelhi.com/macexcite/dw.webp', imageHint: 'game show excite' },
-  { id: 'live-game-show-3', title: 'Live Monopoly', category: 'LIVE GAME SHOW', imageUrl: 'https://images.unsplash.com/photo-1599409333940-2f3b9a0a1f9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaXZlJTIwbW9ub3BvbHl8ZW58MHx8fHwxNzYxOTA2NDM0fDA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'live monopoly' },
-  { id: 'live-game-show-4', title: 'Crazy Time', category: 'LIVE GAME SHOW', imageUrl: 'https://images.unsplash.com/photo-1598501479173-19a9a3528b1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmF6eSUyMHRpbWV8ZW58MHx8fHwxNzYxOTA2NDM0fDA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'crazy time' },
-  { id: 'live-game-show-5', title: 'Deal or No Deal Live', category: 'LIVE GAME SHOW', imageUrl: 'https://images.unsplash.com/photo-1610465225102-af5788c03730?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZWFsJTIwb3IlMjBubyUyMGRlYWx8ZW58MHx8fHwxNzYxOTA2NDM0fDA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'deal no deal' },
-  { id: 'live-game-show-6', title: 'Gonzo\'s Treasure Hunt', category: 'LIVE GAME SHOW', imageUrl: 'https://images.unsplash.com/photo-1612036782180-6f0b6b4b4b0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnb256byUyMHRyZWFzdXJlfGVufDB8fHx8MTc2MTkwNjQzNHww&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'gonzo treasure' },
-  { id: 'live-game-show-7', title: 'Mega Ball', category: 'LIVE GAME SHOW', imageUrl: 'https://images.unsplash.com/photo-1601138899813-6b356d435e1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWdhJTIwYmFsbHxlbnwwfHx8fDE3NjE5MDY0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'mega ball' },
-  { id: 'live-game-show-8', title: 'Football Studio', category: 'LIVE GAME SHOW', imageUrl: 'https://images.unsplash.com/photo-1579952363873-27f3bade9f55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb290YmFsbCUyMHN0dWRpb3xlbnwwfHx8fDE3NjE5MDY0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'football studio' },
-  { id: 'live-game-show-9', title: 'Cash or Crash', category: 'LIVE GAME SHOW', imageUrl: 'https://images.unsplash.com/photo-1543286386-2e6593068625?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXNoJTIwY3Jhc2h8ZW58MHx8fHwxNzYxOTA2NDM1fDA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'cash crash' },
-  { id: 'live-game-show-10', title: 'Sweet Bonanza Candyland', category: 'LIVE GAME SHOW', imageUrl: 'https://images.unsplash.com/photo-1582056230554-080b533664d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYW5keSUyMGdhbWV8ZW58MHx8fHwxNzYxOTA2NDM1fDA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'sweet bonanza' },
-  { id: 'live-game-show-11', title: 'Adventures Beyond Wonderland', category: 'LIVE GAME SHOW', imageUrl: 'https://images.unsplash.com/photo-1524317325513-3315059e0a24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b25kZXJsYW5kJTIwYWR2ZW50dXJlfGVufDB8fHx8MTc2MTkwNjQzNXww&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'wonderland adventure' },
-  { id: 'live-game-show-12', title: 'Spin a Win', category: 'LIVE GAME SHOW', imageUrl: 'https://images.unsplash.com/photo-1559163499-413811443ab4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcml6ZSUyMHdoZWVsfGVufDB8fHx8MTc2MTkwNjQzNXww&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'spin win' },
-  { id: 'live-game-show-13', title: 'The Money Drop Live', category: 'LIVE GAME SHOW', imageUrl: 'https://images.unsplash.com/photo-1521997881072-01a613344687?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb25leSUyMGRyb3B8ZW58MHx8fHwxNzYxOTA2NDM1fDA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'money drop' },
-  { id: 'live-game-show-14', title: 'Boom City', category: 'LIVE GAME SHOW', imageUrl: 'https://images.unsplash.com/photo-1519638399535-1b036603ac77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib29tJTIwY2l0eXxlbnwwfHx8fDE3NjE5MDY0MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'boom city' },
-  { id: 'live-game-show-15', title: 'Mega Wheel', category: 'LIVE GAME SHOW', imageUrl: 'https://images.unsplash.com/photo-1607503144884-29337a6c9448?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWdhJTIwd2hlZWx8ZW58MHx8fHwxNzYxOTA2NDM2fDA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'mega wheel' },
+  { id: 'live-game-show-1', title: 'Amar Akbar Anthony', category: 'LIVE GAME SHOW', imageUrl: 'https://cdn.dreamdelhi.com/mac88/amar_akbar_anthony.webp', imageHint: 'card game' },
+  { id: 'live-game-show-2', title: '3 Card Judgement', category: 'LIVE GAME SHOW', imageUrl: 'https://cdn.dreamdelhi.com/mac88/3cj.webp', imageHint: 'card game' },
+  { id: 'live-game-show-3', title: 'Queen', category: 'LIVE GAME SHOW', imageUrl: 'https://cdn.dreamdelhi.com/mac88/queen.webp', imageHint: 'card game' },
+  { id: 'live-game-show-4', title: 'Race 20-20', category: 'LIVE GAME SHOW', imageUrl: 'https://cdn.dreamdelhi.com/mac88/race_20.webp', imageHint: 'racing game' },
+  { id: 'live-game-show-5', title: 'Casino War', category: 'LIVE GAME SHOW', imageUrl: 'https://cdn.dreamdelhi.com/mac88/casino_war.webp', imageHint: 'card game' },
+  { id: 'live-game-show-6', title: 'Worli Matka', category: 'LIVE GAME SHOW', imageUrl: 'https://cdn.dreamdelhi.com/mac88/worli_matka.webp', imageHint: 'number game' },
+  { id: 'live-game-show-7', title: 'Trio', category: 'LIVE GAME SHOW', imageUrl: 'https://cdn.dreamdelhi.com/mac88/trio.webp', imageHint: 'card game' },
+  { id: 'live-game-show-8', title: 'Bollywood Casino', category: 'LIVE GAME SHOW', imageUrl: 'https://cdn.dreamdelhi.com/mac88/bollywood_casino.webp', imageHint: 'casino game' },
+  { id: 'live-game-show-9', title: '10 Ka Dum', category: 'LIVE GAME SHOW', imageUrl: 'https://cdn.dreamdelhi.com/mac88/10kadum.webp', imageHint: 'number game' },
+  { id: 'live-game-show-10', title: '1 Card 20-20', category: 'LIVE GAME SHOW', imageUrl: 'https://cdn.dreamdelhi.com/mac88/1_card_20_20.webp', imageHint: 'card game' },
+  { id: 'live-game-show-11', title: '1 Card 1 Day', category: 'LIVE GAME SHOW', imageUrl: 'https://cdn.dreamdelhi.com/mac88/1c1d.webp', imageHint: 'card game' },
+  { id: 'live-game-show-12', title: 'Race 17', category: 'LIVE GAME SHOW', imageUrl: 'https://cdn.dreamdelhi.com/mac88/race_17.webp', imageHint: 'racing game' },
 ];
 
 const CasinoPage = () => {
@@ -435,3 +432,5 @@ const CasinoPage = () => {
 };
 
 export default CasinoPage;
+
+    
