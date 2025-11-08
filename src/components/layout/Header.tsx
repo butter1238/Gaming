@@ -89,9 +89,11 @@ const Header = () => {
             <Button variant="destructive" size="sm" className="h-8">
               Login With Demo ID <ArrowRight className="ml-1 h-4 w-4" />
             </Button>
-            <Button variant="secondary" size="sm" className="h-8 bg-blue-600 hover:bg-blue-700 text-white">
-              Admin <Shield className="ml-1 h-4 w-4" />
-            </Button>
+            <Link href="/admin">
+              <Button variant="secondary" size="sm" className="h-8 bg-blue-600 hover:bg-blue-700 text-white">
+                Admin <Shield className="ml-1 h-4 w-4" />
+              </Button>
+            </Link>
           </div>
         </div>
       </div>
