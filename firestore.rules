@@ -12,10 +12,6 @@
  * - /users/{userId}/transactions/{transactionId}: Stores transaction history.
  * - /menus/{menuId}/links/{linkId}: Stores navigation links for various menus.
  *
- * Key Security Decisions:
- * - User data is strictly private.
- * - Menu data is public and read-only for all users.
- * - Admin write access to menus is not yet implemented in these rules.
  */
 rules_version = '2';
 service cloud.firestore {
@@ -66,6 +62,15 @@ service cloud.firestore {
     match /menus/{menuId}/links/{linkId} {
       allow get, list: if true; // Everyone can read menu links.
       allow create, update, delete: if false; // No one can write yet.
+    }
+    
+    /**
+     * @description Publicly readable cricket events, writable only by authenticated users (admins).
+     * @path /cricket-events/{eventId}
+     */
+    match /cricket-events/{eventId} {
+      allow get, list: if true;
+      allow create, update, delete: if request.auth != null; // Only authenticated users can manage events
     }
   }
 }

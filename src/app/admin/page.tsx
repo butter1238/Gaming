@@ -2,17 +2,44 @@
 
 import { useEffect } from 'react';
 import { useAuth, useFirestore, useCollection, useMemoFirebase } from '@/firebase';
-import { addDoc } from 'firebase/firestore';
+import { addDoc, deleteDoc, doc } from 'firebase/firestore';
 import { signInAnonymously } from 'firebase/auth';
-import { collection, serverTimestamp } from 'firebase/firestore';
+import { collection, serverTimestamp, query, orderBy } from 'firebase/firestore';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import RightSidebar from '@/components/home/RightSidebar';
 import { ScrollArea } from '@/components/ui/scroll-area';
+import { Input } from '@/components/ui/input';
+import { useForm } from 'react-hook-form';
+import { zodResolver } from '@hookform/resolvers/zod';
+import { z } from 'zod';
+import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
+import { Checkbox } from '@/components/ui/checkbox';
+import { Trash } from 'lucide-react';
+
+const cricketEventSchema = z.object({
+  name: z.string().min(1, 'Event name is required.'),
+  status: z.string().min(1, 'Status is required.'),
+  time: z.string().optional(),
+  live: z.boolean().default(false),
+});
+
+type CricketEventForm = z.infer<typeof cricketEventSchema>;
+
 
 const AdminPage = () => {
   const firestore = useFirestore();
   const auth = useAuth();
+  
+  const form = useForm<CricketEventForm>({
+    resolver: zodResolver(cricketEventSchema),
+    defaultValues: {
+      name: '',
+      status: 'Upcoming',
+      time: '',
+      live: false,
+    },
+  });
 
   useEffect(() => {
     if (auth && !auth.currentUser) {
@@ -26,30 +53,45 @@ const AdminPage = () => {
   const usersCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'users') : null, [firestore]);
   const headerLinksCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'menus/header/links') : null, [firestore]);
   const sportsLinksCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'menus/sports/links') : null, [firestore]);
+  const cricketEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'cricket-events') : null, [firestore]);
+  
+  const cricketEventsQuery = useMemoFirebase(() => cricketEventsCollectionRef ? query(cricketEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [cricketEventsCollectionRef]);
 
   // Fetch collections
   const { data: users, isLoading: isLoadingUsers } = useCollection<{ id: string; username: string; email: string; }>(usersCollectionRef);
   const { data: headerLinks, isLoading: isLoadingHeader } = useCollection<{ label: string; href: string }>(headerLinksCollectionRef);
   const { data: sportsLinks, isLoading: isLoadingSports } = useCollection<{ name: string; href: string }>(sportsLinksCollectionRef);
-
+  const { data: cricketEvents, isLoading: isLoadingCricketEvents } = useCollection(cricketEventsQuery);
 
   const addTestUser = () => {
     if (!usersCollectionRef) return;
     const newUser = {
-      id: `user_${Date.now()}`,
       username: `testuser${Math.floor(Math.random() * 1000)}`,
       email: `test${Math.floor(Math.random() * 1000)}@example.com`,
       registrationDate: serverTimestamp(),
     };
     addDoc(usersCollectionRef, newUser).catch(console.error);
   };
+  
+  const handleAddCricketEvent = (values: CricketEventForm) => {
+    if (!cricketEventsCollectionRef) return;
+    
+    addDoc(cricketEventsCollectionRef, {
+      ...values,
+      icons: values.live ? ['play', 'f', 'b'] : [],
+      odds: ['-', '-', '-', '-', '-', '-'],
+      createdAt: serverTimestamp(),
+    }).then(() => {
+      form.reset();
+    }).catch(console.error);
+  };
+  
+  const handleDeleteCricketEvent = (eventId: string) => {
+    if (!firestore) return;
+    const eventDocRef = doc(firestore, 'cricket-events', eventId);
+    deleteDoc(eventDocRef).catch(console.error);
+  };
 
-  const sections = [
-    'cricket', 'football', 'tennis', 'casino', 'in-play', 'sports-book',
-    'baseball', 'basketball', 'binary', 'darts', 'futsal', 
-    'greyhound-racing', 'horse-racing', 'ice-hockey', 'kabaddi', 
-    'mixed-martial-arts', 'politics', 'rugby', 'table-tennis', 'volleyball'
-  ];
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-4">
@@ -134,18 +176,98 @@ const AdminPage = () => {
 
             <Card className="col-span-1 md:col-span-2 lg:col-span-3">
                 <CardHeader>
-                    <CardTitle>Website Sections</CardTitle>
+                    <CardTitle>Manage Cricket Events</CardTitle>
                 </CardHeader>
-                <CardContent>
-                     <ScrollArea className="h-72">
-                        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-                            {sections.map(section => (
-                                <div key={section} className="p-4 border rounded-md bg-muted text-center">
-                                    <p className="font-bold capitalize">{section.replace(/-/g, ' ')}</p>
-                                </div>
-                            ))}
-                        </div>
-                    </ScrollArea>
+                <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 className="font-bold mb-2">Add New Cricket Event</h4>
+                         <Form {...form}>
+                            <form onSubmit={form.handleSubmit(handleAddCricketEvent)} className="space-y-4">
+                                <FormField
+                                control={form.control}
+                                name="name"
+                                render={({ field }) => (
+                                    <FormItem>
+                                    <FormLabel>Event Name</FormLabel>
+                                    <FormControl>
+                                        <Input placeholder="e.g., Team A vs Team B" {...field} />
+                                    </FormControl>
+                                    <FormMessage />
+                                    </FormItem>
+                                )}
+                                />
+                                <FormField
+                                control={form.control}
+                                name="status"
+                                render={({ field }) => (
+                                    <FormItem>
+                                    <FormLabel>Status</FormLabel>
+                                    <FormControl>
+                                        <Input placeholder="e.g., In-Play or 11:00" {...field} />
+                                    </FormControl>
+                                    <FormMessage />
+                                    </FormItem>
+                                )}
+                                />
+                                <FormField
+                                control={form.control}
+                                name="time"
+                                render={({ field }) => (
+                                    <FormItem>
+                                    <FormLabel>Time (if In-Play)</FormLabel>
+                                    <FormControl>
+                                        <Input placeholder="e.g., 12:30" {...field} />
+                                    </FormControl>
+                                    <FormMessage />
+                                    </FormItem>
+                                )}
+                                />
+                                 <FormField
+                                    control={form.control}
+                                    name="live"
+                                    render={({ field }) => (
+                                        <FormItem className="flex flex-row items-start space-x-3 space-y-0 rounded-md border p-4">
+                                        <FormControl>
+                                            <Checkbox
+                                            checked={field.value}
+                                            onCheckedChange={field.onChange}
+                                            />
+                                        </FormControl>
+                                        <div className="space-y-1 leading-none">
+                                            <FormLabel>
+                                            Mark as Live Event
+                                            </FormLabel>
+                                        </div>
+                                        </FormItem>
+                                    )}
+                                    />
+                                <Button type="submit" disabled={!auth?.currentUser}>Add Event</Button>
+                            </form>
+                        </Form>
+                    </div>
+                     <div>
+                        <h4 className="font-bold mb-2">Current Cricket Events</h4>
+                         <ScrollArea className="h-96">
+                            {isLoadingCricketEvents && <p>Loading events...</p>}
+                            {cricketEvents && cricketEvents.length > 0 ? (
+                                <ul className="space-y-2 text-sm">
+                                    {cricketEvents.map((event) => (
+                                    <li key={event.id} className="border p-2 rounded-md bg-muted flex justify-between items-center">
+                                        <div>
+                                            <p><strong>{event.name}</strong></p>
+                                            <p>Status: {event.status} {event.live ? `(Live ${event.time})` : ''}</p>
+                                        </div>
+                                        <Button variant="destructive" size="icon" className="h-8 w-8" onClick={() => handleDeleteCricketEvent(event.id)}>
+                                            <Trash size={16} />
+                                        </Button>
+                                    </li>
+                                    ))}
+                                </ul>
+                            ) : (
+                                !isLoadingCricketEvents && <p>No cricket events found.</p>
+                            )}
+                         </ScrollArea>
+                    </div>
                 </CardContent>
             </Card>
           </div>

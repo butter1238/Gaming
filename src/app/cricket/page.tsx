@@ -1,3 +1,5 @@
+'use client';
+
 import {
   Carousel,
   CarouselContent,
@@ -19,222 +21,18 @@ import {
 import { Filter, ChevronDown, Play, Gamepad, Pin } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const CricketPage = () => {
   const carouselImages = PlaceHolderImages.filter(img =>
     img.id.startsWith('carousel-')
   );
 
-  const cricketEvents = [
-    {
-      name: 'AFGHANISTAN T10 VS BANGLADESH T10',
-      status: '11:00',
-      time: '',
-      icons: ['gamepad', 'b'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'United Arab Emirates v USA',
-      status: 'In-Play',
-      time: '11:00',
-      icons: ['play', 'f', 'b'],
-      odds: ['3.4', '3.6', '-', '-', '1.39', '1.41'],
-      live: true,
-    },
-    {
-      name: 'PUNJAB KINGS SUPER OVER VS RAJASTHAN ROYALS SUPER...',
-      status: '11:15',
-      time: '',
-      icons: ['gamepad', 'b'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: "PRETORIA CAPITALS SUPER OVER VS DURBAN'S SUPER GIA...",
-      status: '11:30',
-      time: '',
-      icons: ['gamepad', 'b'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Durban Super Giants SRL V Sunrisers Eastern Cape SRL',
-      status: '11:30',
-      time: '',
-      icons: [],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'GUJARAT TITANS SUPER OVER VS KOLKATA KNIGHT RIDERS ...',
-      status: '11:45',
-      time: '',
-      icons: ['gamepad', 'b'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'SOUTH AFRICA T10 VS INDIA T10',
-      status: '11:50',
-      time: '',
-      icons: ['gamepad', 'b'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'MELBOURNE STARS SUPER OVER VS MELBOURNE RENEGAD...',
-      status: '12:00',
-      time: '',
-      icons: ['gamepad', 'b'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'INDIA T10 VS SOUTH AFRICA T10',
-      status: '12:00',
-      time: '',
-      icons: ['gamepad'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'LONDON SPIRIT SUPER OVER VS WELSH FIRE SUPER OVER',
-      status: '12:15',
-      time: '',
-      icons: ['gamepad', 'b'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Cyprus v Bulgaria',
-      status: '12:30',
-      time: '',
-      icons: ['b'],
-      odds: ['1.41', '1.54', '-', '-', '2.84', '3.45'],
-      live: false,
-    },
-    {
-      name: 'ROYAL CHALLENGERS BANGALORE SUPER OVER VS CHENN...',
-      status: '12:30',
-      time: '',
-      icons: ['gamepad', 'b'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Rajasthan Royals SRL V Delhi Capitals SRL',
-      status: '12:30',
-      time: '',
-      icons: [],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Guyana Amazon Warriors SRL V St Kitts And Nevis Patriots SRL',
-      status: '16:30',
-      time: '',
-      icons: [],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Otago SRL V Central Districts SRL',
-      status: '17:30',
-      time: '',
-      icons: [],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Punjab Kings SRL V Gujarat Titans SRL',
-      status: '18:30',
-      time: '',
-      icons: [],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Karachi Kings SRL V Multan Sultans SRL',
-      status: '19:30',
-      time: '',
-      icons: [],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Mumbai Indians SRL V Kolkata Knight Riders SRL',
-      status: '21:30',
-      time: '',
-      icons: [],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Jhang Union Eagles v Z Sports',
-      status: '22:00',
-      time: '',
-      icons: ['b'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Sri Lanka SRL V New Zealand SRL',
-      status: '23:30',
-      time: '',
-      icons: [],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Joburg Super Kings SRL V Paarl Royals SRL',
-      status: 'Tomorrow 01:30',
-      time: '',
-      icons: [],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Adelaide Strikers SRL V Sydney Sixers SRL',
-      status: 'Tomorrow 03:30',
-      time: '',
-      icons: [],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Barbados Royals SRL V Trinbago Knight Riders SRL',
-      status: 'Tomorrow 04:30',
-      time: '',
-      icons: [],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Australia SRL V West Indies SRL',
-      status: 'Tomorrow 05:30',
-      time: '',
-      icons: [],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: false,
-    },
-    {
-      name: 'Pakistan v South Africa',
-      status: 'Tomorrow 15:30',
-      time: '',
-      icons: ['b', 't'],
-      odds: ['1.69', '1.7', '-', '-', '2.42', '2.46'],
-      live: false,
-    },
-    {
-      name: 'New Zealand v West Indies',
-      status: '05/11/2025 11:45',
-      time: '',
-      icons: ['b', 't'],
-      odds: ['1.44', '1.51', '-', '-', '2.98', '3.3'],
-      live: false,
-    },
-  ];
+  const firestore = useFirestore();
+  const cricketEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'cricket-events') : null, [firestore]);
+  const cricketEventsQuery = useMemoFirebase(() => cricketEventsCollectionRef ? query(cricketEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [cricketEventsCollectionRef]);
+  const { data: cricketEvents, isLoading } = useCollection(cricketEventsQuery);
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -296,8 +94,18 @@ const CricketPage = () => {
                       </TableRow>
                     </TableHeader>
                     <TableBody>
-                      {cricketEvents.map((event, index) => (
-                        <TableRow key={index}>
+                      {isLoading && (
+                        <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">Loading events...</TableCell>
+                        </TableRow>
+                      )}
+                      {!isLoading && cricketEvents?.length === 0 && (
+                         <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">No cricket events found.</TableCell>
+                        </TableRow>
+                      )}
+                      {cricketEvents?.map((event) => (
+                        <TableRow key={event.id}>
                           <TableCell className="font-medium text-left">
                             <div className="flex items-start gap-2">
                               <span
@@ -313,12 +121,12 @@ const CricketPage = () => {
                                 </Link>
                                 <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
                                   {event.status === 'In-Play' && <span className="text-green-500 font-bold">In-Play</span>}
-                                  {event.icons.includes('play') && <Play size={14} className="text-blue-400 fill-current" />}
-                                  {event.icons.includes('f') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">F</span>}
-                                  {event.icons.includes('b') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">B</span>}
-                                  {event.icons.includes('p') && <span className="bg-purple-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
-                                  {event.icons.includes('t') && <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">T</span>}
-                                  {event.icons.includes('gamepad') && <Gamepad size={14} className="text-blue-400" />}
+                                  {event.icons?.includes('play') && <Play size={14} className="text-blue-400 fill-current" />}
+                                  {event.icons?.includes('f') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">F</span>}
+                                  {event.icons?.includes('b') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">B</span>}
+                                  {event.icons?.includes('p') && <span className="bg-purple-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
+                                  {event.icons?.includes('t') && <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">T</span>}
+                                  {event.icons?.includes('gamepad') && <Gamepad size={14} className="text-blue-400" />}
                                   <span>{event.status !== 'In-Play' ? event.status : event.time}</span>
                                 </div>
                               </div>
