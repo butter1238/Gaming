@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react';
 import { useAuth, useFirestore, useCollection, useMemoFirebase } from '@/firebase';
-import { addDocumentNonBlocking } from '@/firebase/non-blocking-updates';
+import { addDoc } from 'firebase/firestore';
 import { signInAnonymously } from 'firebase/auth';
 import { collection, serverTimestamp } from 'firebase/firestore';
 import { Button } from '@/components/ui/button';
@@ -14,67 +14,111 @@ const AdminPage = () => {
   const auth = useAuth();
 
   useEffect(() => {
-    // Sign in anonymously to get permissions
-    if (auth) {
+    if (auth && !auth.currentUser) {
       signInAnonymously(auth).catch((error) => {
         console.error("Anonymous sign-in failed:", error);
       });
     }
   }, [auth]);
 
-  // Memoized reference to the 'users' collection
-  const usersCollectionRef = useMemoFirebase(() => {
-    if (!firestore) return null;
-    return collection(firestore, 'users');
-  }, [firestore]);
+  // Memoized references
+  const usersCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'users') : null, [firestore]);
+  const headerLinksCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'menus/header/links') : null, [firestore]);
+  const sportsLinksCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'menus/sports/links') : null, [firestore]);
 
-  // Fetch users from the collection
-  const { data: users, isLoading } = useCollection<{ id: string; username: string; email: string; registrationDate: any }>(usersCollectionRef);
+  // Fetch collections
+  const { data: users, isLoading: isLoadingUsers } = useCollection<{ id: string; username: string; email: string; }>(usersCollectionRef);
+  const { data: headerLinks, isLoading: isLoadingHeader } = useCollection<{ label: string; href: string }>(headerLinksCollectionRef);
+  const { data: sportsLinks, isLoading: isLoadingSports } = useCollection<{ name: string; href: string }>(sportsLinksCollectionRef);
 
-  // Function to add a new test user
+
   const addTestUser = () => {
-    if (!usersCollectionRef || !auth.currentUser) {
-      console.error("Firestore, auth, or collection reference is not initialized");
-      return;
-    }
+    if (!usersCollectionRef) return;
     const newUser = {
-      // The user ID should ideally match the auth UID, but for this test, we'll use a random one.
       id: `user_${Date.now()}`,
       username: `testuser${Math.floor(Math.random() * 1000)}`,
       email: `test${Math.floor(Math.random() * 1000)}@example.com`,
       registrationDate: serverTimestamp(),
     };
-    addDocumentNonBlocking(usersCollectionRef, newUser);
+    addDoc(usersCollectionRef, newUser).catch(console.error);
   };
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-4">
       <div className="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-4">
-        <main>
+        <main className="space-y-4">
           <Card>
             <CardHeader className="flex flex-row items-center justify-between">
               <CardTitle>Admin Panel</CardTitle>
-              <Button onClick={addTestUser} disabled={!auth.currentUser}>Add Test User</Button>
             </CardHeader>
-            <CardContent>
-              <h4 className="text-lg font-semibold mb-4">Users from Database</h4>
-              {isLoading && <p>Loading users...</p>}
-              {!isLoading && !users && <p>Connecting to the database...</p>}
-              {users && users.length > 0 ? (
-                <ul className="space-y-2">
-                  {users.map((user) => (
-                    <li key={user.id} className="border p-2 rounded-md bg-muted">
-                      <p><strong>ID:</strong> {user.id}</p>
-                      <p><strong>Username:</strong> {user.username}</p>
-                      <p><strong>Email:</strong> {user.email}</p>
-                    </li>
-                  ))}
-                </ul>
-              ) : (
-                !isLoading && users && <p>No users in the database yet. Click the button to add one.</p>
-              )}
-            </CardContent>
           </Card>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <Card>
+              <CardHeader className="flex flex-row items-center justify-between">
+                <CardTitle>Users</CardTitle>
+                <Button onClick={addTestUser} disabled={!auth?.currentUser} size="sm">Add Test User</Button>
+              </CardHeader>
+              <CardContent>
+                {isLoadingUsers && <p>Loading users...</p>}
+                {users && users.length > 0 ? (
+                  <ul className="space-y-2 text-sm">
+                    {users.map((user) => (
+                      <li key={user.id} className="border p-2 rounded-md bg-muted">
+                        <p><strong>Username:</strong> {user.username}</p>
+                        <p><strong>Email:</strong> {user.email}</p>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  !isLoadingUsers && <p>No users found.</p>
+                )}
+              </CardContent>
+            </Card>
+
+             <Card>
+              <CardHeader>
+                <CardTitle>Header Menu Links</CardTitle>
+              </CardHeader>
+              <CardContent>
+                {isLoadingHeader && <p>Loading header links...</p>}
+                {headerLinks && headerLinks.length > 0 ? (
+                  <ul className="space-y-2 text-sm">
+                    {headerLinks.map((link) => (
+                      <li key={link.id} className="border p-2 rounded-md bg-muted">
+                        <p><strong>Label:</strong> {link.label}</p>
+                        <p><strong>URL:</strong> {link.href}</p>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  !isLoadingHeader && <p>No header links found.</p>
+                )}
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardHeader>
+                <CardTitle>Sports List Links</CardTitle>
+              </CardHeader>
+              <CardContent>
+                {isLoadingSports && <p>Loading sports links...</p>}
+                {sportsLinks && sportsLinks.length > 0 ? (
+                  <ul className="space-y-2 text-sm">
+                    {sportsLinks.map((link) => (
+                      <li key={link.id} className="border p-2 rounded-md bg-muted">
+                        <p><strong>Name:</strong> {link.name}</p>
+                        <p><strong>URL:</strong> {link.href}</p>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  !isLoadingSports && <p>No sports links found.</p>
+                )}
+              </CardContent>
+            </Card>
+          </div>
+
         </main>
         <aside className="hidden lg:block">
           <RightSidebar />
