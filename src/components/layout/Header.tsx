@@ -93,14 +93,14 @@ const Header = () => {
       </div>
       <nav className="bg-gradient-to-r from-cyan-600 to-sky-400 text-sm py-1 border-t border-b border-gray-600">
         <div className="container mx-auto px-4">
-            <div className="flex items-center justify-start space-x-4 overflow-x-auto whitespace-nowrap hide-scrollbar">
-              {isLoading && Array.from({ length: 15 }).map((_, i) => <div key={i} className="h-6 w-20 bg-black/10 rounded-sm animate-pulse" />)}
+            <div className="flex items-center justify-start space-x-0 overflow-x-auto whitespace-nowrap hide-scrollbar">
+              {isLoading && Array.from({ length: 15 }).map((_, i) => <div key={i} className="h-8 w-24 bg-black/10 rounded-sm animate-pulse" />)}
               {navLinks?.map(link => {
                 const isActive = pathname === link.href;
                 return (
                   <NavLink key={link.href} href={link.href} className={cn(link.className, isActive && 'bg-black/20')}>
                     {link.label}
-                    {link.new && <span className="absolute -top-2 -right-3 text-white text-[8px] bg-red-500 rounded-sm px-1">NEW</span>}
+                    {link.new && <span className="absolute -top-1.5 -right-2.5 text-white text-[9px] bg-red-500 rounded-sm px-1 font-bold">NEW</span>}
                   </NavLink>
                 )
               })}
@@ -115,7 +115,7 @@ const Header = () => {
 const NavLink = ({ href, children, className }: { href: string; children: React.ReactNode; className?: string }) => (
   <Link
     href={href}
-    className={cn("relative flex items-center gap-2 text-xs font-bold text-primary-foreground hover:bg-black/10 transition-colors px-2 py-1 rounded-sm", className)}
+    className={cn("relative flex items-center justify-center text-xs font-bold text-primary-foreground hover:bg-black/10 transition-colors px-3 py-2 border-r border-black/10", className)}
   >
     {children}
   </Link>
