@@ -28,6 +28,8 @@ export const setupHeaderLinks = async (firestore: Firestore) => {
     const linksCollectionRef = collection(firestore, 'menus/header/links');
     const snapshot = await getDocs(linksCollectionRef);
 
+    // If the database is empty, populate it.
+    // This logic could be extended to check for differences and update.
     if (snapshot.empty) {
         const batch = writeBatch(firestore);
         headerLinks.forEach(link => {
