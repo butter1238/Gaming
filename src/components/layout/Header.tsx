@@ -31,7 +31,7 @@ const Header = () => {
 
   const navLinksCollectionRef = useMemoFirebase(() => {
     if (!firestore) return null;
-    return collection(firestore, 'menus/header/links');
+    return query(collection(firestore, 'menus/header/links'), orderBy('order'));
   }, [firestore]);
   
   const { data: navLinks, isLoading } = useCollection<{ href: string; label: string; className?: string; new?: boolean; }>(navLinksCollectionRef);
