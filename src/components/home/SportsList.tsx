@@ -3,9 +3,18 @@ import Link from 'next/link';
 import { ChevronRight } from 'lucide-react';
 import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
 import { collection } from 'firebase/firestore';
+import { useEffect } from 'react';
+import { setupSportsLinks } from '@/lib/setup-links';
 
 const SportsList = () => {
   const firestore = useFirestore();
+
+  useEffect(() => {
+    if (firestore) {
+      setupSportsLinks(firestore);
+    }
+  }, [firestore]);
+  
   const sportsCollectionRef = useMemoFirebase(() => {
     if (!firestore) return null;
     return collection(firestore, 'menus/sports/links');

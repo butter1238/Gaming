@@ -16,10 +16,18 @@ import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { useCollection, useFirestore, useMemoFirebase } from "@/firebase";
 import { collection } from "firebase/firestore";
+import { setupHeaderLinks } from "@/lib/setup-links";
+import { useEffect } from "react";
 
 const Header = () => {
   const pathname = usePathname();
   const firestore = useFirestore();
+
+  useEffect(() => {
+    if (firestore) {
+      setupHeaderLinks(firestore);
+    }
+  }, [firestore]);
 
   const navLinksCollectionRef = useMemoFirebase(() => {
     if (!firestore) return null;
