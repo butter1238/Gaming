@@ -1,14 +1,10 @@
 import RightSidebar from '@/components/home/RightSidebar';
-import SportsList from '@/components/home/SportsList';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const AdminPage = () => {
   return (
     <div className="container mx-auto px-0 sm:px-4 py-4">
-      <div className="grid grid-cols-1 lg:grid-cols-[240px_1fr_300px] gap-4">
-        <aside className="hidden lg:block">
-          <SportsList />
-        </aside>
+      <div className="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-4">
         <main>
           <Card>
             <CardHeader>
