@@ -1,3 +1,4 @@
+'use client';
 import {
   Carousel,
   CarouselContent,
@@ -19,126 +20,18 @@ import {
 import { Filter, ChevronDown, Play, Pin } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const FootballPage = () => {
   const carouselImages = PlaceHolderImages.filter(img =>
     img.id.startsWith('carousel-')
   );
 
-  const footballEvents = [
-    {
-      name: 'Kerala Blasters FC v Hyderabad FC',
-      status: '16:30',
-      time: '16:30',
-      icons: ['play', 'g'],
-      odds: ['1.39', '1.4', '-', '-', '10.5', '11'],
-      live: true,
-    },
-    {
-      name: 'Chiangmai United vs. Nakhon Pathom United FC',
-      status: 'In-Play',
-      time: '16:30',
-      icons: ['p'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-    {
-      name: 'Kerala Blasters FC vs. Sporting Club Delhi',
-      status: 'In-Play',
-      time: '16:30',
-      icons: ['p'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-    {
-      name: 'FC Fratria II vs. FC Spartak 1918 Varna II',
-      status: 'In-Play',
-      time: '17:30',
-      icons: ['p'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-    {
-      name: 'Mofa vs. Soy United FC',
-      status: 'In-Play',
-      time: '17:30',
-      icons: ['p'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-    {
-      name: 'Naivas vs. Kabati Youth FC',
-      status: 'In-Play',
-      time: '17:30',
-      icons: ['p'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-    {
-      name: 'Kisumu All Stars FC vs. Darajani Gogo FC',
-      status: 'In-Play',
-      time: '17:30',
-      icons: ['p'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-    {
-      name: 'Semen Padang v Arema Cronus',
-      status: '17:30',
-      time: '17:30',
-      icons: ['play', 'g'],
-      odds: ['2.62', '2.72', '-', '-', '2.84', '2.94'],
-      live: false,
-    },
-    {
-      name: 'FK Dubocica v FK Borac Cacak',
-      status: '17:30',
-      time: '17:30',
-      icons: ['g'],
-      odds: ['2.18', '2.34', '-', '-', '3.6', '4.1'],
-      live: false,
-    },
-    {
-      name: 'FK Vrsac v Tekstilac Odzaci',
-      status: '17:30',
-      time: '17:30',
-      icons: ['g'],
-      odds: ['2.44', '2.76', '-', '-', '3.2', '3.75'],
-      live: false,
-    },
-    {
-      name: 'FK FAP v Vozdovac',
-      status: '17:30',
-      time: '17:30',
-      icons: ['g'],
-      odds: ['2.78', '3.2', '-', '-', '2.8', '3.25'],
-      live: false,
-    },
-    {
-      name: 'Defensor Sporting vs. Nacional de Montevideo',
-      status: 'In-Play',
-      time: '17:30',
-      icons: ['p'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-    {
-      name: 'Agrobiznes Volochisk vs. FC Prykarpattya Ivano-Frankivsk',
-      status: 'In-Play',
-      time: '17:30',
-      icons: ['p'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-    {
-      name: 'Erciyes 38 FK vs. 12 Bingol Spor',
-      status: 'In-Play',
-      time: '17:30',
-      icons: ['p'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      live: true,
-    },
-  ];
+  const firestore = useFirestore();
+  const footballEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'football-events') : null, [firestore]);
+  const footballEventsQuery = useMemoFirebase(() => footballEventsCollectionRef ? query(footballEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [footballEventsCollectionRef]);
+  const { data: footballEvents, isLoading } = useCollection(footballEventsQuery);
 
 
   return (
@@ -201,8 +94,18 @@ const FootballPage = () => {
                       </TableRow>
                     </TableHeader>
                     <TableBody>
-                     {footballEvents.map((event, index) => (
-                        <TableRow key={index} className={!event.live ? 'bg-gray-100 dark:bg-gray-800/20' : ''}>
+                     {isLoading && (
+                        <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">Loading events...</TableCell>
+                        </TableRow>
+                      )}
+                      {!isLoading && footballEvents?.length === 0 && (
+                         <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">No football events found.</TableCell>
+                        </TableRow>
+                      )}
+                     {footballEvents?.map((event) => (
+                        <TableRow key={event.id} className={!event.live ? 'bg-gray-100 dark:bg-gray-800/20' : ''}>
                           <TableCell className="font-medium text-left">
                             <div className="flex items-start gap-2">
                               <span
@@ -218,10 +121,10 @@ const FootballPage = () => {
                                 </Link>
                                 <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
                                   {event.status === 'In-Play' && <span className="text-green-500 font-bold">In-Play</span>}
-                                  {event.icons.includes('play') && <Play size={14} className="text-blue-400 fill-current" />}
-                                  {event.icons.includes('c') && <span className="border border-blue-400 text-blue-400 text-[10px] font-bold px-1 rounded-sm">C</span>}
-                                  {event.icons.includes('g') && <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">G</span>}
-                                  {event.icons.includes('p') && <span className="bg-purple-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
+                                  {event.icons?.includes('play') && <Play size={14} className="text-blue-400 fill-current" />}
+                                  {event.icons?.includes('c') && <span className="border border-blue-400 text-blue-400 text-[10px] font-bold px-1 rounded-sm">C</span>}
+                                  {event.icons?.includes('g') && <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">G</span>}
+                                  {event.icons?.includes('p') && <span className="bg-purple-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
                                   <span>{event.time}</span>
                                 </div>
                               </div>

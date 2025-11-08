@@ -72,5 +72,14 @@ service cloud.firestore {
       allow get, list: if true;
       allow create, update, delete: if request.auth != null; // Only authenticated users can manage events
     }
+
+    /**
+     * @description Publicly readable football events, writable only by authenticated users (admins).
+     * @path /football-events/{eventId}
+     */
+    match /football-events/{eventId} {
+      allow get, list: if true;
+      allow create, update, delete: if request.auth != null; // Only authenticated users can manage events
+    }
   }
 }

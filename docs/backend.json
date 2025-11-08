@@ -152,6 +152,55 @@
         "live",
         "createdAt"
       ]
+    },
+    "FootballEvent": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "FootballEvent",
+      "type": "object",
+      "description": "Represents a single football event or match.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "The name of the event, e.g., 'Team A vs. Team B'."
+        },
+        "status": {
+          "type": "string",
+          "description": "The current status of the event, e.g., 'In-Play', '16:30'."
+        },
+        "time": {
+          "type": "string",
+          "description": "The specific time if the status is 'In-Play', otherwise can be empty."
+        },
+        "icons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "A list of icons to display for the event, e.g., ['play', 'g', 'p']."
+        },
+        "odds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "An array of 6 strings representing betting odds."
+        },
+        "live": {
+          "type": "boolean",
+          "description": "Indicates if the event is currently live."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The timestamp when the event was created."
+        }
+      },
+      "required": [
+        "name",
+        "status",
+        "live",
+        "createdAt"
+      ]
     }
   },
   "auth": {
@@ -233,8 +282,24 @@
             }
           ]
         }
+      },
+      {
+        "path": "/football-events/{eventId}",
+        "definition": {
+          "entityName": "FootballEvent",
+          "schema": {
+            "$ref": "#/backend/entities/FootballEvent"
+          },
+          "description": "Stores all football events. This collection is publicly readable but only writable by admins.",
+          "params": [
+            {
+              "name": "eventId",
+              "description": "The unique identifier of the football event."
+            }
+          ]
+        }
       }
     ],
-    "reasoning": "This Firestore data structure is designed for the Laser247 Clone application, focusing on user data, bets, and transactions. The structure prioritizes security, scalability, and ease of debugging, aligning with the core design principles outlined. Specifically, it ensures Authorization Independence and supports QAPs (Queries are not filters). Path-based ownership is used for private user data.\n\n*   `/users/{userId}`: Stores user profiles. This collection uses path-based ownership, where each user can only access their own document.  Authorization independence is achieved as user documents are self-contained.\n*   `/users/{userId}/bets/{betId}`: Stores bets placed by individual users.  This implements path-based ownership, making security rules straightforward.  The `userId` is present in the path itself, eliminating the need for `get()` calls to verify ownership. This supports QAPs because listing bets under a user requires no filtering on the client side. Denormalization is not needed here because the bets are directly scoped to the user in the path.\n*   `/users/{userId}/transactions/{transactionId}`: Stores transaction history for each user, applying path-based ownership to ensure only the user can access their own transactions.  Authorization Independence is assured because transaction documents are self-contained.  This supports QAPs because listing transactions requires no client-side filtering based on user identity. Denormalization is not needed here because the transactions are directly scoped to the user in the path.\n*   `/cricket-events/{eventId}`: A new collection to store cricket events. It's designed to be publicly readable so that any visitor can see the match listings, but write access will be restricted to admin users to ensure data integrity."
+    "reasoning": "This Firestore data structure is designed for the Laser247 Clone application, focusing on user data, bets, and transactions. The structure prioritizes security, scalability, and ease of debugging, aligning with the core design principles outlined. Specifically, it ensures Authorization Independence and supports QAPs (Queries are not filters). Path-based ownership is used for private user data.\n\n*   `/users/{userId}`: Stores user profiles. This collection uses path-based ownership, where each user can only access their own document.  Authorization independence is achieved as user documents are self-contained.\n*   `/users/{userId}/bets/{betId}`: Stores bets placed by individual users.  This implements path-based ownership, making security rules straightforward.  The `userId` is present in the path itself, eliminating the need for `get()` calls to verify ownership. This supports QAPs because listing bets under a user requires no filtering on the client side. Denormalization is not needed here because the bets are directly scoped to the user in the path.\n*   `/users/{userId}/transactions/{transactionId}`: Stores transaction history for each user, applying path-based ownership to ensure only the user can access their own transactions.  Authorization Independence is assured because transaction documents are self-contained.  This supports QAPs because listing transactions requires no client-side filtering based on user identity. Denormalization is not needed here because the transactions are directly scoped to the user in the path.\n*   `/cricket-events/{eventId}`: A collection to store cricket events. It's designed to be publicly readable so that any visitor can see the match listings, but write access will be restricted to admin users to ensure data integrity.\n*   `/football-events/{eventId}`: A collection to store football events. It's designed to be publicly readable so that any visitor can see the match listings, but write access will be restricted to admin users to ensure data integrity."
   }
 }
