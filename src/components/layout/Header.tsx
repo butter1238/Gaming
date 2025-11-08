@@ -14,27 +14,34 @@ import { Menu } from "lucide-react";
 import NewsTicker from "./NewsTicker";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
-import { useCollection, useFirestore, useMemoFirebase } from "@/firebase";
-import { collection, query, orderBy } from "firebase/firestore";
-import { setupHeaderLinks } from "@/lib/setup-links";
-import { useEffect } from "react";
+
+const navLinks = [
+    { href: '/', label: 'Home' },
+    { href: '/in-play', label: 'In-Play' },
+    { href: '/cricket', label: 'Cricket' },
+    { href: '/football', label: 'Football' },
+    { href: '/tennis', label: 'Tennis' },
+    { href: '/casino', label: 'Casino', className: 'bg-yellow-500 text-black' },
+    { href: '/sports-book', label: 'Sports Book', new: true, className: 'bg-red-600 text-white' },
+    { href: '/horse-racing', label: 'Horse Racing' },
+    { href: '/greyhound-racing', label: 'Greyhound Racing' },
+    { href: '/binary', label: 'Binary', new: true },
+    { href: '/kabaddi', label: 'Kabaddi' },
+    { href: '/politics', label: 'Politics' },
+    { href: '/basketball', label: 'Basketball' },
+    { href: '/baseball', label: 'Baseball' },
+    { href: '/table-tennis', label: 'Table Tennis' },
+    { href: '/volleyball', label: 'Volleyball' },
+    { href: '/ice-hockey', label: 'Ice Hockey' },
+    { href: '/rugby', label: 'Rugby' },
+    { href: '/mixed-martial-arts', label: 'Mixed Martial Arts' },
+    { href: '/darts', label: 'Darts' },
+    { href: '/futsal', label: 'Futsal' },
+];
+
 
 const Header = () => {
   const pathname = usePathname();
-  const firestore = useFirestore();
-
-  useEffect(() => {
-    if (firestore) {
-      setupHeaderLinks(firestore);
-    }
-  }, [firestore]);
-
-  const navLinksCollectionRef = useMemoFirebase(() => {
-    if (!firestore) return null;
-    return query(collection(firestore, 'menus/header/links'), orderBy('order'));
-  }, [firestore]);
-  
-  const { data: navLinks, isLoading } = useCollection<{ href: string; label: string; className?: string; new?: boolean; }>(navLinksCollectionRef);
 
   return (
     <header className="bg-primary text-primary-foreground shadow-md sticky top-0 z-40">
@@ -94,7 +101,6 @@ const Header = () => {
       <nav className="bg-gradient-to-r from-cyan-600 to-sky-400 text-sm py-1 border-t border-b border-gray-600">
         <div className="container mx-auto px-4">
             <div className="flex items-center justify-start space-x-0 overflow-x-auto whitespace-nowrap hide-scrollbar">
-              {isLoading && Array.from({ length: 15 }).map((_, i) => <div key={i} className="h-8 w-24 bg-black/10 rounded-sm animate-pulse" />)}
               {navLinks?.map(link => {
                 const isActive = pathname === link.href;
                 return (
