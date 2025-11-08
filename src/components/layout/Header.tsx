@@ -86,7 +86,7 @@ const Header = () => {
       <nav className="bg-gradient-to-r from-cyan-600 to-sky-400 text-sm py-1 border-t border-b border-gray-600">
         <div className="container mx-auto px-4">
             <div className="flex items-center justify-start space-x-4 overflow-x-auto whitespace-nowrap hide-scrollbar">
-              {isLoading && Array.from({ length: 15 }).map((_, i) => <div key={i} className="h-6 w-20 bg-black/10 rounded-sm" />)}
+              {isLoading && Array.from({ length: 15 }).map((_, i) => <div key={i} className="h-6 w-20 bg-black/10 rounded-sm animate-pulse" />)}
               {navLinks?.map(link => {
                 const isActive = pathname === link.href;
                 return (
