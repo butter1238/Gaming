@@ -18,10 +18,12 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Filter, ChevronDown, Pin, Play } from 'lucide-react';
+import { Filter, Pin } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const BaseballIcon = () => (
     <svg
@@ -48,20 +50,10 @@ const BaseballPage = () => {
     img.id.startsWith('carousel-')
   );
 
-  const baseballEvents = [
-    {
-        name: 'Los Angeles Angels vs. Chicago White Sox',
-        status: 'In-Play',
-        time: '09:36',
-        live: true,
-    },
-    ...Array.from({ length: 19 }, (_, i) => ({
-        name: `Team ${String.fromCharCode(65 + i)} vs. Team ${String.fromCharCode(80 + i)}`,
-        status: 'Upcoming',
-        time: `${10 + i}:00`,
-        live: false,
-    }))
-  ];
+  const firestore = useFirestore();
+  const baseballEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'baseball-events') : null, [firestore]);
+  const baseballEventsQuery = useMemoFirebase(() => baseballEventsCollectionRef ? query(baseballEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [baseballEventsCollectionRef]);
+  const { data: baseballEvents, isLoading } = useCollection(baseballEventsQuery);
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -125,8 +117,18 @@ const BaseballPage = () => {
                       </TableRow>
                     </TableHeader>
                   <TableBody>
-                    {baseballEvents.map((event, index) => (
-                      <TableRow key={index}>
+                     {isLoading && (
+                        <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">Loading events...</TableCell>
+                        </TableRow>
+                      )}
+                      {!isLoading && baseballEvents?.length === 0 && (
+                         <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">No baseball events found.</TableCell>
+                        </TableRow>
+                      )}
+                    {baseballEvents?.map((event) => (
+                      <TableRow key={event.id}>
                         <TableCell className="font-medium text-left">
                           <div className="flex items-start gap-2">
                             <span
@@ -141,7 +143,7 @@ const BaseballPage = () => {
                                 {event.name}
                               </Link>
                               <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
-                                {event.status === 'In-Play' && <span className="text-green-500 font-bold">In-Play</span>}
+                                {event.status === 'In-Play' ? <span className="text-green-500 font-bold">In-Play</span> : <span>{event.status}</span>}
                                 <span>{event.time}</span>
                               </div>
                             </div>

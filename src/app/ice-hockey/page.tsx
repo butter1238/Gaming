@@ -18,10 +18,12 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Filter, ChevronDown, Pin } from 'lucide-react';
+import { Filter, Pin } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const IceHockeyIcon = () => (
     <svg
@@ -53,17 +55,10 @@ const IceHockeyPage = () => {
     img.id.startsWith('carousel-')
   );
 
-  const iceHockeyEvents = [
-    { name: 'Amurskie Tigry Khabarovsk vs. MHC Dinamo Saint Petersburg', time: '12:30', live: false },
-    { name: 'Tyumenskiy Legion vs. Sibirskie Snaipery', time: '13:30', live: false },
-    { name: 'Loko Yaroslavl vs. MHC Dynamo-Karelya U20', time: '15:30', live: false },
-    { name: 'Kapitan Stupino vs. Red Machine U20', time: '15:30', live: false },
-    { name: 'SKA Saint Petersburg vs. HC Dynamo Moscow', time: '19:30', live: false },
-    { name: 'HC Khimik Voskresensk vs. Zvezda Moscow', time: '19:30', live: false },
-    { name: 'HK Neman Grodno vs. HC Aviator Baranovichi', time: '21:25', live: false },
-    { name: 'HK Brest vs. HK Mogilev', time: '21:30', live: false },
-    { name: 'HK Vitebsk vs. Slavutych Smolensk', time: '21:30', live: false },
-  ];
+  const firestore = useFirestore();
+  const iceHockeyEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'ice-hockey-events') : null, [firestore]);
+  const iceHockeyEventsQuery = useMemoFirebase(() => iceHockeyEventsCollectionRef ? query(iceHockeyEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [iceHockeyEventsCollectionRef]);
+  const { data: iceHockeyEvents, isLoading } = useCollection(iceHockeyEventsQuery);
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -127,8 +122,18 @@ const IceHockeyPage = () => {
                       </TableRow>
                     </TableHeader>
                   <TableBody>
-                    {iceHockeyEvents.map((event, index) => (
-                      <TableRow key={index}>
+                     {isLoading && (
+                        <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">Loading events...</TableCell>
+                        </TableRow>
+                      )}
+                      {!isLoading && iceHockeyEvents?.length === 0 && (
+                         <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">No ice hockey events found.</TableCell>
+                        </TableRow>
+                      )}
+                    {iceHockeyEvents?.map((event) => (
+                      <TableRow key={event.id}>
                         <TableCell className="font-medium text-left">
                           <div className="flex items-start gap-2">
                             <span
@@ -143,7 +148,8 @@ const IceHockeyPage = () => {
                                 {event.name}
                               </Link>
                               <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
-                                <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>
+                                {event.status === 'In-Play' ? <span className="text-green-500 font-bold">In-Play</span> : <span>{event.status}</span>}
+                                {event.icons?.includes('p') && <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
                                 <span>{event.time}</span>
                               </div>
                             </div>

@@ -18,10 +18,12 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Filter, ChevronDown, Pin } from 'lucide-react';
+import { Filter, Pin } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const MixedMartialArtsIcon = () => (
     <svg
@@ -45,13 +47,10 @@ const MixedMartialArtsPage = () => {
     img.id.startsWith('carousel-')
   );
 
-  const mmaEvents = [
-    { name: 'UFC 300: Pereira vs. Hill', time: '12:30', live: false },
-    { name: 'ONE 168: Denver', time: '13:30', live: false },
-    { name: 'Bellator Champions Series: Paris', time: '15:30', live: false },
-    { name: 'PFL Europe: Week 3', time: '15:30', live: false },
-    { name: 'KSW 96', time: '19:30', live: false },
-  ];
+  const firestore = useFirestore();
+  const mmaEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'mixed-martial-arts-events') : null, [firestore]);
+  const mmaEventsQuery = useMemoFirebase(() => mmaEventsCollectionRef ? query(mmaEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [mmaEventsCollectionRef]);
+  const { data: mmaEvents, isLoading } = useCollection(mmaEventsQuery);
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -115,8 +114,18 @@ const MixedMartialArtsPage = () => {
                       </TableRow>
                     </TableHeader>
                   <TableBody>
-                    {mmaEvents.map((event, index) => (
-                      <TableRow key={index}>
+                     {isLoading && (
+                        <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">Loading events...</TableCell>
+                        </TableRow>
+                      )}
+                      {!isLoading && mmaEvents?.length === 0 && (
+                         <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">No MMA events found.</TableCell>
+                        </TableRow>
+                      )}
+                    {mmaEvents?.map((event) => (
+                      <TableRow key={event.id}>
                         <TableCell className="font-medium text-left">
                           <div className="flex items-start gap-2">
                             <span
@@ -129,7 +138,8 @@ const MixedMartialArtsPage = () => {
                                 {event.name}
                               </Link>
                               <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
-                                <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>
+                                {event.status === 'In-Play' ? <span className="text-green-500 font-bold">In-Play</span> : <span>{event.status}</span>}
+                                {event.icons?.includes('p') && <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
                                 <span>{event.time}</span>
                               </div>
                             </div>

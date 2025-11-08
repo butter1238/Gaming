@@ -67,21 +67,71 @@ service cloud.firestore {
     }
     
     /**
-     * @description Publicly readable cricket events, writable only by authenticated users (admins).
-     * @path /cricket-events/{eventId}
+     * @description Publicly readable event collections, writable only by authenticated users (admins).
      */
-    match /cricket-events/{eventId} {
+    match /{path=**}/events/{eventId} {
       allow read: if true;
-      allow write: if request.auth != null; // Only authenticated users can manage events
+      allow write: if request.auth != null;
     }
-
-    /**
-     * @description Publicly readable football events, writable only by authenticated users (admins).
-     * @path /football-events/{eventId}
-     */
+     match /cricket-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
     match /football-events/{eventId} {
       allow read: if true;
-      allow write: if request.auth != null; // Only authenticated users can manage events
+      allow write: if request.auth != null;
+    }
+    match /tennis-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    match /basketball-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    match /baseball-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    match /ice-hockey-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    match /table-tennis-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    match /darts-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    match /volleyball-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    match /mixed-martial-arts-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    match /kabaddi-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+     match /rugby-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+     match /futsal-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+     match /politics-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+     match /binary-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
     }
   }
 }

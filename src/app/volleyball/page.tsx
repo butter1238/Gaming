@@ -22,6 +22,8 @@ import { Filter, Pin } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const VolleyballIcon = () => (
     <svg 
@@ -49,17 +51,10 @@ const VolleyballPage = () => {
     img.id.startsWith('carousel-')
   );
 
-  const volleyballEvents = [
-    { name: 'TV Dingolfing vs. Eintracht Spontent Dusseldorf', time: '11/10/2025 22:30', live: false, inPlay: false, icons: ['p'] },
-    { name: 'Molot vs. Vityaz', time: '10:00', live: false, inPlay: false, icons: ['p'] },
-    { name: 'Uragan Pro vs. Feniks Tver', time: '11:30', live: true, inPlay: true, icons: ['p'] },
-    { name: 'Payp vs. Titans', time: '13:20', live: false, inPlay: false, icons: ['p'] },
-    { name: 'Thunderbelles vs. Akari Chargers', time: '13:30', live: false, inPlay: false, icons: ['p'] },
-    { name: 'Tornado vs. Alliance', time: '14:50', live: false, inPlay: false, icons: ['p'] },
-    { name: 'Suwon Hillstate vs. IBK Altos', time: '15:30', live: false, inPlay: false, icons: ['p'] },
-    { name: 'KB Stars vs. Seoul WooriWON', time: '15:30', live: false, inPlay: false, icons: ['p'] },
-    { name: 'VC Berel vs. Turan Turkistan', time: '16:00', live: false, inPlay: false, icons: ['p'] },
-  ];
+  const firestore = useFirestore();
+  const volleyballEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'volleyball-events') : null, [firestore]);
+  const volleyballEventsQuery = useMemoFirebase(() => volleyballEventsCollectionRef ? query(volleyballEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [volleyballEventsCollectionRef]);
+  const { data: volleyballEvents, isLoading } = useCollection(volleyballEventsQuery);
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -123,8 +118,18 @@ const VolleyballPage = () => {
                     </TableRow>
                   </TableHeader>
                   <TableBody>
-                    {volleyballEvents.map((event, index) => (
-                      <TableRow key={index}>
+                     {isLoading && (
+                        <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">Loading events...</TableCell>
+                        </TableRow>
+                      )}
+                      {!isLoading && volleyballEvents?.length === 0 && (
+                         <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">No volleyball events found.</TableCell>
+                        </TableRow>
+                      )}
+                    {volleyballEvents?.map((event) => (
+                      <TableRow key={event.id}>
                         <TableCell className="font-medium text-left">
                           <div className="flex items-start gap-2">
                             <span
@@ -139,8 +144,8 @@ const VolleyballPage = () => {
                                 {event.name}
                               </Link>
                               <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
-                                {event.inPlay && <span className="text-green-500 font-bold">In-Play</span>}
-                                {event.icons.includes('p') && <span className="bg-purple-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
+                                {event.status === 'In-Play' ? <span className="text-green-500 font-bold">In-Play</span> : <span>{event.status}</span>}
+                                {event.icons?.includes('p') && <span className="bg-purple-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
                                 <span>{event.time}</span>
                               </div>
                             </div>

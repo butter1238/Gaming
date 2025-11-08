@@ -18,10 +18,12 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Filter, ChevronDown, Pin } from 'lucide-react';
+import { Filter, Pin } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const DartsIcon = () => (
     <svg
@@ -45,18 +47,10 @@ const DartsPage = () => {
     img.id.startsWith('carousel-')
   );
 
-  const dartsEvents = [
-    { name: 'Masek, Alexander vs. Small, Alec', time: '15:05' },
-    { name: 'Petersen, Devon vs. Hall, Graham', time: '15:25' },
-    { name: 'Thuillier, Nicolas vs. Green, Steve', time: '15:40' },
-    { name: 'Hall, Graham vs. Masek, Alexander', time: '16:00' },
-    { name: 'Small, Alec vs. Green, Steve', time: '16:15' },
-    { name: 'Petersen, Devon vs. Thuillier, Nicolas', time: '16:35' },
-    { name: 'Green, Steve vs. Hall, Graham', time: '16:50' },
-    { name: 'Masek, Alexander vs. Petersen, Devon', time: '17:10' },
-    { name: 'Thuillier, Nicolas vs. Small, Alec', time: '17:25' },
-    { name: 'Masek, Alexander vs. Green, Steve', time: '17:40' },
-  ];
+  const firestore = useFirestore();
+  const dartsEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'darts-events') : null, [firestore]);
+  const dartsEventsQuery = useMemoFirebase(() => dartsEventsCollectionRef ? query(dartsEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [dartsEventsCollectionRef]);
+  const { data: dartsEvents, isLoading } = useCollection(dartsEventsQuery);
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -120,8 +114,18 @@ const DartsPage = () => {
                       </TableRow>
                     </TableHeader>
                   <TableBody>
-                    {dartsEvents.map((event, index) => (
-                      <TableRow key={index}>
+                    {isLoading && (
+                        <TableRow>
+                            <TableCell colSpan={5} className="text-center h-24">Loading events...</TableCell>
+                        </TableRow>
+                    )}
+                    {!isLoading && dartsEvents?.length === 0 && (
+                        <TableRow>
+                            <TableCell colSpan={5} className="text-center h-24">No darts events found.</TableCell>
+                        </TableRow>
+                    )}
+                    {dartsEvents?.map((event) => (
+                      <TableRow key={event.id}>
                         <TableCell className="font-medium text-left">
                           <div className="flex items-start gap-2">
                             <span
@@ -134,7 +138,8 @@ const DartsPage = () => {
                                 {event.name}
                               </Link>
                               <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
-                                <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>
+                                {event.status === 'In-Play' ? <span className="text-green-500 font-bold">In-Play</span> : <span>{event.status}</span>}
+                                {event.icons?.includes('p') && <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
                                 <span>{event.time}</span>
                               </div>
                             </div>

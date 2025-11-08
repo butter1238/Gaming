@@ -22,6 +22,8 @@ import { Filter, Pin } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const TableTennisIcon = () => (
     <svg
@@ -52,20 +54,10 @@ const TableTennisPage = () => {
     img.id.startsWith('carousel-')
   );
 
-  const tableTennisEvents = [
-    { name: 'Grela, Artur vs. Kosowski, Jakub', time: '11:10', live: true },
-    { name: 'Przewlocki, Piotr vs. Kaczmarek, Jakub', time: '11:20', live: true },
-    { name: 'Rudomina, Kamil vs. Lilien, Aleksander', time: '11:25', live: true },
-    { name: 'Piecowski, Miroslaw vs. Trela, Mateusz', time: '11:30', live: true },
-    { name: 'Lysakowski, Michal vs. Stapor, Dawid', time: '11:30', live: true },
-    { name: 'Jarocki, Lukasz vs. Braun, Josef', time: '11:30', live: true },
-    { name: 'Cyrnek, Piotr vs. Petas, Kacper', time: '11:35', live: true },
-    { name: 'Gumulinski, Piotr vs. Urban, Wojciech', time: '11:35', live: true },
-    { name: 'Ruszkiewicz, Adam vs. Szczepanski, Mateusz', time: '11:40', live: true },
-    { name: 'Dobrowolski, Igor vs. Kujawa, Filip', time: '11:45', live: true },
-    { name: 'Team K vs. Team L', time: '11:50', live: false },
-    { name: 'Team M vs. Team N', time: '11:55', live: false },
-  ];
+  const firestore = useFirestore();
+  const tableTennisEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'table-tennis-events') : null, [firestore]);
+  const tableTennisEventsQuery = useMemoFirebase(() => tableTennisEventsCollectionRef ? query(tableTennisEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [tableTennisEventsCollectionRef]);
+  const { data: tableTennisEvents, isLoading } = useCollection(tableTennisEventsQuery);
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -129,8 +121,18 @@ const TableTennisPage = () => {
                     </TableRow>
                   </TableHeader>
                   <TableBody>
-                    {tableTennisEvents.map((event, index) => (
-                      <TableRow key={index}>
+                    {isLoading && (
+                        <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">Loading events...</TableCell>
+                        </TableRow>
+                    )}
+                    {!isLoading && tableTennisEvents?.length === 0 && (
+                        <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">No table tennis events found.</TableCell>
+                        </TableRow>
+                    )}
+                    {tableTennisEvents?.map((event) => (
+                      <TableRow key={event.id}>
                         <TableCell className="font-medium text-left">
                           <div className="flex items-start gap-2">
                             <span
@@ -145,8 +147,8 @@ const TableTennisPage = () => {
                                 {event.name}
                               </Link>
                               <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
-                                <span className="text-green-500 font-bold">In-Play</span>
-                                <span className="bg-purple-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>
+                                {event.status === 'In-Play' && <span className="text-green-500 font-bold">In-Play</span>}
+                                {event.icons?.includes('p') && <span className="bg-purple-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
                                 <span>{event.time}</span>
                               </div>
                             </div>

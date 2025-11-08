@@ -6,31 +6,12 @@
       "type": "object",
       "description": "Represents a user of the Laser247 Clone application.",
       "properties": {
-        "id": {
-          "type": "string",
-          "description": "Unique identifier for the User entity."
-        },
-        "username": {
-          "type": "string",
-          "description": "The username of the user."
-        },
-        "email": {
-          "type": "string",
-          "description": "The email address of the user.",
-          "format": "email"
-        },
-        "registrationDate": {
-          "type": "string",
-          "description": "The date and time when the user registered.",
-          "format": "date-time"
-        }
+        "id": { "type": "string", "description": "Unique identifier for the User entity." },
+        "username": { "type": "string", "description": "The username of the user." },
+        "email": { "type": "string", "description": "The email address of the user.", "format": "email" },
+        "registrationDate": { "type": "string", "description": "The date and time when the user registered.", "format": "date-time" }
       },
-      "required": [
-        "id",
-        "username",
-        "email",
-        "registrationDate"
-      ]
+      "required": ["id", "username", "email", "registrationDate"]
     },
     "Bet": {
       "$schema": "http://json-schema.org/draft-07/schema#",
@@ -38,35 +19,13 @@
       "type": "object",
       "description": "Represents a bet placed by a user.",
       "properties": {
-        "id": {
-          "type": "string",
-          "description": "Unique identifier for the Bet entity."
-        },
-        "userId": {
-          "type": "string",
-          "description": "Reference to User. (Relationship: User 1:N Bet)"
-        },
-        "amount": {
-          "type": "number",
-          "description": "The amount of the bet."
-        },
-        "outcome": {
-          "type": "string",
-          "description": "The outcome of the bet (e.g., win, lose, draw)."
-        },
-        "timestamp": {
-          "type": "string",
-          "description": "The date and time when the bet was placed.",
-          "format": "date-time"
-        }
+        "id": { "type": "string", "description": "Unique identifier for the Bet entity." },
+        "userId": { "type": "string", "description": "Reference to User. (Relationship: User 1:N Bet)" },
+        "amount": { "type": "number", "description": "The amount of the bet." },
+        "outcome": { "type": "string", "description": "The outcome of the bet (e.g., win, lose, draw)." },
+        "timestamp": { "type": "string", "description": "The date and time when the bet was placed.", "format": "date-time" }
       },
-      "required": [
-        "id",
-        "userId",
-        "amount",
-        "outcome",
-        "timestamp"
-      ]
+      "required": ["id", "userId", "amount", "outcome", "timestamp"]
     },
     "Transaction": {
       "$schema": "http://json-schema.org/draft-07/schema#",
@@ -74,232 +33,106 @@
       "type": "object",
       "description": "Represents a financial transaction made by a user.",
       "properties": {
-        "id": {
-          "type": "string",
-          "description": "Unique identifier for the Transaction entity."
-        },
-        "userId": {
-          "type": "string",
-          "description": "Reference to User. (Relationship: User 1:N Transaction)"
-        },
-        "type": {
-          "type": "string",
-          "description": "The type of transaction (e.g., deposit, withdrawal)."
-        },
-        "amount": {
-          "type": "number",
-          "description": "The amount of the transaction."
-        },
-        "timestamp": {
-          "type": "string",
-          "description": "The date and time when the transaction occurred.",
-          "format": "date-time"
-        }
+        "id": { "type": "string", "description": "Unique identifier for the Transaction entity." },
+        "userId": { "type": "string", "description": "Reference to User. (Relationship: User 1:N Transaction)" },
+        "type": { "type": "string", "description": "The type of transaction (e.g., deposit, withdrawal)." },
+        "amount": { "type": "number", "description": "The amount of the transaction." },
+        "timestamp": { "type": "string", "description": "The date and time when the transaction occurred.", "format": "date-time" }
       },
-      "required": [
-        "id",
-        "userId",
-        "type",
-        "amount",
-        "timestamp"
-      ]
+      "required": ["id", "userId", "type", "amount", "timestamp"]
     },
-    "CricketEvent": {
-      "$schema": "http://json-schema.org/draft-07/schema#",
-      "title": "CricketEvent",
-      "type": "object",
-      "description": "Represents a single cricket event or match.",
-      "properties": {
-        "name": {
-          "type": "string",
-          "description": "The name of the event, e.g., 'Team A vs. Team B'."
+    "Event": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "title": "Event",
+        "type": "object",
+        "description": "Represents a generic sporting or other event.",
+        "properties": {
+            "name": { "type": "string", "description": "The name of the event." },
+            "status": { "type": "string", "description": "Current status (e.g., 'In-Play', '11:00')." },
+            "time": { "type": "string", "description": "Specific time if In-Play." },
+            "icons": { "type": "array", "items": { "type": "string" }, "description": "List of display icons." },
+            "odds": { "type": "array", "items": { "type": "string" }, "description": "Array of 6 odds strings." },
+            "live": { "type": "boolean", "description": "Indicates if the event is live." },
+            "createdAt": { "type": "string", "format": "date-time", "description": "Creation timestamp." }
         },
-        "status": {
-          "type": "string",
-          "description": "The current status of the event, e.g., 'In-Play', '11:00'."
-        },
-        "time": {
-          "type": "string",
-          "description": "The specific time if the status is 'In-Play', otherwise can be empty."
-        },
-        "icons": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "description": "A list of icons to display for the event, e.g., ['play', 'f', 'b']."
-        },
-        "odds": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "description": "An array of 6 strings representing betting odds."
-        },
-        "live": {
-          "type": "boolean",
-          "description": "Indicates if the event is currently live."
-        },
-        "createdAt": {
-          "type": "string",
-          "format": "date-time",
-          "description": "The timestamp when the event was created."
-        }
-      },
-      "required": [
-        "name",
-        "status",
-        "live",
-        "createdAt"
-      ]
-    },
-    "FootballEvent": {
-      "$schema": "http://json-schema.org/draft-07/schema#",
-      "title": "FootballEvent",
-      "type": "object",
-      "description": "Represents a single football event or match.",
-      "properties": {
-        "name": {
-          "type": "string",
-          "description": "The name of the event, e.g., 'Team A vs. Team B'."
-        },
-        "status": {
-          "type": "string",
-          "description": "The current status of the event, e.g., 'In-Play', '16:30'."
-        },
-        "time": {
-          "type": "string",
-          "description": "The specific time if the status is 'In-Play', otherwise can be empty."
-        },
-        "icons": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "description": "A list of icons to display for the event, e.g., ['play', 'g', 'p']."
-        },
-        "odds": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "description": "An array of 6 strings representing betting odds."
-        },
-        "live": {
-          "type": "boolean",
-          "description": "Indicates if the event is currently live."
-        },
-        "createdAt": {
-          "type": "string",
-          "format": "date-time",
-          "description": "The timestamp when the event was created."
-        }
-      },
-      "required": [
-        "name",
-        "status",
-        "live",
-        "createdAt"
-      ]
+        "required": ["name", "status", "live", "createdAt"]
     }
   },
-  "auth": {
-    "providers": [
-      "password",
-      "anonymous"
-    ]
-  },
+  "auth": { "providers": ["password", "anonymous"] },
   "firestore": {
     "structure": [
       {
         "path": "/users/{userId}",
-        "definition": {
-          "entityName": "User",
-          "schema": {
-            "$ref": "#/backend/entities/User"
-          },
-          "description": "Stores user profiles. Uses path-based ownership for simple security rules.",
-          "params": [
-            {
-              "name": "userId",
-              "description": "The unique identifier of the user."
-            }
-          ]
-        }
+        "definition": { "entityName": "User", "schema": { "$ref": "#/entities/User" }, "description": "Stores user profiles." }
       },
       {
         "path": "/users/{userId}/bets/{betId}",
-        "definition": {
-          "entityName": "Bet",
-          "schema": {
-            "$ref": "#/backend/entities/Bet"
-          },
-          "description": "Stores bets placed by individual users. Implements path-based ownership for straightforward security. No denormalization needed; user scoped in the path.",
-          "params": [
-            {
-              "name": "userId",
-              "description": "The unique identifier of the user."
-            },
-            {
-              "name": "betId",
-              "description": "The unique identifier of the bet."
-            }
-          ]
-        }
+        "definition": { "entityName": "Bet", "schema": { "$ref": "#/entities/Bet" }, "description": "Stores user bets." }
       },
       {
         "path": "/users/{userId}/transactions/{transactionId}",
-        "definition": {
-          "entityName": "Transaction",
-          "schema": {
-            "$ref": "#/backend/entities/Transaction"
-          },
-          "description": "Stores transaction history for each user, applying path-based ownership. Authorization Independence assured; document is self-contained.  User scoped in the path. No denormalization needed.",
-          "params": [
-            {
-              "name": "userId",
-              "description": "The unique identifier of the user."
-            },
-            {
-              "name": "transactionId",
-              "description": "The unique identifier of the transaction."
-            }
-          ]
-        }
+        "definition": { "entityName": "Transaction", "schema": { "$ref": "#/entities/Transaction" }, "description": "Stores user transactions." }
       },
       {
         "path": "/cricket-events/{eventId}",
-        "definition": {
-          "entityName": "CricketEvent",
-          "schema": {
-            "$ref": "#/backend/entities/CricketEvent"
-          },
-          "description": "Stores all cricket events. This collection is publicly readable but only writable by admins.",
-          "params": [
-            {
-              "name": "eventId",
-              "description": "The unique identifier of the cricket event."
-            }
-          ]
-        }
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores cricket events." }
       },
       {
         "path": "/football-events/{eventId}",
-        "definition": {
-          "entityName": "FootballEvent",
-          "schema": {
-            "$ref": "#/backend/entities/FootballEvent"
-          },
-          "description": "Stores all football events. This collection is publicly readable but only writable by admins.",
-          "params": [
-            {
-              "name": "eventId",
-              "description": "The unique identifier of the football event."
-            }
-          ]
-        }
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores football events." }
+      },
+      {
+        "path": "/tennis-events/{eventId}",
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores tennis events." }
+      },
+      {
+        "path": "/basketball-events/{eventId}",
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores basketball events." }
+      },
+      {
+        "path": "/baseball-events/{eventId}",
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores baseball events." }
+      },
+      {
+        "path": "/ice-hockey-events/{eventId}",
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores ice hockey events." }
+      },
+      {
+        "path": "/table-tennis-events/{eventId}",
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores table tennis events." }
+      },
+      {
+        "path": "/darts-events/{eventId}",
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores darts events." }
+      },
+      {
+        "path": "/volleyball-events/{eventId}",
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores volleyball events." }
+      },
+      {
+        "path": "/mixed-martial-arts-events/{eventId}",
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores mixed martial arts events." }
+      },
+      {
+        "path": "/kabaddi-events/{eventId}",
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores kabaddi events." }
+      },
+      {
+        "path": "/rugby-events/{eventId}",
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores rugby events." }
+      },
+      {
+        "path": "/futsal-events/{eventId}",
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores futsal events." }
+      },
+      {
+        "path": "/politics-events/{eventId}",
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores political events." }
+      },
+      {
+        "path": "/binary-events/{eventId}",
+        "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores binary events." }
       }
-    ],
-    "reasoning": "This Firestore data structure is designed for the Laser247 Clone application, focusing on user data, bets, and transactions. The structure prioritizes security, scalability, and ease of debugging, aligning with the core design principles outlined. Specifically, it ensures Authorization Independence and supports QAPs (Queries are not filters). Path-based ownership is used for private user data.\n\n*   `/users/{userId}`: Stores user profiles. This collection uses path-based ownership, where each user can only access their own document.  Authorization independence is achieved as user documents are self-contained.\n*   `/users/{userId}/bets/{betId}`: Stores bets placed by individual users.  This implements path-based ownership, making security rules straightforward.  The `userId` is present in the path itself, eliminating the need for `get()` calls to verify ownership. This supports QAPs because listing bets under a user requires no filtering on the client side. Denormalization is not needed here because the bets are directly scoped to the user in the path.\n*   `/users/{userId}/transactions/{transactionId}`: Stores transaction history for each user, applying path-based ownership to ensure only the user can access their own transactions.  Authorization Independence is assured because transaction documents are self-contained.  This supports QAPs because listing transactions requires no client-side filtering based on user identity. Denormalization is not needed here because the transactions are directly scoped to the user in the path.\n*   `/cricket-events/{eventId}`: A collection to store cricket events. It's designed to be publicly readable so that any visitor can see the match listings, but write access will be restricted to admin users to ensure data integrity.\n*   `/football-events/{eventId}`: A collection to store football events. It's designed to be publicly readable so that any visitor can see the match listings, but write access will be restricted to admin users to ensure data integrity."
+    ]
   }
 }

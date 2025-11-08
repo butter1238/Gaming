@@ -10,54 +10,34 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import RightSidebar from '@/components/home/RightSidebar';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { Input } from '@/components/ui/input';
-import { useForm, useForm as useFootballForm } from 'react-hook-form';
+import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Trash } from 'lucide-react';
 
-const cricketEventSchema = z.object({
+const eventSchema = z.object({
   name: z.string().min(1, 'Event name is required.'),
   status: z.string().min(1, 'Status is required.'),
   time: z.string().optional(),
   live: z.boolean().default(false),
 });
 
-type CricketEventForm = z.infer<typeof cricketEventSchema>;
-
-const footballEventSchema = z.object({
-  name: z.string().min(1, 'Event name is required.'),
-  status: z.string().min(1, 'Status is required.'),
-  time: z.string().optional(),
-  live: z.boolean().default(false),
-});
-
-type FootballEventForm = z.infer<typeof footballEventSchema>;
-
+type EventForm = z.infer<typeof eventSchema>;
 
 const AdminPage = () => {
   const firestore = useFirestore();
   const auth = useAuth();
   
-  const cricketForm = useForm<CricketEventForm>({
-    resolver: zodResolver(cricketEventSchema),
+  const form = useForm<EventForm>({
+    resolver: zodResolver(eventSchema),
     defaultValues: {
       name: '',
       status: 'Upcoming',
       time: '',
       live: false,
     },
-  });
-
-  const footballForm = useFootballForm<FootballEventForm>({
-    resolver: zodResolver(footballEventSchema),
-    defaultValues: {
-        name: '',
-        status: 'Upcoming',
-        time: '',
-        live: false,
-    }
   });
 
   useEffect(() => {
@@ -69,68 +49,196 @@ const AdminPage = () => {
   }, [auth]);
 
   // Memoized references
-  const usersCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'users') : null, [firestore]);
-  const headerLinksCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'menus/header/links') : null, [firestore]);
-  const sportsLinksCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'menus/sports/links') : null, [firestore]);
-  const cricketEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'cricket-events') : null, [firestore]);
-  const footballEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'football-events') : null, [firestore]);
-  
-  const cricketEventsQuery = useMemoFirebase(() => cricketEventsCollectionRef ? query(cricketEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [cricketEventsCollectionRef]);
-  const footballEventsQuery = useMemoFirebase(() => footballEventsCollectionRef ? query(footballEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [footballEventsCollectionRef]);
+  const collections = {
+      'users': useMemoFirebase(() => firestore ? collection(firestore, 'users') : null, [firestore]),
+      'header-links': useMemoFirebase(() => firestore ? collection(firestore, 'menus/header/links') : null, [firestore]),
+      'sports-links': useMemoFirebase(() => firestore ? collection(firestore, 'menus/sports/links') : null, [firestore]),
+      'cricket-events': useMemoFirebase(() => firestore ? collection(firestore, 'cricket-events') : null, [firestore]),
+      'football-events': useMemoFirebase(() => firestore ? collection(firestore, 'football-events') : null, [firestore]),
+      'tennis-events': useMemoFirebase(() => firestore ? collection(firestore, 'tennis-events') : null, [firestore]),
+      'basketball-events': useMemoFirebase(() => firestore ? collection(firestore, 'basketball-events') : null, [firestore]),
+      'baseball-events': useMemoFirebase(() => firestore ? collection(firestore, 'baseball-events') : null, [firestore]),
+      'ice-hockey-events': useMemoFirebase(() => firestore ? collection(firestore, 'ice-hockey-events') : null, [firestore]),
+      'table-tennis-events': useMemoFirebase(() => firestore ? collection(firestore, 'table-tennis-events') : null, [firestore]),
+      'darts-events': useMemoFirebase(() => firestore ? collection(firestore, 'darts-events') : null, [firestore]),
+      'volleyball-events': useMemoFirebase(() => firestore ? collection(firestore, 'volleyball-events') : null, [firestore]),
+      'mixed-martial-arts-events': useMemoFirebase(() => firestore ? collection(firestore, 'mixed-martial-arts-events') : null, [firestore]),
+      'kabaddi-events': useMemoFirebase(() => firestore ? collection(firestore, 'kabaddi-events') : null, [firestore]),
+      'rugby-events': useMemoFirebase(() => firestore ? collection(firestore, 'rugby-events') : null, [firestore]),
+      'futsal-events': useMemoFirebase(() => firestore ? collection(firestore, 'futsal-events') : null, [firestore]),
+      'politics-events': useMemoFirebase(() => firestore ? collection(firestore, 'politics-events') : null, [firestore]),
+      'binary-events': useMemoFirebase(() => firestore ? collection(firestore, 'binary-events') : null, [firestore]),
+  };
 
-  // Fetch collections
-  const { data: users, isLoading: isLoadingUsers } = useCollection<{ id: string; username: string; email: string; }>(usersCollectionRef);
-  const { data: headerLinks, isLoading: isLoadingHeader } = useCollection<{ label: string; href: string }>(headerLinksCollectionRef);
-  const { data: sportsLinks, isLoading: isLoadingSports } = useCollection<{ name: string; href: string }>(sportsLinksCollectionRef);
-  const { data: cricketEvents, isLoading: isLoadingCricketEvents } = useCollection(cricketEventsQuery);
-  const { data: footballEvents, isLoading: isLoadingFootballEvents } = useCollection(footballEventsQuery);
+  const queries = {
+      'cricket-events': useMemoFirebase(() => collections['cricket-events'] ? query(collections['cricket-events'], orderBy('createdAt', 'desc')) : null, [collections['cricket-events']]),
+      'football-events': useMemoFirebase(() => collections['football-events'] ? query(collections['football-events'], orderBy('createdAt', 'desc')) : null, [collections['football-events']]),
+      'tennis-events': useMemoFirebase(() => collections['tennis-events'] ? query(collections['tennis-events'], orderBy('createdAt', 'desc')) : null, [collections['tennis-events']]),
+      'basketball-events': useMemoFirebase(() => collections['basketball-events'] ? query(collections['basketball-events'], orderBy('createdAt', 'desc')) : null, [collections['basketball-events']]),
+      'baseball-events': useMemoFirebase(() => collections['baseball-events'] ? query(collections['baseball-events'], orderBy('createdAt', 'desc')) : null, [collections['baseball-events']]),
+      'ice-hockey-events': useMemoFirebase(() => collections['ice-hockey-events'] ? query(collections['ice-hockey-events'], orderBy('createdAt', 'desc')) : null, [collections['ice-hockey-events']]),
+      'table-tennis-events': useMemoFirebase(() => collections['table-tennis-events'] ? query(collections['table-tennis-events'], orderBy('createdAt', 'desc')) : null, [collections['table-tennis-events']]),
+      'darts-events': useMemoFirebase(() => collections['darts-events'] ? query(collections['darts-events'], orderBy('createdAt', 'desc')) : null, [collections['darts-events']]),
+      'volleyball-events': useMemoFirebase(() => collections['volleyball-events'] ? query(collections['volleyball-events'], orderBy('createdAt', 'desc')) : null, [collections['volleyball-events']]),
+      'mixed-martial-arts-events': useMemoFirebase(() => collections['mixed-martial-arts-events'] ? query(collections['mixed-martial-arts-events'], orderBy('createdAt', 'desc')) : null, [collections['mixed-martial-arts-events']]),
+      'kabaddi-events': useMemoFirebase(() => collections['kabaddi-events'] ? query(collections['kabaddi-events'], orderBy('createdAt', 'desc')) : null, [collections['kabaddi-events']]),
+      'rugby-events': useMemoFirebase(() => collections['rugby-events'] ? query(collections['rugby-events'], orderBy('createdAt', 'desc')) : null, [collections['rugby-events']]),
+      'futsal-events': useMemoFirebase(() => collections['futsal-events'] ? query(collections['futsal-events'], orderBy('createdAt', 'desc')) : null, [collections['futsal-events']]),
+      'politics-events': useMemoFirebase(() => collections['politics-events'] ? query(collections['politics-events'], orderBy('createdAt', 'desc')) : null, [collections['politics-events']]),
+      'binary-events': useMemoFirebase(() => collections['binary-events'] ? query(collections['binary-events'], orderBy('createdAt', 'desc')) : null, [collections['binary-events']]),
+  };
+
+  const { data: users, isLoading: isLoadingUsers } = useCollection<{ id: string; username: string; email: string; }>(collections.users);
+  const { data: headerLinks, isLoading: isLoadingHeader } = useCollection<{ label: string; href: string }>(collections['header-links']);
+  const { data: sportsLinks, isLoading: isLoadingSports } = useCollection<{ name: string; href: string }>(collections['sports-links']);
+
+  const eventData = {
+    'cricket-events': useCollection(queries['cricket-events']),
+    'football-events': useCollection(queries['football-events']),
+    'tennis-events': useCollection(queries['tennis-events']),
+    'basketball-events': useCollection(queries['basketball-events']),
+    'baseball-events': useCollection(queries['baseball-events']),
+    'ice-hockey-events': useCollection(queries['ice-hockey-events']),
+    'table-tennis-events': useCollection(queries['table-tennis-events']),
+    'darts-events': useCollection(queries['darts-events']),
+    'volleyball-events': useCollection(queries['volleyball-events']),
+    'mixed-martial-arts-events': useCollection(queries['mixed-martial-arts-events']),
+    'kabaddi-events': useCollection(queries['kabaddi-events']),
+    'rugby-events': useCollection(queries['rugby-events']),
+    'futsal-events': useCollection(queries['futsal-events']),
+    'politics-events': useCollection(queries['politics-events']),
+    'binary-events': useCollection(queries['binary-events']),
+  };
 
   const addTestUser = () => {
-    if (!usersCollectionRef) return;
+    if (!collections.users) return;
     const newUser = {
       username: `testuser${Math.floor(Math.random() * 1000)}`,
       email: `test${Math.floor(Math.random() * 1000)}@example.com`,
       registrationDate: serverTimestamp(),
     };
-    addDoc(usersCollectionRef, newUser).catch(console.error);
+    addDoc(collections.users, newUser).catch(console.error);
   };
   
-  const handleAddCricketEvent = (values: CricketEventForm) => {
-    if (!cricketEventsCollectionRef) return;
+  const handleAddEvent = (collectionName: keyof typeof collections) => (values: EventForm) => {
+    const collectionRef = collections[collectionName];
+    if (!collectionRef) return;
     
-    addDoc(cricketEventsCollectionRef, {
+    addDoc(collectionRef, {
       ...values,
-      icons: values.live ? ['play', 'f', 'b'] : [],
+      icons: values.live ? ['play'] : [],
       odds: ['-', '-', '-', '-', '-', '-'],
       createdAt: serverTimestamp(),
     }).then(() => {
-      cricketForm.reset();
+      form.reset();
     }).catch(console.error);
   };
 
-  const handleAddFootballEvent = (values: FootballEventForm) => {
-    if (!footballEventsCollectionRef) return;
-    
-    addDoc(footballEventsCollectionRef, {
-      ...values,
-      icons: values.live ? ['play', 'p'] : ['g'],
-      odds: ['-', '-', '-', '-', '-', '-'],
-      createdAt: serverTimestamp(),
-    }).then(() => {
-      footballForm.reset();
-    }).catch(console.error);
-  };
-  
-  const handleDeleteCricketEvent = (eventId: string) => {
+  const handleDeleteEvent = (collectionName: string, eventId: string) => {
     if (!firestore) return;
-    const eventDocRef = doc(firestore, 'cricket-events', eventId);
+    const eventDocRef = doc(firestore, collectionName, eventId);
     deleteDoc(eventDocRef).catch(console.error);
   };
-  
-  const handleDeleteFootballEvent = (eventId: string) => {
-    if (!firestore) return;
-    const eventDocRef = doc(firestore, 'football-events', eventId);
-    deleteDoc(eventDocRef).catch(console.error);
+
+  const EventManager = ({ title, collectionName }: { title: string; collectionName: keyof typeof collections }) => {
+    const { data: events, isLoading } = eventData[collectionName as keyof typeof eventData] || { data: [], isLoading: true };
+
+    return (
+      <Card className="col-span-1 md:col-span-3">
+        <CardHeader>
+          <CardTitle>Manage {title}</CardTitle>
+        </CardHeader>
+        <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <h4 className="font-bold mb-2">Add New {title} Event</h4>
+            <Form {...form}>
+              <form onSubmit={form.handleSubmit(handleAddEvent(collectionName))} className="space-y-4">
+                <FormField
+                  control={form.control}
+                  name="name"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel>Event Name</FormLabel>
+                      <FormControl>
+                        <Input placeholder="e.g., Team A vs Team B" {...field} />
+                      </FormControl>
+                      <FormMessage />
+                    </FormItem>
+                  )}
+                />
+                <FormField
+                  control={form.control}
+                  name="status"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel>Status</FormLabel>
+                      <FormControl>
+                        <Input placeholder="e.g., In-Play or 11:00" {...field} />
+                      </FormControl>
+                      <FormMessage />
+                    </FormItem>
+                  )}
+                />
+                <FormField
+                  control={form.control}
+                  name="time"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel>Time (if In-Play)</FormLabel>
+                      <FormControl>
+                        <Input placeholder="e.g., 12:30" {...field} />
+                      </FormControl>
+                      <FormMessage />
+                    </FormItem>
+                  )}
+                />
+                <FormField
+                  control={form.control}
+                  name="live"
+                  render={({ field }) => (
+                    <FormItem className="flex flex-row items-start space-x-3 space-y-0 rounded-md border p-4">
+                      <FormControl>
+                        <Checkbox
+                          checked={field.value}
+                          onCheckedChange={field.onChange}
+                        />
+                      </FormControl>
+                      <div className="space-y-1 leading-none">
+                        <FormLabel>Mark as Live Event</FormLabel>
+                      </div>
+                    </FormItem>
+                  )}
+                />
+                <Button type="submit" disabled={!auth?.currentUser}>Add Event</Button>
+              </form>
+            </Form>
+          </div>
+          <div>
+            <h4 className="font-bold mb-2">Current {title} Events</h4>
+            <ScrollArea className="h-96">
+              {isLoading && <p>Loading events...</p>}
+              {events && events.length > 0 ? (
+                <ul className="space-y-2 text-sm">
+                  {events.map((event) => (
+                    <li key={event.id} className="border p-2 rounded-md bg-muted flex justify-between items-center">
+                      <div>
+                        <p><strong>{event.name}</strong></p>
+                        <p>Status: {event.status} {event.live ? `(Live ${event.time})` : ''}</p>
+                      </div>
+                      <Button variant="destructive" size="icon" className="h-8 w-8" onClick={() => handleDeleteEvent(collectionName, event.id)}>
+                        <Trash size={16} />
+                      </Button>
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                !isLoading && <p>No {title.toLowerCase()} events found.</p>
+              )}
+            </ScrollArea>
+          </div>
+        </CardContent>
+      </Card>
+    );
   };
 
 
@@ -214,201 +322,24 @@ const AdminPage = () => {
                  </ScrollArea>
               </CardContent>
             </Card>
+          </div>
 
-            <Card className="col-span-1 md:col-span-3">
-                <CardHeader>
-                    <CardTitle>Manage Cricket Events</CardTitle>
-                </CardHeader>
-                <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div>
-                        <h4 className="font-bold mb-2">Add New Cricket Event</h4>
-                         <Form {...cricketForm}>
-                            <form onSubmit={cricketForm.handleSubmit(handleAddCricketEvent)} className="space-y-4">
-                                <FormField
-                                control={cricketForm.control}
-                                name="name"
-                                render={({ field }) => (
-                                    <FormItem>
-                                    <FormLabel>Event Name</FormLabel>
-                                    <FormControl>
-                                        <Input placeholder="e.g., Team A vs Team B" {...field} />
-                                    </FormControl>
-                                    <FormMessage />
-                                    </FormItem>
-                                )}
-                                />
-                                <FormField
-                                control={cricketForm.control}
-                                name="status"
-                                render={({ field }) => (
-                                    <FormItem>
-                                    <FormLabel>Status</FormLabel>
-                                    <FormControl>
-                                        <Input placeholder="e.g., In-Play or 11:00" {...field} />
-                                    </FormControl>
-                                    <FormMessage />
-                                    </FormItem>
-                                )}
-                                />
-                                <FormField
-                                control={cricketForm.control}
-                                name="time"
-                                render={({ field }) => (
-                                    <FormItem>
-                                    <FormLabel>Time (if In-Play)</FormLabel>
-                                    <FormControl>
-                                        <Input placeholder="e.g., 12:30" {...field} />
-                                    </FormControl>
-                                    <FormMessage />
-                                    </FormItem>
-                                )}
-                                />
-                                 <FormField
-                                    control={cricketForm.control}
-                                    name="live"
-                                    render={({ field }) => (
-                                        <FormItem className="flex flex-row items-start space-x-3 space-y-0 rounded-md border p-4">
-                                        <FormControl>
-                                            <Checkbox
-                                            checked={field.value}
-                                            onCheckedChange={field.onChange}
-                                            />
-                                        </FormControl>
-                                        <div className="space-y-1 leading-none">
-                                            <FormLabel>
-                                            Mark as Live Event
-                                            </FormLabel>
-                                        </div>
-                                        </FormItem>
-                                    )}
-                                    />
-                                <Button type="submit" disabled={!auth?.currentUser}>Add Event</Button>
-                            </form>
-                        </Form>
-                    </div>
-                     <div>
-                        <h4 className="font-bold mb-2">Current Cricket Events</h4>
-                         <ScrollArea className="h-96">
-                            {isLoadingCricketEvents && <p>Loading events...</p>}
-                            {cricketEvents && cricketEvents.length > 0 ? (
-                                <ul className="space-y-2 text-sm">
-                                    {cricketEvents.map((event) => (
-                                    <li key={event.id} className="border p-2 rounded-md bg-muted flex justify-between items-center">
-                                        <div>
-                                            <p><strong>{event.name}</strong></p>
-                                            <p>Status: {event.status} {event.live ? `(Live ${event.time})` : ''}</p>
-                                        </div>
-                                        <Button variant="destructive" size="icon" className="h-8 w-8" onClick={() => handleDeleteCricketEvent(event.id)}>
-                                            <Trash size={16} />
-                                        </Button>
-                                    </li>
-                                    ))}
-                                </ul>
-                            ) : (
-                                !isLoadingCricketEvents && <p>No cricket events found.</p>
-                            )}
-                         </ScrollArea>
-                    </div>
-                </CardContent>
-            </Card>
-
-            <Card className="col-span-1 md:col-span-3">
-                <CardHeader>
-                    <CardTitle>Manage Football Events</CardTitle>
-                </CardHeader>
-                <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div>
-                        <h4 className="font-bold mb-2">Add New Football Event</h4>
-                         <Form {...footballForm}>
-                            <form onSubmit={footballForm.handleSubmit(handleAddFootballEvent)} className="space-y-4">
-                                <FormField
-                                control={footballForm.control}
-                                name="name"
-                                render={({ field }) => (
-                                    <FormItem>
-                                    <FormLabel>Event Name</FormLabel>
-                                    <FormControl>
-                                        <Input placeholder="e.g., Team A vs Team B" {...field} />
-                                    </FormControl>
-                                    <FormMessage />
-                                    </FormItem>
-                                )}
-                                />
-                                <FormField
-                                control={footballForm.control}
-                                name="status"
-                                render={({ field }) => (
-                                    <FormItem>
-                                    <FormLabel>Status</FormLabel>
-                                    <FormControl>
-                                        <Input placeholder="e.g., In-Play or 16:30" {...field} />
-                                    </FormControl>
-                                    <FormMessage />
-                                    </FormItem>
-                                )}
-                                />
-                                <FormField
-                                control={footballForm.control}
-                                name="time"
-                                render={({ field }) => (
-                                    <FormItem>
-                                    <FormLabel>Time (if In-Play)</FormLabel>
-                                    <FormControl>
-                                        <Input placeholder="e.g., 12:30" {...field} />
-                                    </FormControl>
-                                    <FormMessage />
-                                    </FormItem>
-                                )}
-                                />
-                                 <FormField
-                                    control={footballForm.control}
-                                    name="live"
-                                    render={({ field }) => (
-                                        <FormItem className="flex flex-row items-start space-x-3 space-y-0 rounded-md border p-4">
-                                        <FormControl>
-                                            <Checkbox
-                                            checked={field.value}
-                                            onCheckedChange={field.onChange}
-                                            />
-                                        </FormControl>
-                                        <div className="space-y-1 leading-none">
-                                            <FormLabel>
-                                            Mark as Live Event
-                                            </FormLabel>
-                                        </div>
-                                        </FormItem>
-                                    )}
-                                    />
-                                <Button type="submit" disabled={!auth?.currentUser}>Add Football Event</Button>
-                            </form>
-                        </Form>
-                    </div>
-                     <div>
-                        <h4 className="font-bold mb-2">Current Football Events</h4>
-                         <ScrollArea className="h-96">
-                            {isLoadingFootballEvents && <p>Loading events...</p>}
-                            {footballEvents && footballEvents.length > 0 ? (
-                                <ul className="space-y-2 text-sm">
-                                    {footballEvents.map((event) => (
-                                    <li key={event.id} className="border p-2 rounded-md bg-muted flex justify-between items-center">
-                                        <div>
-                                            <p><strong>{event.name}</strong></p>
-                                            <p>Status: {event.status} {event.live ? `(Live ${event.time})` : ''}</p>
-                                        </div>
-                                        <Button variant="destructive" size="icon" className="h-8 w-8" onClick={() => handleDeleteFootballEvent(event.id)}>
-                                            <Trash size={16} />
-                                        </Button>
-                                    </li>
-                                    ))}
-                                </ul>
-                            ) : (
-                                !isLoadingFootballEvents && <p>No football events found.</p>
-                            )}
-                         </ScrollArea>
-                    </div>
-                </CardContent>
-            </Card>
-
+          <div className="space-y-4">
+            <EventManager title="Cricket" collectionName="cricket-events" />
+            <EventManager title="Football" collectionName="football-events" />
+            <EventManager title="Tennis" collectionName="tennis-events" />
+            <EventManager title="Basketball" collectionName="basketball-events" />
+            <EventManager title="Baseball" collectionName="baseball-events" />
+            <EventManager title="Ice Hockey" collectionName="ice-hockey-events" />
+            <EventManager title="Table Tennis" collectionName="table-tennis-events" />
+            <EventManager title="Darts" collectionName="darts-events" />
+            <EventManager title="Volleyball" collectionName="volleyball-events" />
+            <EventManager title="Mixed Martial Arts" collectionName="mixed-martial-arts-events" />
+            <EventManager title="Kabaddi" collectionName="kabaddi-events" />
+            <EventManager title="Rugby" collectionName="rugby-events" />
+            <EventManager title="Futsal" collectionName="futsal-events" />
+            <EventManager title="Politics" collectionName="politics-events" />
+            <EventManager title="Binary" collectionName="binary-events" />
           </div>
 
         </main>

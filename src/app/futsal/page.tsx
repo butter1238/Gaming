@@ -18,23 +18,23 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Filter, ChevronDown, Pin, Footprints } from 'lucide-react';
+import { Filter, Pin, Footprints } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const FutsalPage = () => {
   const carouselImages = PlaceHolderImages.filter(img =>
     img.id.startsWith('carousel-')
   );
 
-  const futsalEvents = [
-    { name: 'Brazil vs. Spain', time: '12:30', live: false },
-    { name: 'Argentina vs. Portugal', time: '13:30', live: false },
-    { name: 'Russia vs. Kazakhstan', time: '15:30', live: false },
-    { name: 'Iran vs. Uzbekistan', time: '15:30', live: false },
-    { name: 'Thailand vs. Japan', time: '19:30', live: false },
-  ];
+  const firestore = useFirestore();
+  const futsalEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'futsal-events') : null, [firestore]);
+  const futsalEventsQuery = useMemoFirebase(() => futsalEventsCollectionRef ? query(futsalEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [futsalEventsCollectionRef]);
+  const { data: futsalEvents, isLoading } = useCollection(futsalEventsQuery);
+
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -98,8 +98,18 @@ const FutsalPage = () => {
                       </TableRow>
                     </TableHeader>
                   <TableBody>
-                    {futsalEvents.map((event, index) => (
-                      <TableRow key={index}>
+                    {isLoading && (
+                        <TableRow>
+                            <TableCell colSpan={5} className="text-center h-24">Loading events...</TableCell>
+                        </TableRow>
+                    )}
+                    {!isLoading && futsalEvents?.length === 0 && (
+                        <TableRow>
+                            <TableCell colSpan={5} className="text-center h-24">No futsal events found.</TableCell>
+                        </TableRow>
+                    )}
+                    {futsalEvents?.map((event) => (
+                      <TableRow key={event.id}>
                         <TableCell className="font-medium text-left">
                           <div className="flex items-start gap-2">
                             <span
@@ -112,7 +122,8 @@ const FutsalPage = () => {
                                 {event.name}
                               </Link>
                               <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
-                                <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>
+                                {event.status === 'In-Play' ? <span className="text-green-500 font-bold">In-Play</span> : <span>{event.status}</span>}
+                                {event.icons?.includes('p') && <span className="bg-green-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
                                 <span>{event.time}</span>
                               </div>
                             </div>

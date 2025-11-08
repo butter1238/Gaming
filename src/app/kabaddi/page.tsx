@@ -18,10 +18,12 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Filter, ChevronDown, Pin, Play } from 'lucide-react';
+import { Filter, Pin, Play } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const KabaddiIcon = () => (
     <svg
@@ -42,16 +44,10 @@ const KabaddiPage = () => {
     img.id.startsWith('carousel-')
   );
 
-  const kabaddiEvents = [
-    ...Array.from({ length: 20 }, (_, i) => ({
-        name: `Team ${String.fromCharCode(65 + i)} vs Team ${String.fromCharCode(66 + i)}`,
-        status: i < 5 ? 'In-Play' : '18:00',
-        time: i < 5 ? `${17 + i}:${30 + i * 5}` : '',
-        icons: i < 5 ? ['play'] : [],
-        odds: i < 10 ? [(1.5 + i * 0.1).toFixed(2), (1.55 + i * 0.1).toFixed(2), (4.5 - i * 0.2).toFixed(2), (4.6 - i * 0.2).toFixed(2), (2.5 + i * 0.1).toFixed(2), (2.55 + i * 0.1).toFixed(2)] : ['-', '-', '-', '-', '-', '-'],
-        live: i < 5,
-    }))
-  ];
+  const firestore = useFirestore();
+  const kabaddiEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'kabaddi-events') : null, [firestore]);
+  const kabaddiEventsQuery = useMemoFirebase(() => kabaddiEventsCollectionRef ? query(kabaddiEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [kabaddiEventsCollectionRef]);
+  const { data: kabaddiEvents, isLoading } = useCollection(kabaddiEventsQuery);
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -115,9 +111,20 @@ const KabaddiPage = () => {
                       </TableRow>
                     </TableHeader>
                   <TableBody>
-                    {kabaddiEvents.length > 0 ? (
-                        kabaddiEvents.map((event, index) => (
-                           <TableRow key={index}>
+                    {isLoading && (
+                        <TableRow>
+                            <TableCell colSpan={5} className="text-center h-24">Loading events...</TableCell>
+                        </TableRow>
+                    )}
+                    {!isLoading && kabaddiEvents?.length === 0 ? (
+                        <TableRow>
+                            <TableCell colSpan={5} className="text-center text-muted-foreground py-10">
+                                No kabaddi events found.
+                            </TableCell>
+                        </TableRow>
+                    ) : (
+                        kabaddiEvents?.map((event) => (
+                           <TableRow key={event.id}>
                           <TableCell className="font-medium text-left">
                             <div className="flex items-start gap-2">
                               <span
@@ -132,9 +139,9 @@ const KabaddiPage = () => {
                                   {event.name}
                                 </Link>
                                 <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
-                                  {event.status === 'In-Play' && <span className="text-green-500 font-bold">In-Play</span>}
-                                  {event.icons.includes('play') && <Play size={14} className="text-blue-400 fill-current" />}
-                                  <span>{event.status !== 'In-Play' ? event.status : event.time}</span>
+                                  {event.status === 'In-Play' ? <span className="text-green-500 font-bold">In-Play</span> : <span>{event.status}</span>}
+                                  {event.icons?.includes('play') && <Play size={14} className="text-blue-400 fill-current" />}
+                                  <span>{event.time}</span>
                                 </div>
                               </div>
                             </div>
@@ -164,12 +171,6 @@ const KabaddiPage = () => {
                           </TableCell>
                         </TableRow>
                         ))
-                    ) : (
-                        <TableRow>
-                            <TableCell colSpan={5} className="text-center text-muted-foreground py-10">
-                                No data found
-                            </TableCell>
-                        </TableRow>
                     )}
                   </TableBody>
                 </Table>

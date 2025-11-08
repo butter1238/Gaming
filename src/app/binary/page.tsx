@@ -16,25 +16,22 @@ import {
   TableCell,
   TableRow,
 } from '@/components/ui/table';
-import { CandlestickChart, Filter, ChevronDown, Pin } from 'lucide-react';
+import { CandlestickChart, Filter, Pin } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const BinaryPage = () => {
   const carouselImages = PlaceHolderImages.filter(img =>
     img.id.startsWith('carousel-')
   );
 
-  const binaryEvents = [
-    {
-      name: 'Binary / 2025/11/04',
-      status: 'In-Play',
-      time: '10:00',
-      icons: ['f'],
-      live: true,
-    },
-  ];
+  const firestore = useFirestore();
+  const binaryEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'binary-events') : null, [firestore]);
+  const binaryEventsQuery = useMemoFirebase(() => binaryEventsCollectionRef ? query(binaryEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [binaryEventsCollectionRef]);
+  const { data: binaryEvents, isLoading } = useCollection(binaryEventsQuery);
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -89,8 +86,18 @@ const BinaryPage = () => {
               <div className="overflow-x-auto">
                 <Table>
                   <TableBody>
-                    {binaryEvents.map((event, index) => (
-                      <TableRow key={index}>
+                     {isLoading && (
+                        <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">Loading events...</TableCell>
+                        </TableRow>
+                      )}
+                      {!isLoading && binaryEvents?.length === 0 && (
+                         <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">No binary events found.</TableCell>
+                        </TableRow>
+                      )}
+                    {binaryEvents?.map((event) => (
+                      <TableRow key={event.id}>
                         <TableCell className="font-medium text-left w-[50%]">
                           <div className="flex items-start gap-2">
                             <span
@@ -106,7 +113,7 @@ const BinaryPage = () => {
                               </Link>
                               <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
                                 {event.status === 'In-Play' && <span className="text-green-500 font-bold">In-Play</span>}
-                                {event.icons.includes('f') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">F</span>}
+                                {event.icons?.includes('f') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">F</span>}
                                 <span>{event.time}</span>
                               </div>
                             </div>
@@ -114,6 +121,11 @@ const BinaryPage = () => {
                         </TableCell>
                          <TableCell colSpan={3}>
                             <Button variant="outline" className="border-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700">→ Click Here</Button>
+                        </TableCell>
+                         <TableCell className="text-center">
+                            <Button variant="ghost" size="icon" className="h-6 w-6">
+                                <Pin size={16} />
+                            </Button>
                         </TableCell>
                       </TableRow>
                     ))}

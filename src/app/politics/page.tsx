@@ -18,32 +18,22 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Filter, ChevronDown, Pin, Scale } from 'lucide-react';
+import { Filter, Pin, Scale } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const PoliticsPage = () => {
   const carouselImages = PlaceHolderImages.filter(img =>
     img.id.startsWith('carousel-')
   );
 
-  const politicsEvents = [
-    {
-      name: 'Bihar Election 2025',
-      status: 'In-Play',
-      time: '30/11/2025 22:30',
-      icons: ['f'],
-      live: true,
-    },
-    ...Array.from({ length: 19 }, (_, i) => ({
-      name: `State Election ${String.fromCharCode(65 + i)} ${2026 + Math.floor(i/5)}`,
-      status: 'Upcoming',
-      time: `15/0${(i % 9) + 1}/${2026 + Math.floor(i/5)}`,
-      icons: [],
-      live: false,
-    })),
-  ];
+  const firestore = useFirestore();
+  const politicsEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'politics-events') : null, [firestore]);
+  const politicsEventsQuery = useMemoFirebase(() => politicsEventsCollectionRef ? query(politicsEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [politicsEventsCollectionRef]);
+  const { data: politicsEvents, isLoading } = useCollection(politicsEventsQuery);
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -107,8 +97,18 @@ const PoliticsPage = () => {
                       </TableRow>
                     </TableHeader>
                   <TableBody>
-                    {politicsEvents.map((event, index) => (
-                      <TableRow key={index}>
+                     {isLoading && (
+                        <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">Loading events...</TableCell>
+                        </TableRow>
+                      )}
+                      {!isLoading && politicsEvents?.length === 0 && (
+                         <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">No politics events found.</TableCell>
+                        </TableRow>
+                      )}
+                    {politicsEvents?.map((event) => (
+                      <TableRow key={event.id}>
                         <TableCell className="font-medium text-left">
                           <div className="flex items-start gap-2">
                             <span
@@ -124,7 +124,7 @@ const PoliticsPage = () => {
                               </Link>
                               <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
                                 {event.status === 'In-Play' && <span className="text-green-500 font-bold">In-Play</span>}
-                                {event.icons.includes('f') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">F</span>}
+                                {event.icons?.includes('f') && <span className="bg-blue-400 text-white text-[10px] font-bold px-1 rounded-sm">F</span>}
                                 <span>{event.time}</span>
                               </div>
                             </div>

@@ -18,10 +18,12 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Filter, ChevronDown, Pin, Play } from 'lucide-react';
+import { Filter, Pin, Play } from 'lucide-react';
 import Link from 'next/link';
 import SportsList from '@/components/home/SportsList';
 import RightSidebar from '@/components/home/RightSidebar';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const BasketballIcon = () => (
     <svg
@@ -51,71 +53,10 @@ const BasketballPage = () => {
     img.id.startsWith('carousel-')
   );
 
-  const basketballEvents = [
-    {
-        name: 'Independiente Bkb vs. ITD Santa Tecla BKB',
-        status: 'Upcoming',
-        time: '06:45',
-        icons: ['p'],
-        live: false,
-    },
-    {
-        name: 'LA Clippers vs. Miami Heat',
-        status: 'In-Play',
-        time: '09:00',
-        icons: ['p'],
-        live: true,
-    },
-    {
-        name: 'Washington Huskies vs. Arkansas-Pine Bluff Golden Lions',
-        status: 'In-Play',
-        time: '09:30',
-        icons: ['p'],
-        live: true,
-    },
-    {
-        name: 'Seoul SK Knights vs. KCC Egis',
-        status: 'Upcoming',
-        time: '15:30',
-        icons: ['play', 'p'],
-        live: false,
-    },
-    {
-        name: 'Perth Lynx vs. Townsville Fire',
-        status: 'Upcoming',
-        time: '15:30',
-        icons: ['p'],
-        live: false,
-    },
-    {
-        name: 'BK Uralmash Yekaterinburg vs. BC Samara',
-        status: 'Upcoming',
-        time: '17:30',
-        icons: ['p'],
-        live: false,
-    },
-    {
-        name: 'AL Sharjah vs. AL Arabi (Qat)',
-        status: 'Upcoming',
-        time: '20:30',
-        icons: [],
-        live: false,
-    },
-    {
-        name: 'Zenit-2 St Petersburg vs. BC Novosibirsk',
-        status: 'Upcoming',
-        time: '21:30',
-        icons: ['p'],
-        live: false,
-    },
-    {
-        name: 'Turk Telekom vs. Panionios BC Athens',
-        status: 'Upcoming',
-        time: '21:30',
-        icons: ['p'],
-        live: false,
-    }
-  ];
+  const firestore = useFirestore();
+  const basketballEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'basketball-events') : null, [firestore]);
+  const basketballEventsQuery = useMemoFirebase(() => basketballEventsCollectionRef ? query(basketballEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [basketballEventsCollectionRef]);
+  const { data: basketballEvents, isLoading } = useCollection(basketballEventsQuery);
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -179,8 +120,18 @@ const BasketballPage = () => {
                       </TableRow>
                     </TableHeader>
                   <TableBody>
-                    {basketballEvents.map((event, index) => (
-                      <TableRow key={index}>
+                     {isLoading && (
+                        <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">Loading events...</TableCell>
+                        </TableRow>
+                      )}
+                      {!isLoading && basketballEvents?.length === 0 && (
+                         <TableRow>
+                          <TableCell colSpan={5} className="text-center h-24">No basketball events found.</TableCell>
+                        </TableRow>
+                      )}
+                    {basketballEvents?.map((event) => (
+                      <TableRow key={event.id}>
                         <TableCell className="font-medium text-left">
                           <div className="flex items-start gap-2">
                             <span
@@ -195,9 +146,9 @@ const BasketballPage = () => {
                                 {event.name}
                               </Link>
                               <div className="flex items-center gap-2 text-xs text-muted-foreground mt-1">
-                                {event.status === 'In-Play' && <span className="text-green-500 font-bold">In-Play</span>}
-                                {event.icons.includes('play') && <Play size={14} className="text-blue-400 fill-current" />}
-                                {event.icons.includes('p') && <span className="bg-purple-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
+                                {event.status === 'In-Play' ? <span className="text-green-500 font-bold">In-Play</span> : <span>{event.status}</span>}
+                                {event.icons?.includes('play') && <Play size={14} className="text-blue-400 fill-current" />}
+                                {event.icons?.includes('p') && <span className="bg-purple-500 text-white text-[10px] font-bold px-1 rounded-sm">P</span>}
                                 <span>{event.time}</span>
                               </div>
                             </div>
