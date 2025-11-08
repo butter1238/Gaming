@@ -1,7 +1,9 @@
 'use client';
 
-import { useFirestore, useCollection, useMemoFirebase } from '@/firebase';
+import { useEffect } from 'react';
+import { useAuth, useFirestore, useCollection, useMemoFirebase } from '@/firebase';
 import { addDocumentNonBlocking } from '@/firebase/non-blocking-updates';
+import { signInAnonymously } from 'firebase/auth';
 import { collection, serverTimestamp } from 'firebase/firestore';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -9,6 +11,16 @@ import RightSidebar from '@/components/home/RightSidebar';
 
 const AdminPage = () => {
   const firestore = useFirestore();
+  const auth = useAuth();
+
+  useEffect(() => {
+    // Sign in anonymously to get permissions
+    if (auth) {
+      signInAnonymously(auth).catch((error) => {
+        console.error("Anonymous sign-in failed:", error);
+      });
+    }
+  }, [auth]);
 
   // Memoized reference to the 'users' collection
   const usersCollectionRef = useMemoFirebase(() => {
@@ -21,8 +33,8 @@ const AdminPage = () => {
 
   // Function to add a new test user
   const addTestUser = () => {
-    if (!usersCollectionRef) {
-      console.error("Firestore or collection reference is not initialized");
+    if (!usersCollectionRef || !auth.currentUser) {
+      console.error("Firestore, auth, or collection reference is not initialized");
       return;
     }
     const newUser = {
@@ -42,11 +54,12 @@ const AdminPage = () => {
           <Card>
             <CardHeader className="flex flex-row items-center justify-between">
               <CardTitle>Admin Panel</CardTitle>
-              <Button onClick={addTestUser}>Add Test User</Button>
+              <Button onClick={addTestUser} disabled={!auth.currentUser}>Add Test User</Button>
             </CardHeader>
             <CardContent>
               <h4 className="text-lg font-semibold mb-4">Users from Database</h4>
               {isLoading && <p>Loading users...</p>}
+              {!isLoading && !users && <p>Connecting to the database...</p>}
               {users && users.length > 0 ? (
                 <ul className="space-y-2">
                   {users.map((user) => (
@@ -58,7 +71,7 @@ const AdminPage = () => {
                   ))}
                 </ul>
               ) : (
-                !isLoading && <p>No users in the database yet. Click the button to add one.</p>
+                !isLoading && users && <p>No users in the database yet. Click the button to add one.</p>
               )}
             </CardContent>
           </Card>
