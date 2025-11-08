@@ -1,0 +1,175 @@
+{
+  "entities": {
+    "User": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "User",
+      "type": "object",
+      "description": "Represents a user of the Laser247 Clone application.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the User entity."
+        },
+        "username": {
+          "type": "string",
+          "description": "The username of the user."
+        },
+        "email": {
+          "type": "string",
+          "description": "The email address of the user.",
+          "format": "email"
+        },
+        "registrationDate": {
+          "type": "string",
+          "description": "The date and time when the user registered.",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "username",
+        "email",
+        "registrationDate"
+      ]
+    },
+    "Bet": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Bet",
+      "type": "object",
+      "description": "Represents a bet placed by a user.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the Bet entity."
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to User. (Relationship: User 1:N Bet)"
+        },
+        "amount": {
+          "type": "number",
+          "description": "The amount of the bet."
+        },
+        "outcome": {
+          "type": "string",
+          "description": "The outcome of the bet (e.g., win, lose, draw)."
+        },
+        "timestamp": {
+          "type": "string",
+          "description": "The date and time when the bet was placed.",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "amount",
+        "outcome",
+        "timestamp"
+      ]
+    },
+    "Transaction": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Transaction",
+      "type": "object",
+      "description": "Represents a financial transaction made by a user.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the Transaction entity."
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to User. (Relationship: User 1:N Transaction)"
+        },
+        "type": {
+          "type": "string",
+          "description": "The type of transaction (e.g., deposit, withdrawal)."
+        },
+        "amount": {
+          "type": "number",
+          "description": "The amount of the transaction."
+        },
+        "timestamp": {
+          "type": "string",
+          "description": "The date and time when the transaction occurred.",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "type",
+        "amount",
+        "timestamp"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/users/{userId}",
+        "definition": {
+          "entityName": "User",
+          "schema": {
+            "$ref": "#/backend/entities/User"
+          },
+          "description": "Stores user profiles. Uses path-based ownership for simple security rules.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier of the user."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}/bets/{betId}",
+        "definition": {
+          "entityName": "Bet",
+          "schema": {
+            "$ref": "#/backend/entities/Bet"
+          },
+          "description": "Stores bets placed by individual users. Implements path-based ownership for straightforward security. No denormalization needed; user scoped in the path.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier of the user."
+            },
+            {
+              "name": "betId",
+              "description": "The unique identifier of the bet."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}/transactions/{transactionId}",
+        "definition": {
+          "entityName": "Transaction",
+          "schema": {
+            "$ref": "#/backend/entities/Transaction"
+          },
+          "description": "Stores transaction history for each user, applying path-based ownership. Authorization Independence assured; document is self-contained.  User scoped in the path. No denormalization needed.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier of the user."
+            },
+            {
+              "name": "transactionId",
+              "description": "The unique identifier of the transaction."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "This Firestore data structure is designed for the Laser247 Clone application, focusing on user data, bets, and transactions. The structure prioritizes security, scalability, and ease of debugging, aligning with the core design principles outlined. Specifically, it ensures Authorization Independence and supports QAPs (Queries are not filters). Path-based ownership is used for private user data.\n\n*   `/users/{userId}`: Stores user profiles. This collection uses path-based ownership, where each user can only access their own document.  Authorization independence is achieved as user documents are self-contained.\n*   `/users/{userId}/bets/{betId}`: Stores bets placed by individual users.  This implements path-based ownership, making security rules straightforward.  The `userId` is present in the path itself, eliminating the need for `get()` calls to verify ownership. This supports QAPs because listing bets under a user requires no filtering on the client side. Denormalization is not needed here because the bets are directly scoped to the user in the path.\n*   `/users/{userId}/transactions/{transactionId}`: Stores transaction history for each user, applying path-based ownership to ensure only the user can access their own transactions.  Authorization Independence is assured because transaction documents are self-contained.  This supports QAPs because listing transactions requires no client-side filtering based on user identity. Denormalization is not needed here because the transactions are directly scoped to the user in the path.\n\nThis structure facilitates simple, robust, and easily debuggable security rules because authorization relies solely on `request.auth.uid` and the path structure. There are no dependencies on parent documents or complex role hierarchies."
+  }
+}
