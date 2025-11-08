@@ -2,7 +2,7 @@
 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { LogIn, User, ArrowRight } from "lucide-react";
+import { LogIn, User, ArrowRight, Shield } from "lucide-react";
 import Link from "next/link";
 import {
   Sheet,
@@ -88,6 +88,9 @@ const Header = () => {
             </Button>
             <Button variant="destructive" size="sm" className="h-8">
               Login With Demo ID <ArrowRight className="ml-1 h-4 w-4" />
+            </Button>
+            <Button variant="secondary" size="sm" className="h-8 bg-blue-600 hover:bg-blue-700 text-white">
+              Admin <Shield className="ml-1 h-4 w-4" />
             </Button>
           </div>
         </div>
