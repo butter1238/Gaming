@@ -15,7 +15,7 @@ import NewsTicker from "./NewsTicker";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { useCollection, useFirestore, useMemoFirebase } from "@/firebase";
-import { collection } from "firebase/firestore";
+import { collection, query, orderBy } from "firebase/firestore";
 import { setupHeaderLinks } from "@/lib/setup-links";
 import { useEffect } from "react";
 
@@ -33,7 +33,7 @@ const Header = () => {
     if (!firestore) return null;
     return collection(firestore, 'menus/header/links');
   }, [firestore]);
-
+  
   const { data: navLinks, isLoading } = useCollection<{ href: string; label: string; className?: string; new?: boolean; }>(navLinksCollectionRef);
 
   return (

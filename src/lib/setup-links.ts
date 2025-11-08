@@ -31,7 +31,7 @@ export const setupHeaderLinks = async (firestore: Firestore) => {
     if (snapshot.empty) {
         const batch = writeBatch(firestore);
         headerLinks.forEach(link => {
-            const docRef = doc(linksCollectionRef);
+            const docRef = doc(linksCollectionRef, link.label.toLowerCase().replace(/ /g, '-'));
             batch.set(docRef, link);
         });
         await batch.commit();
