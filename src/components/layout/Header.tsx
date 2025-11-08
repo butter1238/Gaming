@@ -107,7 +107,7 @@ const Header = () => {
 const NavLink = ({ href, children, className }: { href: string; children: React.ReactNode; className?: string }) => (
   <Link
     href={href}
-    className={cn("flex items-center gap-2 text-xs font-bold text-primary-foreground hover:bg-black/10 transition-colors px-2 py-1 rounded-sm", className)}
+    className={cn("relative flex items-center gap-2 text-xs font-bold text-primary-foreground hover:bg-black/10 transition-colors px-2 py-1 rounded-sm", className)}
   >
     {children}
   </Link>
