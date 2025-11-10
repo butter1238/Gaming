@@ -137,5 +137,9 @@ service cloud.firestore {
       allow read: if true;
       allow write: if request.auth != null;
     }
+    match /greyhound-racing-events/{eventId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
   }
 }

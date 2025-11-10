@@ -19,6 +19,8 @@ import {
 import { Tv } from 'lucide-react';
 import SportsList from '@/components/home/SportsList';
 import Link from 'next/link';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const GreyhoundIcon = () => (
   <svg
@@ -39,44 +41,10 @@ const GreyhoundRacingPage = () => {
     img.id.startsWith('carousel-')
   );
 
-  const racingEvents = [
-    {
-      name: 'Sale (AUS) 4th Nov',
-      times: ['11:08', '11:30', '11:52', '12:10', '12:26', '12:48', '13:07', '13:24', '13:48'],
-    },
-    {
-      name: 'Horsham (AUS) 4th Nov',
-      times: ['11:23', '11:43', '12:03', '12:22', '12:41', '12:56', '13:19', '13:42'],
-    },
-    {
-      name: 'Mandurah (AUS) 4th Nov',
-      times: ['12:44', '13:03', '13:22', '13:45', '14:04', '14:29', '14:45', '15:10'],
-    },
-    {
-      name: 'Angle Park (AUS) 4th Nov',
-      times: ['12:52', '13:15', '13:34', '14:00', '14:19', '14:39', '14:58'],
-    },
-    {
-      name: 'Geelong (AUS) 4th Nov',
-      times: ['12:59', '13:14', '13:37', '13:54', '14:17', '14:37', '14:57'],
-    },
-    {
-      name: 'Bulli (AUS) 4th Nov',
-      times: ['13:17'],
-    },
-    {
-      name: 'Gosford (AUS) 4th Nov',
-      times: ['13:27', '13:51', '14:14', '14:34', '14:54'],
-    },
-    {
-      name: 'Launceston (AUS) 4th Nov',
-      times: ['13:55', '14:11', '14:36', '14:55'],
-    },
-    {
-      name: 'Townsville (AUS) 4th Nov',
-      times: ['14:22', '14:42', '15:05'],
-    },
-  ];
+  const firestore = useFirestore();
+  const racingEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'greyhound-racing-events') : null, [firestore]);
+  const racingEventsQuery = useMemoFirebase(() => racingEventsCollectionRef ? query(racingEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [racingEventsCollectionRef]);
+  const { data: racingEvents, isLoading } = useCollection(racingEventsQuery);
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -123,7 +91,17 @@ const GreyhoundRacingPage = () => {
                 <div className="overflow-x-auto">
                     <Table>
                     <TableBody>
-                        {racingEvents.map((event, index) => (
+                        {isLoading && (
+                          <TableRow>
+                            <TableCell colSpan={2} className="text-center h-24 text-white">Loading events...</TableCell>
+                          </TableRow>
+                        )}
+                        {!isLoading && racingEvents?.length === 0 && (
+                          <TableRow>
+                            <TableCell colSpan={2} className="text-center h-24 text-white">No greyhound racing events found.</TableCell>
+                          </TableRow>
+                        )}
+                        {racingEvents?.map((event, index) => (
                         <TableRow key={index} className="border-slate-700 hover:bg-slate-800/50">
                             <TableCell className="w-[40%] py-3">
                             <div className="flex items-center gap-3 text-white">
@@ -133,7 +111,7 @@ const GreyhoundRacingPage = () => {
                             </TableCell>
                             <TableCell className="py-3">
                             <div className="flex items-center gap-2 justify-start flex-wrap">
-                                {event.times.map(time => (
+                                {event.times.map((time: string) => (
                                 <Button
                                     key={time}
                                     variant="secondary"
