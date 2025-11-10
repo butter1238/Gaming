@@ -10,7 +10,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import RightSidebar from '@/components/home/RightSidebar';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { Input } from '@/components/ui/input';
-import { useForm } from 'react-hook-form';
+import { useForm, UseFormReturn } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
@@ -31,16 +31,6 @@ const AdminPage = () => {
   const firestore = useFirestore();
   const auth = useAuth();
   
-  const form = useForm<EventForm>({
-    resolver: zodResolver(eventSchema),
-    defaultValues: {
-      name: '',
-      status: 'Upcoming',
-      time: '',
-      live: false,
-    },
-  });
-
   useEffect(() => {
     if (auth && !auth.currentUser) {
       signInAnonymously(auth).catch((error) => {
@@ -121,7 +111,7 @@ const AdminPage = () => {
     addDoc(collections.users, newUser).catch(console.error);
   };
   
-  const handleAddEvent = (collectionName: keyof typeof collections) => (values: EventForm) => {
+  const handleAddEvent = (collectionName: keyof typeof collections, form: UseFormReturn<EventForm>) => (values: EventForm) => {
     const collectionRef = collections[collectionName];
     if (!collectionRef) return;
     
@@ -131,7 +121,12 @@ const AdminPage = () => {
       odds: ['-', '-', '-', '-', '-', '-'],
       createdAt: serverTimestamp(),
     }).then(() => {
-      form.reset();
+      form.reset({
+        name: '',
+        status: 'Upcoming',
+        time: '',
+        live: false,
+      });
     }).catch(console.error);
   };
 
@@ -143,6 +138,16 @@ const AdminPage = () => {
 
   const EventManager = ({ title, collectionName }: { title: string; collectionName: keyof typeof collections }) => {
     const { data: events, isLoading } = eventData[collectionName as keyof typeof eventData] || { data: [], isLoading: true };
+    
+    const form = useForm<EventForm>({
+      resolver: zodResolver(eventSchema),
+      defaultValues: {
+        name: '',
+        status: 'Upcoming',
+        time: '',
+        live: false,
+      },
+    });
 
     return (
       <Card className="col-span-1 md:col-span-3">
@@ -153,7 +158,7 @@ const AdminPage = () => {
           <div>
             <h4 className="font-bold mb-2">Add New {title} Event</h4>
             <Form {...form}>
-              <form onSubmit={form.handleSubmit(handleAddEvent(collectionName))} className="space-y-4">
+              <form onSubmit={form.handleSubmit(handleAddEvent(collectionName, form))} className="space-y-4">
                 <FormField
                   control={form.control}
                   name="name"
@@ -362,3 +367,5 @@ const AdminPage = () => {
 };
 
 export default AdminPage;
+
+    
