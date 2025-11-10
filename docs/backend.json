@@ -56,6 +56,30 @@
             "createdAt": { "type": "string", "format": "date-time", "description": "Creation timestamp." }
         },
         "required": ["name", "status", "live", "createdAt"]
+    },
+    "HorseRacingEvent": {
+      "title": "Horse Racing Event",
+      "type": "object",
+      "description": "Represents a horse racing event with multiple race times.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "The name of the event location and date."
+        },
+        "times": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "List of race times for the event."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp."
+        }
+      },
+      "required": ["name", "times", "createdAt"]
     }
   },
   "auth": { "providers": ["password", "anonymous"] },
@@ -132,6 +156,10 @@
       {
         "path": "/binary-events/{eventId}",
         "definition": { "entityName": "Event", "schema": { "$ref": "#/entities/Event" }, "description": "Stores binary events." }
+      },
+      {
+        "path": "/horse-racing-events/{eventId}",
+        "definition": { "entityName": "HorseRacingEvent", "schema": { "$ref": "#/entities/HorseRacingEvent" }, "description": "Stores horse racing events." }
       }
     ]
   }

@@ -19,62 +19,18 @@ import {
 import { Tv } from 'lucide-react';
 import SportsList from '@/components/home/SportsList';
 import Link from 'next/link';
+import { useCollection, useFirestore, useMemoFirebase } from '@/firebase';
+import { collection, query, orderBy } from 'firebase/firestore';
 
 const HorseRacingPage = () => {
   const carouselImages = PlaceHolderImages.filter(img =>
     img.id.startsWith('carousel-')
   );
 
-  const racingEvents = [
-    {
-      name: 'Kembla Grange (AUS) 4th Nov',
-      times: ['11:10', '11:50', '12:25'],
-    },
-    {
-      name: 'Sunshine Coast (AUS) 4th Nov',
-      times: ['11:14', '11:54', '12:30'],
-    },
-    {
-      name: 'Darwin (AUS) 4th Nov',
-      times: ['11:15', '11:55', '12:33'],
-    },
-    {
-      name: 'Morphettville (AUS) 4th Nov',
-      times: ['11:17', '11:57', '12:40'],
-    },
-    {
-      name: 'Geraldton (AUS) 4th Nov',
-      times: ['11:19'],
-    },
-    {
-      name: 'Randwick (AUS) 4th Nov',
-      times: ['11:20', '12:00', '12:35'],
-    },
-    {
-      name: 'Gold Coast (AUS) 4th Nov',
-      times: ['11:26', '12:06'],
-    },
-    {
-      name: 'Ascot (AUS) 4th Nov',
-      times: ['11:28', '12:08', '12:45', '13:20', '14:00', '14:40'],
-    },
-    {
-      name: 'Canberra (AUS) 4th Nov',
-      times: ['11:33', '12:12', '12:50'],
-    },
-    {
-      name: 'Bunbury (AUS) 4th Nov',
-      times: ['11:48', '12:18', '12:59', '13:30', '14:10', '14:50'],
-    },
-    {
-      name: 'Wagga (AUS) 4th Nov',
-      times: ['12:28', '13:02', '13:33', '14:03', '14:43'],
-    },
-    {
-      name: 'Shepparton (AUS) 4th Nov',
-      times: ['13:09', '13:46', '14:26', '15:03'],
-    },
-  ];
+  const firestore = useFirestore();
+  const racingEventsCollectionRef = useMemoFirebase(() => firestore ? collection(firestore, 'horse-racing-events') : null, [firestore]);
+  const racingEventsQuery = useMemoFirebase(() => racingEventsCollectionRef ? query(racingEventsCollectionRef, orderBy('createdAt', 'desc')) : null, [racingEventsCollectionRef]);
+  const { data: racingEvents, isLoading } = useCollection(racingEventsQuery);
 
   return (
     <div className="container mx-auto px-0 sm:px-4 py-1">
@@ -114,7 +70,17 @@ const HorseRacingPage = () => {
               <div className="overflow-x-auto">
                 <Table>
                   <TableBody>
-                    {racingEvents.map((event, index) => (
+                    {isLoading && (
+                      <TableRow>
+                        <TableCell colSpan={2} className="text-center h-24 text-white">Loading events...</TableCell>
+                      </TableRow>
+                    )}
+                    {!isLoading && racingEvents?.length === 0 && (
+                      <TableRow>
+                        <TableCell colSpan={2} className="text-center h-24 text-white">No horse racing events found.</TableCell>
+                      </TableRow>
+                    )}
+                    {racingEvents?.map((event, index) => (
                       <TableRow key={index} className="border-slate-700 hover:bg-slate-700/50">
                         <TableCell className="w-full py-3">
                           <div className="flex items-center gap-3 text-white">
@@ -124,7 +90,7 @@ const HorseRacingPage = () => {
                         </TableCell>
                         <TableCell className="py-3">
                           <div className="flex items-center gap-2 justify-end">
-                            {event.times.map(time => (
+                            {event.times.map((time: string) => (
                               <Button
                                 key={time}
                                 variant="secondary"

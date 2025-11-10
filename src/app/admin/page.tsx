@@ -27,6 +27,13 @@ const eventSchema = z.object({
 
 type EventForm = z.infer<typeof eventSchema>;
 
+const horseRacingEventSchema = z.object({
+  name: z.string().min(1, 'Event name is required.'),
+  times: z.string().min(1, 'Times are required.').transform(val => val.split(',').map(t => t.trim())),
+});
+
+type HorseRacingEventForm = z.infer<typeof horseRacingEventSchema>;
+
 const AdminPage = () => {
   const firestore = useFirestore();
   const auth = useAuth();
@@ -59,6 +66,7 @@ const AdminPage = () => {
       'futsal-events': useMemoFirebase(() => firestore ? collection(firestore, 'futsal-events') : null, [firestore]),
       'politics-events': useMemoFirebase(() => firestore ? collection(firestore, 'politics-events') : null, [firestore]),
       'binary-events': useMemoFirebase(() => firestore ? collection(firestore, 'binary-events') : null, [firestore]),
+      'horse-racing-events': useMemoFirebase(() => firestore ? collection(firestore, 'horse-racing-events') : null, [firestore]),
   };
 
   const queries = {
@@ -77,6 +85,7 @@ const AdminPage = () => {
       'futsal-events': useMemoFirebase(() => collections['futsal-events'] ? query(collections['futsal-events'], orderBy('createdAt', 'desc')) : null, [collections['futsal-events']]),
       'politics-events': useMemoFirebase(() => collections['politics-events'] ? query(collections['politics-events'], orderBy('createdAt', 'desc')) : null, [collections['politics-events']]),
       'binary-events': useMemoFirebase(() => collections['binary-events'] ? query(collections['binary-events'], orderBy('createdAt', 'desc')) : null, [collections['binary-events']]),
+      'horse-racing-events': useMemoFirebase(() => collections['horse-racing-events'] ? query(collections['horse-racing-events'], orderBy('createdAt', 'desc')) : null, [collections['horse-racing-events']]),
   };
 
   const { data: users, isLoading: isLoadingUsers } = useCollection<{ id: string; username: string; email: string; }>(collections.users);
@@ -99,6 +108,7 @@ const AdminPage = () => {
     'futsal-events': useCollection(queries['futsal-events']),
     'politics-events': useCollection(queries['politics-events']),
     'binary-events': useCollection(queries['binary-events']),
+    'horse-racing-events': useCollection(queries['horse-racing-events']),
   };
 
   const addTestUser = () => {
@@ -121,12 +131,19 @@ const AdminPage = () => {
       odds: ['-', '-', '-', '-', '-', '-'],
       createdAt: serverTimestamp(),
     }).then(() => {
-      form.reset({
-        name: '',
-        status: 'Upcoming',
-        time: '',
-        live: false,
-      });
+      form.reset();
+    }).catch(console.error);
+  };
+  
+  const handleAddHorseRacingEvent = (form: UseFormReturn<HorseRacingEventForm>) => (values: HorseRacingEventForm) => {
+    const collectionRef = collections['horse-racing-events'];
+    if (!collectionRef) return;
+
+    addDoc(collectionRef, {
+        ...values,
+        createdAt: serverTimestamp(),
+    }).then(() => {
+        form.reset();
     }).catch(console.error);
   };
 
@@ -234,7 +251,7 @@ const AdminPage = () => {
               {isLoading && <p>Loading events...</p>}
               {events && events.length > 0 ? (
                 <ul className="space-y-2 text-sm">
-                  {events.map((event) => (
+                  {events.map((event: any) => (
                     <li key={event.id} className="border p-2 rounded-md bg-muted flex justify-between items-center">
                       <div>
                         <p><strong>{event.name}</strong></p>
@@ -248,6 +265,82 @@ const AdminPage = () => {
                 </ul>
               ) : (
                 !isLoading && <p>No {title.toLowerCase()} events found.</p>
+              )}
+            </ScrollArea>
+          </div>
+        </CardContent>
+      </Card>
+    );
+  };
+  
+    const HorseRacingEventManager = () => {
+    const { data: events, isLoading } = eventData['horse-racing-events'];
+    
+    const form = useForm<HorseRacingEventForm>({
+      resolver: zodResolver(horseRacingEventSchema),
+      defaultValues: { name: '', times: '' },
+    });
+
+    return (
+      <Card className="col-span-1 md:col-span-3">
+        <CardHeader>
+          <CardTitle>Manage Horse Racing</CardTitle>
+        </CardHeader>
+        <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <h4 className="font-bold mb-2">Add New Horse Racing Event</h4>
+            <Form {...form}>
+              <form onSubmit={form.handleSubmit(handleAddHorseRacingEvent(form))} className="space-y-4">
+                <FormField
+                  control={form.control}
+                  name="name"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel>Event Name</FormLabel>
+                      <FormControl>
+                        <Input placeholder="e.g., Kembla Grange (AUS) 4th Nov" {...field} />
+                      </FormControl>
+                      <FormMessage />
+                    </FormItem>
+                  )}
+                />
+                <FormField
+                  control={form.control}
+                  name="times"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel>Times (comma-separated)</FormLabel>
+                      <FormControl>
+                        <Input placeholder="e.g., 11:10, 11:50, 12:25" {...field} />
+                      </FormControl>
+                      <FormMessage />
+                    </FormItem>
+                  )}
+                />
+                <Button type="submit" disabled={!auth?.currentUser}>Add Event</Button>
+              </form>
+            </Form>
+          </div>
+          <div>
+            <h4 className="font-bold mb-2">Current Horse Racing Events</h4>
+            <ScrollArea className="h-96">
+              {isLoading && <p>Loading events...</p>}
+              {events && events.length > 0 ? (
+                <ul className="space-y-2 text-sm">
+                  {events.map((event: any) => (
+                    <li key={event.id} className="border p-2 rounded-md bg-muted flex justify-between items-center">
+                      <div>
+                        <p><strong>{event.name}</strong></p>
+                        <p>Times: {event.times.join(', ')}</p>
+                      </div>
+                      <Button variant="destructive" size="icon" className="h-8 w-8" onClick={() => handleDeleteEvent('horse-racing-events', event.id)}>
+                        <Trash size={16} />
+                      </Button>
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                !isLoading && <p>No horse racing events found.</p>
               )}
             </ScrollArea>
           </div>
@@ -343,6 +436,7 @@ const AdminPage = () => {
             <EventManager title="Cricket" collectionName="cricket-events" />
             <EventManager title="Football" collectionName="football-events" />
             <EventManager title="Tennis" collectionName="tennis-events" />
+            <HorseRacingEventManager />
             <EventManager title="Basketball" collectionName="basketball-events" />
             <EventManager title="Baseball" collectionName="baseball-events" />
             <EventManager title="Ice Hockey" collectionName="ice-hockey-events" />
@@ -367,5 +461,3 @@ const AdminPage = () => {
 };
 
 export default AdminPage;
-
-    
