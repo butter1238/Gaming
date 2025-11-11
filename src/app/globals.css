@@ -87,8 +87,6 @@
   }
 }
 
-/* Other custom styles (these are allowed outside @layer) */
-
 .laser-text {
   font-family: 'Arial Black', sans-serif;
   font-size: 2.25rem;
