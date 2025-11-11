@@ -42,6 +42,7 @@ body {
     --sidebar-border: 220 13% 91%;
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
+
   .dark {
     --background: 240 100% 10%;
     --foreground: 210 40% 98%;
@@ -88,12 +89,12 @@ body {
 }
 
 .laser-text {
-    font-family: 'Arial Black', sans-serif;
-    font-size: 2.25rem;
-    font-weight: 900;
-    -webkit-text-stroke: 1px #87CEEB;
-    color: transparent;
-    text-shadow: 2px 2px #00008B;
+  font-family: 'Arial Black', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 900;
+  -webkit-text-stroke: 1px #87CEEB;
+  color: transparent;
+  text-shadow: 2px 2px #00008B;
 }
 
 .hide-scrollbar::-webkit-scrollbar {
@@ -106,9 +107,9 @@ body {
 }
 
 .popular-events-text {
-    font-family: 'Arial Black', sans-serif;
-    -webkit-text-stroke: 1.5px #000;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  font-family: 'Arial Black', sans-serif;
+  -webkit-text-stroke: 1.5px #000;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
 }
 
 .shine-button {
