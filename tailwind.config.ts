@@ -11,8 +11,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
+        body: ['Roboto', 'sans-serif'],
+        headline: ['"Arial Black"', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
@@ -93,11 +93,16 @@ export default {
           '0%': { transform: 'translateX(100%)' },
           '100%': { transform: 'translateX(-100%)' },
         },
+        shine: {
+          '0%': { left: '-50px' },
+          '100%': { left: '120%' },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
         'marquee': 'marquee 30s linear infinite',
+        'shine': 'shine 3s infinite linear',
       },
     },
   },
