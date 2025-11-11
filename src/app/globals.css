@@ -108,7 +108,7 @@
 .popular-events-text {
   font-family: 'Arial Black', sans-serif;
   -webkit-text-stroke: 1.5px #000;
-  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 .shine-button {
@@ -136,6 +136,10 @@
 }
 
 @keyframes shine {
-  0% { left: -50px; }
-  100% { left: 120%; }
+  0% {
+    left: -50px;
+  }
+  100% {
+    left: 120%;
+  }
 }
