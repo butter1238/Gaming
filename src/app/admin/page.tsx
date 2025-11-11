@@ -1,8 +1,8 @@
 'use client';
 
-import { useEffect } from 'react';
-import { useAuth, useFirestore, useCollection, useMemoFirebase } from '@/firebase';
-import { addDoc, deleteDoc, doc } from 'firebase/firestore';
+import { useEffect, useState } from 'react';
+import { useAuth, useFirestore, useCollection, useMemoFirebase, useDoc } from '@/firebase';
+import { addDoc, deleteDoc, doc, setDoc } from 'firebase/firestore';
 import { signInAnonymously } from 'firebase/auth';
 import { collection, serverTimestamp, query, orderBy } from 'firebase/firestore';
 import { Button } from '@/components/ui/button';
@@ -17,6 +17,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '
 import { Checkbox } from '@/components/ui/checkbox';
 import { Trash } from 'lucide-react';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 
 const eventSchema = z.object({
   name: z.string().min(1, 'Event name is required.'),
@@ -40,6 +41,12 @@ const greyhoundRacingEventSchema = z.object({
 });
 
 type GreyhoundRacingEventForm = z.infer<typeof greyhoundRacingEventSchema>;
+
+const winGoPredictionSchema = z.object({
+  prediction: z.coerce.number().min(0).max(9),
+});
+
+type WinGoPredictionForm = z.infer<typeof winGoPredictionSchema>;
 
 
 const AdminPage = () => {
@@ -76,6 +83,7 @@ const AdminPage = () => {
       'binary-events': useMemoFirebase(() => firestore ? collection(firestore, 'binary-events') : null, [firestore]),
       'horse-racing-events': useMemoFirebase(() => firestore ? collection(firestore, 'horse-racing-events') : null, [firestore]),
       'greyhound-racing-events': useMemoFirebase(() => firestore ? collection(firestore, 'greyhound-racing-events') : null, [firestore]),
+      'wingo-games': useMemoFirebase(() => firestore ? collection(firestore, 'wingo-games') : null, [firestore]),
   };
 
   const queries = {
@@ -447,6 +455,136 @@ const AdminPage = () => {
       </Card>
     );
   };
+  
+    const WinGoManager = ({ title, gameId }: { title: string; gameId: string }) => {
+    const firestore = useFirestore();
+    const gameDocRef = useMemoFirebase(() => firestore ? doc(firestore, 'wingo-games', gameId) : null, [firestore, gameId]);
+    const { data: gameData, isLoading } = useDoc(gameDocRef);
+
+    const [countdown, setCountdown] = useState(30);
+
+    const form = useForm<WinGoPredictionForm>({
+        resolver: zodResolver(winGoPredictionSchema),
+        defaultValues: { prediction: undefined },
+    });
+    
+    useEffect(() => {
+        if (!firestore) return;
+        if (!gameData) {
+            const initialResults = Array.from({ length: 10 }, (_, i) => ({
+                result: i === 0 || i === 5 ? 'Red + Violet' : i % 2 === 1 ? 'Green' : 'Red',
+                color: i === 0 || i === 5 ? 'red-violet' : i % 2 === 1 ? 'green' : 'red',
+                number: i,
+                bet: 'wait..',
+                noOfUser: 'wait..',
+                amountToPay: 'wait..'
+            }));
+            const periodId = new Date().toISOString().replace(/[-:.]/g, '').slice(0, -4) + Math.floor(1000 + Math.random() * 9000);
+
+            setDoc(doc(firestore, 'wingo-games', gameId), {
+                periodId: periodId,
+                nextPrediction: null,
+                totalBetAmount: 0,
+                results: initialResults
+            });
+        }
+    }, [firestore, gameData, gameId]);
+
+    useEffect(() => {
+        const timer = setInterval(() => {
+            setCountdown(prev => (prev > 0 ? prev - 1 : 30));
+        }, 1000);
+        return () => clearInterval(timer);
+    }, []);
+
+    const handleSetPrediction = (values: WinGoPredictionForm) => {
+        if (!gameDocRef) return;
+        setDoc(gameDocRef, { nextPrediction: values.prediction }, { merge: true });
+        form.reset();
+    };
+    
+    const handleUnsetPrediction = () => {
+        if (!gameDocRef) return;
+        setDoc(gameDocRef, { nextPrediction: null }, { merge: true });
+    };
+
+    const getResultColorClass = (color: string) => {
+        switch (color) {
+            case 'green': return 'text-green-500';
+            case 'red': return 'text-red-500';
+            case 'red-violet': return 'text-red-500';
+            default: return 'text-foreground';
+        }
+    }
+
+    return (
+        <Card>
+            <CardHeader>
+                <CardTitle className="flex justify-between items-center">
+                    <span>{title}</span>
+                    <span className="text-sm font-normal text-muted-foreground">Period Id: {gameData?.periodId || '...'}</span>
+                </CardTitle>
+            </CardHeader>
+            <CardContent>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <p className="font-bold">Count Down: <span className="text-red-500">{countdown}s</span></p>
+                        <p className="mt-2">Next prediction: <span className="font-bold text-red-500">{gameData?.nextPrediction ?? 'NOT SET'}</span></p>
+                    </div>
+                    <div>
+                        <p className="font-bold mb-2">Prediction Form</p>
+                         <Form {...form}>
+                            <form onSubmit={form.handleSubmit(handleSetPrediction)} className="flex items-center gap-2">
+                                <FormField
+                                    control={form.control}
+                                    name="prediction"
+                                    render={({ field }) => (
+                                        <FormItem className="flex-grow">
+                                            <FormControl>
+                                                <Input type="number" placeholder="Enter a number from 0-9" {...field} />
+                                            </FormControl>
+                                            <FormMessage />
+                                        </FormItem>
+                                    )}
+                                />
+                                <Button type="submit">Confirm Next Prediction</Button>
+                                <Button type="button" variant="secondary" onClick={handleUnsetPrediction}>Unset Prediction</Button>
+                            </form>
+                        </Form>
+                    </div>
+                </div>
+
+                <div className="mt-6">
+                    <p className="font-bold mb-2">TOTAL BET AMOUNT: {gameData?.totalBetAmount || 0}</p>
+                    <Table>
+                        <TableHeader>
+                            <TableRow>
+                                <TableHead>Result</TableHead>
+                                <TableHead>Number</TableHead>
+                                <TableHead>Bet</TableHead>
+                                <TableHead>No. of User</TableHead>
+                                <TableHead>Amount to Pay</TableHead>
+                            </TableRow>
+                        </TableHeader>
+                        <TableBody>
+                            {isLoading ? (
+                                <TableRow><TableCell colSpan={5} className="text-center">Loading...</TableCell></TableRow>
+                            ) : gameData?.results.map((item: any, index: number) => (
+                                <TableRow key={index}>
+                                    <TableCell className={getResultColorClass(item.color)}>{item.result}</TableCell>
+                                    <TableCell>{item.number}</TableCell>
+                                    <TableCell>{item.bet}</TableCell>
+                                    <TableCell>{item.noOfUser}</TableCell>
+                                    <TableCell>{item.amountToPay}</TableCell>
+                                </TableRow>
+                            ))}
+                        </TableBody>
+                    </Table>
+                </div>
+            </CardContent>
+        </Card>
+    );
+  };
 
 
   return (
@@ -532,6 +670,7 @@ const AdminPage = () => {
           </div>
 
           <div className="space-y-4">
+            <WinGoManager title="WinGo 30Sec" gameId="wingo-30s" />
             <EventManager title="Cricket" collectionName="cricket-events" />
             <EventManager title="Football" collectionName="football-events" />
             <EventManager title="Tennis" collectionName="tennis-events" />

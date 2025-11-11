@@ -104,6 +104,32 @@
         }
       },
       "required": ["name", "times", "createdAt"]
+    },
+    "WinGoGame": {
+      "title": "WinGo Game",
+      "type": "object",
+      "description": "Represents a single WinGo game session.",
+      "properties": {
+        "periodId": { "type": "string" },
+        "nextPrediction": { "type": ["number", "string", "null"] },
+        "totalBetAmount": { "type": "number" },
+        "results": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "result": { "type": "string" },
+              "color": { "type": "string" },
+              "number": { "type": "number" },
+              "bet": { "type": "string" },
+              "noOfUser": { "type": "string" },
+              "amountToPay": { "type": "string" }
+            },
+            "required": ["result", "color", "number", "bet", "noOfUser", "amountToPay"]
+          }
+        }
+      },
+      "required": ["periodId", "totalBetAmount", "results"]
     }
   },
   "auth": { "providers": ["password", "anonymous"] },
@@ -188,6 +214,10 @@
       {
         "path": "/greyhound-racing-events/{eventId}",
         "definition": { "entityName": "GreyhoundRacingEvent", "schema": { "$ref": "#/entities/GreyhoundRacingEvent" }, "description": "Stores greyhound racing events." }
+      },
+      {
+        "path": "/wingo-games/{gameId}",
+        "definition": { "entityName": "WinGoGame", "schema": { "$ref": "#/entities/WinGoGame" }, "description": "Stores WinGo game data." }
       }
     ]
   }
